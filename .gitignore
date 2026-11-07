@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Raw / externally curated data should stay local
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.csv
+
+# Large/generated modeling artefacts
+models/**/*.joblib
+models/**/*.pkl
+
+# Temporary files
+*.tmp
+~$*
