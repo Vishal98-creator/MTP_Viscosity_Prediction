@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MTP — Temperature-Dependent Viscosity Prediction of Pure Organic Liquids
 
 **Student:** Bisal Samanta  
@@ -36,3 +37,6 @@ temperature-dependent dynamic viscosity of pure organic liquids.
 - Do not use the final test compounds during model selection.
 - Retain property provenance and estimated/experimental status.
 - MTP-1 is descriptor-based QSPR; ANN/GNN are reserved for later work.
+=======
+# MTP_Viscosity_Prediction
+>>>>>>> 93261ad1fd1ca199dd9e7b20b5b803aa20eefe8f
