@@ -1,0 +1,511 @@
+Compound_ID,Final_Preferred_Compound_Name,Final_Assigned_Group,Measurement_Count
+CMPD_1203,trans-2-methylcyclohexanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_1210,Triacetin,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0452,Adiponitrile,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0459,allylaniline,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0466,B-Pinene,Non-Polar Compounds,2
+CMPD_1214,Tributylamine,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1215,Tributyrin,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0903,methyl pentanoate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0828,isoeugenol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_1253,triphenylmethane,Non-Polar Compounds,2
+CMPD_0219,2-Chloro-2-methylbutane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1222,Tridecyl benzene,Non-Polar Compounds,2
+CMPD_1223,Tridecyl cyclopentane,Non-Polar Compounds,2
+CMPD_1227,Triethyl phosphate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1277,Å’Â±-naphthylamine,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0469,Benzoic acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0472,Benzotrichloride,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1230,Triethylcarbinol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_1233,Triethylene glycol dimethyl ether,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0293,2-Nitro-2-octene,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0762,Gadobenate dimeglumine,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0991,N-phenylformamide,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0733,ethyl-3-ethoxypropionate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0282,2-Methylheptane,Non-Polar Compounds,2
+CMPD_1178,Tetradecylbenzene,Non-Polar Compounds,2
+CMPD_0427,5-methyl-2-hexanone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0157,"2,2,2-Trifluoroethanol",Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0158,"2,2,3-Trimethylbutane",Non-Polar Compounds,2
+CMPD_0159,"2,2,3-Trimethylpentane",Non-Polar Compounds,2
+CMPD_0736,ethyl-o-toluidine,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0743,Ethylene glycol diethyl ether,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0746,Ethylene glycol monoethyl ether acetate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0592,dibenzylamine,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_1160,Stearic acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0415,4-Methyl-2-pentanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0547,cycloheptane,Non-Polar Compounds,2
+CMPD_0949,n-docosane,Non-Polar Compounds,2
+CMPD_0959,N-heptanal,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0782,"Hexachloro-1,3-butadiene",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0786,Hexadecylnitrile,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0790,Hexanedioic acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0965,n-hexacosane,Non-Polar Compounds,2
+CMPD_0281,2-methylbutyric acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0134,1-methoxy-2-hydroxypropane,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0140,1-Nonene,Non-Polar Compounds,2
+CMPD_0726,Ethyl tetradecanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0728,ethyl thiocyanate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0114,1-eicosene,Non-Polar Compounds,2
+CMPD_0129,1-Iodohexane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0707,ethyl hexyl ether,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0709,ethyl isobutyrate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0713,ethyl n-caprylate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0058,"1,2-Dimethoxybenzene",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0061,"1,2-diphenylethane",Non-Polar Compounds,2
+CMPD_0064,"1,2-Propylene oxide",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0591,Diamylketoxime,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0716,ethyl pelargonate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0167,"2,2-Dichloropropane",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0536,"cis-1,3,5-Trimethylcyclohexane",Non-Polar Compounds,2
+CMPD_0544,Citronellol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0546,Cyclobutanone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1184,tetrahydrofurfuryl alcohol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0172,"2,2_x0005_-Dichloroethyl ether",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1038,Octamethylcyclotetrasiloxane,Non-Polar Compounds,2
+CMPD_1041,Octanenitrile,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1051,Oleic acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0105,1-Chloroheptane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0106,1-Chlorohexadecane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0107,1-Chlorohexane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0109,1-Chlorooctane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0919,Methylbutyl ketone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0941,n-Amyl propionate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0817,isobutyl formate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0234,2-Ethyl-1-butanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0819,isobutyl methacrylate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0801,hydroxypivalyl hydroxypivalate,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0807,isoamyl formate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0812,Isobutanenitrile,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0112,1-dodecanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0667,dipropyl ketone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0655,dimethyl sulfate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0656,Dimethyl sulfite,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0657,dimethyl-Å’Â±-naphthylamine,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0658,dimethylmalonate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0348,3-heptanone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0832,isopropyl formate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0844,L-Pinene,Non-Polar Compounds,2
+CMPD_0440,acetanilide,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0442,"Acetic acid, allyl ester",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0521,Caprophenone,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0528,Chloroacetic acid,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0918,Methylamylketoxime,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0076,"1,4-diethylbenzene",Non-Polar Compounds,2
+CMPD_0081,"1,4-Dioxane",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0640,diisodecyl phthalate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0651,Dimethyl hexahydroterephthalate,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1084,Perfluoro-n-hexane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0082,"1,5-Hexadiene",Non-Polar Compounds,2
+CMPD_0083,"1,8-cineole",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0387,3-phenyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0092,1-Bromohexadecane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0095,1-Bromopentane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0623,Diethylene glycol diethyl ether,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0626,Diethylene glycol hexyl ether,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0627,Diethylene glycol mono-n-butyl ether,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0017,"1,1,2,2-Tetrachlorodifluoroethane",Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_1247,Trimethylene sulfide,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0225,2-Chlorooctane,Polar Weak Hydrogen-Bonding Compounds,2
+CMPD_0867,Methane,Non-Polar Compounds,2
+CMPD_0846,Linalool,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_0850,m-chloroaniline,Polar Strong Hydrogen-Bonding Compounds,2
+CMPD_1266,Undecyl benzene,Non-Polar Compounds,1
+CMPD_0001,(s)-(-)-Limonene,Non-Polar Compounds,1
+CMPD_0005,"1,1,1,2-tetrachloro-2,2-difluoroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0006,"1,1,1,2-tetrachloroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0007,"1,1,1,2-tetrafluoroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0008,"1,1,1,3,3,3-hexamethyldisiloxane",Non-Polar Compounds,1
+CMPD_0009,"1,1,1,3,5,5,5-heptamethyl-3-trimethylsilanyloxy-trisiloxane",Non-Polar Compounds,1
+CMPD_1269,Undecylcylopentane,Non-Polar Compounds,1
+CMPD_1270,undecylic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1271,Urea,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0024,"1,1-Dibutoxyethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0026,"1,1-dichloro-1-fluoroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0029,"1,1-Dichloroethylene",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0030,"1,1-Diethoxyethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1252,triphenylamine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0480,Benzyl chloroformate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0475,benzyl acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0474,benzoyl chloride,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1282,Å’â‰¥-chloropropylbenzene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1281,Å’â‰¤-picoline,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1279,Å’â‰¤-naphthylamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1278,Å’â‰¤-chloroethylbenzene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1276,Vinylcyclohexene dioxide,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1275,Vinyl chloride,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1228,Triethyl phosphite,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1226,triethyl aconitate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1225,triethoxysilane,Non-Polar Compounds,1
+CMPD_1220,Trichlorofluoromethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1218,Trichloroethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1217,Trichloro trifluoro ethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1216,tricaprylin,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0904,Methyl pentyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0902,Methyl palmitate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0900,Methyl octanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0899,methyl nonanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0897,Methyl myristate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0896,Methyl methacrylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0894,Methyl isovalerate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0890,Methyl hexanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0889,methyl heptanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0201,"2,6-lutidine",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0196,"2,6-diethylaniline",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0882,Methyl decanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0879,Methyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0877,Methyl cellosolve acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0875,Methyl bromide,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0866,Methacrylonitrile,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0182,"2,4,6-trimethyl-tridecane",Non-Polar Compounds,1
+CMPD_0181,"2,4,6-trimethyl-pentadecane",Non-Polar Compounds,1
+CMPD_0180,"2,4,6-trimethyl-octane",Non-Polar Compounds,1
+CMPD_0179,"2,4,6-trimethyl-heptadecane",Non-Polar Compounds,1
+CMPD_0845,Lactonitrile,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0843,"l,3-dichloropropane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0842,"l,3-dibromopropane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0839,isosafrol,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0838,isoquinoline,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0836,Isopropylcyclohexane,Non-Polar Compounds,1
+CMPD_0831,Isopropyl chloroformate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0829,Isophorone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0826,Isobutyraldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0178,"2,4,6-trimethyl-dodecane",Non-Polar Compounds,1
+CMPD_0913,Methyl vinyl ketone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0908,Methyl stearate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0163,"2,2,4,4-tetramethylpentane",Non-Polar Compounds,1
+CMPD_0162,"2,2,4,4,6,6-hexamethyl-3-oxa-2,4,6-trisila-heptane",Non-Polar Compounds,1
+CMPD_0939,"N,N-dimethylthioformamide",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0935,"N,n-dimethylaminoethyl methacrylate",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0931,"N,N-diethylformamide",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0924,methylpropylacetic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0923,methylnonyl carbinol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0922,Methylhydrazine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0917,methyl-o-toluidine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0916,methyl-n-octyl carbinol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0915,methyl-i-propyl ketone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0193,"2,5-dinitrotoluene",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0192,"2,5-Dimethylphenol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0189,"2,4-Pentanedione",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0188,"2,4-dinitrotoluene",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0183,"2,4,6-trimethylpyridine",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0176,"2,3-Dimethylpentane",Non-Polar Compounds,1
+CMPD_0164,"2,2,4-trimethyl-heptane",Non-Polar Compounds,1
+CMPD_0813,isobuthylbenzene,Non-Polar Compounds,1
+CMPD_0809,isoamylaniline,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0800,Hydroxyethyl carbamate,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0793,Hexyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0825,Isobutyleyclohexane,Non-Polar Compounds,1
+CMPD_0824,Isobutylcyclopentane,Non-Polar Compounds,1
+CMPD_0822,isobutyl propionate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0821,isobutyl n-valerate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0820,isobutyl n-butyrate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0239,2-ethylhexaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0238,2-Ethylbutanoic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0230,2-dimethylaminoethanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0816,isobutyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0815,Isobutyl acrylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0975,N-methylacetanilide,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0969,n-hexylacetylene,Non-Polar Compounds,1
+CMPD_0968,n-Hexyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0963,n-Hexa decyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0792,Hexyl benzene,Non-Polar Compounds,1
+CMPD_0789,hexamethyl-cyclotrisiloxane,Non-Polar Compounds,1
+CMPD_0788,hexahydrobenzoic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0787,hexafluoro-2-propanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0266,2-Methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0783,hexachloroethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0781,Hexa decyl benzene,Non-Polar Compounds,1
+CMPD_0775,Heptyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0961,n-Heptyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0957,N-ethylmorpholine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0951,n-Dodecyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0177,"2,4,6-trimethyl-decane",Non-Polar Compounds,1
+CMPD_0979,N-methylpyrrolidinone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0161,"2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane",Non-Polar Compounds,1
+CMPD_0160,"2,2,4,4,6,6,8,8,10,10,12,12,14,14-tetradecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane",Non-Polar Compounds,1
+CMPD_0155,1-vinyl-2-pyrrolidone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0154,1-Undecene,Non-Polar Compounds,1
+CMPD_0152,1-Tetra decene,Non-Polar Compounds,1
+CMPD_0773,heptanoic acid 1-methyl-heptyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0772,heptanoic acid 1-methyl-decyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0284,2-methylpentaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0283,2-methyloctane,Non-Polar Compounds,1
+CMPD_0280,2-Methylbutyl acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0279,2-methylaminoethanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0770,heptanedioic acid dipentyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0768,Hedecyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0147,1-Pentadodecene,Non-Polar Compounds,1
+CMPD_0978,N-methylformamide,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1002,n-Tri decyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0995,n-propyl n-valerate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0994,N-propyl chloroformate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0990,n-Pentyl decyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0767,Glycidyl methacrylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0766,Glycerol tris(nitrate),Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0765,Glycerol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0763,Gadobutrol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0756,Formaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0296,2-nitropropane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0753,F2ClC-CF3,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0988,n-Octyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0984,n-Nonyl cyclo hexane,Non-Polar Compounds,1
+CMPD_0983,n-Nonyl bromide,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0981,n-Nona decane,Non-Polar Compounds,1
+CMPD_0980,N-methylthiopyrrolidinone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0142,1-Octa decene,Non-Polar Compounds,1
+CMPD_0141,1-Nonodecene,Non-Polar Compounds,1
+CMPD_0137,1-nitropropane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0135,1-Methylcyclohex-1-ene,Non-Polar Compounds,1
+CMPD_0750,ethylisopropyl carbinol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0747,Ethylene Glycol Propyl Ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0745,Ethylene Glycol Hexyl Ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0741,Ethylene carbonate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0738,ethylbenzylaniline,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0735,ethyl-n-propylamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0732,ethyl Å’â‰¤-phenylpropionate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0730,ethyl trichloroacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0729,Ethyl trans-cinnamate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1010,nitroethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1008,Neopentyl alcohol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1005,n-Undecyl cyclo hexane,Non-Polar Compounds,1
+CMPD_1028,o-cresyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0121,1-Hepta decene,Non-Polar Compounds,1
+CMPD_0115,1-fluoro-1-chloroethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1023,nonylphenol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0320,"3,3-diethyl-1,1,1,5,5,5-hexamethyl-trisiloxane",Non-Polar Compounds,1
+CMPD_0318,2-vinylpyridine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0316,2-pyrrolidinone,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0315,2-Propyn-1-ol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0307,2-Phenylacetamide,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0722,Ethyl silicate,Non-Polar Compounds,1
+CMPD_1020,Nonyl cyclo pentane,Non-Polar Compounds,1
+CMPD_1019,nonanoic acid 1-methyl-hexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1018,nonanoic acid 1-methyl-decyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1016,nonanedioic acid diethyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1015,nonanedioic acid bis-(1-ethyl-propyl) ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1014,nonan-2-one,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1044,Octyl benzene,Non-Polar Compounds,1
+CMPD_1043,octanoic acid 1-methyl-heptyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1040,octan-2-one,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1039,octamethyltrisiloxane,Non-Polar Compounds,1
+CMPD_1031,o-ethyltoluene,Non-Polar Compounds,1
+CMPD_1030,o-diethylbenzene,Non-Polar Compounds,1
+CMPD_0721,ethyl salicylate,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0720,ethyl propylacetoacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0710,Ethyl isovalerate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0704,ethyl ethylacetoacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0702,ethyl elaidate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0700,ethyl dimethylacetoacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0699,ethyl diethylacetoacetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0698,ethyl cyclohexanecarboxylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0696,ethyl cyclobutanecarboxylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1029,o-cymene,Non-Polar Compounds,1
+CMPD_0102,1-chloro-4-nitrobenzene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0101,1-chloro-2-nitrobenzene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0099,1-chloro-2-methoxyethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1073,Pentyl cyclo hexane,Non-Polar Compounds,1
+CMPD_1072,Pentyl benzene,Non-Polar Compounds,1
+CMPD_1071,pentanoic acid 1-methyl-decyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1070,Pentanal,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1066,Penta decyl cyclo pentane,Non-Polar Compounds,1
+CMPD_1065,Parathion,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1061,P-tert-butylphenol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1058,p-Cymene,Non-Polar Compounds,1
+CMPD_1057,p-cresyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1055,p-anisidine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1054,P-aminodiphenylamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1048,octyl octanoate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1045,Octyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0666,dipropyl carbonate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1083,perfluoro-n-heptane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1082,perfluoro-methylcyclohexane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1080,perfluoro-decalin,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1077,Peracetic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0113,1-Dodecene,Non-Polar Compounds,1
+CMPD_0108,1-Chloronaphthalene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0333,3-Butenoic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0328,"3,5-dinitrotoluene",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0327,"3,5-Dimethylphenol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0326,"3,5,5-trimethylhexanal",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0324,"3,4-Dimethylphenol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0323,"3,3-dimethylpentane",Non-Polar Compounds,1
+CMPD_0322,"3,3-Dimethyl-2-butanol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0687,ethyl anthranilate,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0684,ethyl a-methylbutyrate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0631,Diethylsulfate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0630,Diethylenetriamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0663,diphenyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0661,Dipentyl o-phthalate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0343,3-ethylhexane,Non-Polar Compounds,1
+CMPD_0341,"3-ethyl-1,1,1,5,5,5-hexamethyl-3-trimethylsilanyloxy-trisiloxane",Non-Polar Compounds,1
+CMPD_0679,Dodecyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0678,Dodecyl benzene,Non-Polar Compounds,1
+CMPD_0677,dodecanoic acid 1-methyl-pentyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0676,dodecanoic acid 1-methyl-nonyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0675,dodecanoic acid 1-methyl-hexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0673,dodecamethylpentasiloxane,Non-Polar Compounds,1
+CMPD_0671,Dipropylene glycol methyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0670,Dipropylene glycol ethyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0669,Dipropylene glycol butyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0668,dipropylacetic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1099,Phosgene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1098,phorone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1097,phenylacetylene,Non-Polar Compounds,1
+CMPD_0629,diethylene glycol monopropyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0628,Diethylene glycol monobutyl ether acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0369,3-Methyl-3-pentanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0625,Diethylene Glycol Ethyl Ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0622,"diethylcyclobutane-1,1-dicarboxylate",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0621,Diethylaminoethanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0618,diethyl suberate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0615,diethyl n-pimelate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1087,phenanthrene,Non-Polar Compounds,1
+CMPD_0652,Dimethyl hexanedioate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0646,Dimethenamid-p,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0643,Diisopropanolamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0637,diiodomethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0603,Diethoxymethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0602,Dicyclopentadiene,Non-Polar Compounds,1
+CMPD_0391,"4,4'-diaminodiphenylmethane",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0388,3-phenylpropylamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0611,diethyl glutarate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0375,3-n-Propyl-4-methylsydnone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0374,3-Methylcyclopentene,Non-Polar Compounds,1
+CMPD_0610,diethyl fumarate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1122,propyl o-tolyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1120,propyl isobutyrate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1108,"propane-1,2,3-tricarboxylic acid tripropyl ester",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1107,"propane-1,2,3-tricarboxylic acid tripentyl ester",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1106,"propane-1,2,3-tricarboxylic acid trihexyl ester",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1105,"propane-1,2,3-tricarboxylic acid tributyl ester",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1103,propadiene,Non-Polar Compounds,1
+CMPD_1102,Pristane,Non-Polar Compounds,1
+CMPD_0574,decanedioic acid bis-(2-ethyl-hexyl) ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1139,Propyleneimine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0057,"1,2-Difluoro ethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0056,"1,2-Dichloropropane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0052,"1,2-dibromotetrafluoroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1137,Propylene glycol phenyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1136,propylene glycol monomethyl ether acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1135,propylene glycol monoallyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1134,Propylene glycol mono-t-butyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1133,propylene glycol ethyl ether acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1132,Propylene glycol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1129,Propylcyclopentane,Non-Polar Compounds,1
+CMPD_0072,"1,3-Propanediol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0607,diethyl dimethylmalonate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0606,"diethyl cyclopropane 1,1-dicarboxylate",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0604,diethyl adipate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1162,"Styrene-7,8-oxide",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1159,Squalene,Non-Polar Compounds,1
+CMPD_1151,Salol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1148,safrol,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1147,S-propyl chlorothioformate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1143,pyrimidine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0593,Dibromotetrafluoroethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0590,Diallyl phthalate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0589,diallyl maleate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0586,di-n-heptyl phthalate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0585,di-n-butyl sulfide,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0582,Deet,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0580,Decyl cyclo pentane,Non-Polar Compounds,1
+CMPD_0577,decanedioic acid dihexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0576,decanedioic acid diethyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0575,decanedioic acid bis-(3-methyl-butyl) ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1171,Tetra decyl cyclo pentane,Non-Polar Compounds,1
+CMPD_1170,Tetra decyl cyclo hexane,Non-Polar Compounds,1
+CMPD_1169,Tert-Amyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1167,tert butyl acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1166,Sulfolane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0572,Decamethyltetrasiloxane,Non-Polar Compounds,1
+CMPD_0571,Decamethylcyclopentasiloxane,Non-Polar Compounds,1
+CMPD_0568,d-sec-octyl alcohol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0567,d-carvol,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0565,Cyclopentanone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0561,cyclopentadiene,Non-Polar Compounds,1
+CMPD_0560,cyclooctene,Non-Polar Compounds,1
+CMPD_0557,Cyclohexyl methacrylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0548,cycloheptene,Non-Polar Compounds,1
+CMPD_0417,4-methyl-2-pentyl acetate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1163,suberone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1187,Tetramethylsilane,Non-Polar Compounds,1
+CMPD_1185,Tetrahydropyran-2-methanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0421,4-Nitro-3-nonene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0419,4-methylpyridine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0545,cyclobutanecarboxylic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0542,cis-4-methylcyclohexanol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0533,cinnamaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0432,"6,8-diethyl-2,2,4,4,6,8,10,10,12,12-decamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane",Non-Polar Compounds,1
+CMPD_0431,"6,8,10-triethyl-2,2,4,4,6,8,10,12,12,14,14-undecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane",Non-Polar Compounds,1
+CMPD_0426,4-vinyltoluene,Non-Polar Compounds,1
+CMPD_1182,tetraethylsilane,Non-Polar Compounds,1
+CMPD_1181,tetraethylene glycol monomethyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1180,tetraethylene glycol dimethyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1175,tetradecanoic acid 1-methyl-hexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1174,tetradecamethylhexasiloxane,Non-Polar Compounds,1
+CMPD_1173,tetradecamethyl-cycloheptasiloxane,Non-Polar Compounds,1
+CMPD_0042,"1,2,3-trimethylbenzene",Non-Polar Compounds,1
+CMPD_0041,"1,2,3-trichloropropane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0040,"1,2,3,4-tetrahydroquinoline",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0524,carbonic acid dihexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0520,Caprolactam,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0450,acrylic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0449,Acrylamide,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0448,Acrolein,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0437,a-Pinene,Non-Polar Compounds,1
+CMPD_0514,butyric acid 1-methyl-decyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0033,"1,1-dimethylhydrazine",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1195,thymyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1193,thiobis(2-ethanol),Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1190,tetrapropoxysilane,Non-Polar Compounds,1
+CMPD_1189,Tetranitromethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1188,tetramethylurea,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1213,Tributyl phosphite,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1211,tribenzylamine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0505,Butyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0503,Butyl ethyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0460,Alpha-methyl styrene,Non-Polar Compounds,1
+CMPD_0458,allylamine,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0455,Allyl chloroformate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0451,acrylonitrile,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0494,Bromotrichloromethane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0487,Bis(2-chloro-1-methylethyl) ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0483,benzyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1206,trans-crotonaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0048,"1,2-butanediol",Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0045,"1,2,4-trichlorobenzene",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0044,"1,2,3-tris-(propionyloxy)-propane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0043,"1,2,3-tris-(hexanoyloxy)-propane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1254,triphenylphosphine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1265,undecanoic acid 1-methyl-pentyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1264,undecanoic acid 1-methyl-hexyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1263,undecanoic acid 1-methyl-heptyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1261,Tristearin,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1258,Tripropylene glycol methyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1257,Tripropylene glycol isopropyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1256,Tripropylene glycol ethyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1246,Trimethylamine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1239,Trifluoro acetic acid-2 -propyl ester,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1238,triethylsilane,Non-Polar Compounds,1
+CMPD_1236,Triethylene Glycol n-Butyl Ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1234,Triethylene glycol monoethyl ether,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1232,Triethylene glycol bis(2-ethylbutyrate),Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1231,Triethylene glycol,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_1229,triethylamine,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0865,Methacrylic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0864,Methacrolein,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0862,Mercaptoacetic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0861,menthone,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0859,Malic acid,Polar Strong Hydrogen-Bonding Compounds,1
+CMPD_0858,Maleic anhydride,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0854,m-ethyltoluene,Non-Polar Compounds,1
+CMPD_0853,m-diethylbenzene,Non-Polar Compounds,1
+CMPD_0852,m-cresyl methyl ether,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0849,M-(trifluoromethyl)nitrobenzene,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0870,Methyl 2-cyanoacrylate,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0869,methoxybenzaldehyde,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0223,2-Chlorobutane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0220,2-Chloro-2-methylpropane,Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_0218,"2-chloro-1,1,1,2-tetrafluoroethane",Polar Weak Hydrogen-Bonding Compounds,1
+CMPD_1255,Tripropylene glycol butyl ether,Polar Strong Hydrogen-Bonding Compounds,1

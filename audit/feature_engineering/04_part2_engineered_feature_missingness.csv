@@ -1,0 +1,5 @@
+Feature_Name,Finite_Count,NaN_Count,Positive_Infinity_Count,Negative_Infinity_Count,Nonfinite_Count,Missing_Percent
+FE_Inv_T_K_inv,10202,0,0,0,0,0.0
+FE_T_over_Tc,10007,195,0,0,195,1.911389923544403
+FE_One_Minus_T_over_Tc,10007,195,0,0,195,1.911389923544403
+FE_T_over_NBP,10082,120,0,0,120,1.176239952950402

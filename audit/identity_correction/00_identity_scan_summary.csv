@@ -1,0 +1,14 @@
+Metric,Value
+Original curated rows,1282
+Valid RDKit SMILES,1282
+Invalid RDKit SMILES,0
+Missing SMILES,0
+CAS present,1271
+CAS missing,11
+CAS present but format/check digit invalid,4
+Formula vs RDKit mismatch,0
+Rows in duplicate CAS groups,6
+Rows in duplicate isomeric-structure groups,20
+Rows in duplicate connectivity groups,47
+High-confidence duplicate candidate rows,6
+Total rows requiring identity review,62

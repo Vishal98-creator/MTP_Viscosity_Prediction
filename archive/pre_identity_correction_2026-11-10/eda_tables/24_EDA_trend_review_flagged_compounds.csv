@@ -1,0 +1,127 @@
+Compound_ID,Final_Preferred_Compound_Name,Final_Assigned_Group,Measurement_Rows,Unique_Temperatures,Temperature_Min_K,Temperature_Max_K,Temperature_Span_K,Adjacent_Increases_Above_5pct,Max_Adjacent_Increase_Percent,Trend_Review_EDA
+CMPD_0960,n-Heptane,Non-Polar Compounds,108,84,183.15,483.16,300.01,20,362.5349487418452,True
+CMPD_0701,ethyl dodecanoate,Polar Weak Hydrogen-Bonding Compounds,22,22,273.1,368.15,95.04999999999995,7,44.12299465240641,True
+CMPD_0599,Dichlorofluoromethane,Polar Weak Hydrogen-Bonding Compounds,42,42,207.78,346.72,138.94000000000003,7,21.699999999999996,True
+CMPD_0950,n-Dodecane,Non-Polar Compounds,30,30,262.1,397.3,135.2,6,2757.1428571428573,True
+CMPD_0032,"1,1-Difluoroethane (R152a)",Polar Weak Hydrogen-Bonding Compounds,22,22,242.55,333.16,90.61000000000001,6,59.37241948802643,True
+CMPD_0757,Formamide,Polar Strong Hydrogen-Bonding Compounds,11,9,276.15,318.15,42.0,5,770.4155844155844,True
+CMPD_0148,1-Pentanol,Polar Strong Hydrogen-Bonding Compounds,43,36,203.0,402.95,199.95,5,286.6666666666667,True
+CMPD_0003,"1, 3-Butadiene",Non-Polar Compounds,14,14,253.15,333.15,79.99999999999997,5,194.11764705882354,True
+CMPD_0097,1-Butanol,Polar Strong Hydrogen-Bonding Compounds,94,59,203.15,473.15,270.0,5,55.64202334630352,True
+CMPD_0549,Cyclohexane,Non-Polar Compounds,99,52,278.15,508.15,230.0,5,28.39879154078549,True
+CMPD_0947,n-Decane,Non-Polar Compounds,73,34,208.0,511.0,303.0,5,27.468750000000007,True
+CMPD_0966,n-Hexane,Non-Polar Compounds,93,59,213.16,343.15,129.98999999999998,5,22.214285714285705,True
+CMPD_0685,Ethyl acetate,Polar Weak Hydrogen-Bonding Compounds,63,39,273.4,492.86,219.46000000000004,5,13.999999999999998,True
+CMPD_0683,Ethanol,Polar Strong Hydrogen-Bonding Compounds,89,58,223.0,493.15,270.15,5,10.750915750915746,True
+CMPD_1146,quinoline,Polar Weak Hydrogen-Bonding Compounds,17,17,282.95,401.0,118.05000000000001,4,1206.6666666666667,True
+CMPD_0151,1-Propanol,Polar Strong Hydrogen-Bonding Compounds,64,51,213.15,373.15,159.99999999999997,4,178.4,True
+CMPD_0725,ethyl tetradecanoate,Polar Weak Hydrogen-Bonding Compounds,11,11,308.15,368.15,60.0,4,153.43749999999997,True
+CMPD_1197,Toluene,Non-Polar Compounds,72,44,157.3,383.15,225.84999999999997,4,41.64086687306502,True
+CMPD_0776,heptyl ethanoate,Polar Weak Hydrogen-Bonding Compounds,19,19,273.1,373.15,100.04999999999995,4,10.208017633282829,True
+CMPD_0411,4-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds,20,15,313.05,473.15,160.09999999999997,3,452484.20369301783,True
+CMPD_0015,"1,1,1-Trifluoroethane (R143a)",Polar Weak Hydrogen-Bonding Compounds,16,16,242.25,333.15,90.89999999999998,3,183.2661290322581,True
+CMPD_0468,Benzene,Non-Polar Compounds,113,47,200.1,558.15,358.04999999999995,3,33.44103392568659,True
+CMPD_0464,aniline,Polar Strong Hydrogen-Bonding Compounds,46,42,267.65,456.35,188.70000000000005,3,15.929341879005785,True
+CMPD_0207,2-Bromo aniline,Polar Strong Hydrogen-Bonding Compounds,4,4,313.15,373.15,60.0,2,676932.6670223115,True
+CMPD_0130,1-lodopropane,Polar Weak Hydrogen-Bonding Compounds,16,16,273.454,372.04,98.58600000000001,2,9324.724602203183,True
+CMPD_0529,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds,28,23,273.15,393.15,120.0,2,5140.612516644474,True
+CMPD_0876,methyl carbamate,Polar Strong Hydrogen-Bonding Compounds,8,8,328.15,398.0,69.85000000000002,2,1664.7058823529412,True
+CMPD_0075,"1,4-Dichlorobutane",Polar Weak Hydrogen-Bonding Compounds,4,3,293.15,313.15,20.0,2,400.1398601398601,True
+CMPD_0703,Ethyl ether,Polar Weak Hydrogen-Bonding Compounds,70,56,273.15,373.55,100.40000000000003,2,220.63197026022303,True
+CMPD_0660,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds,13,12,278.15,423.15,145.0,2,174.10536779324056,True
+CMPD_0425,4-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds,18,17,293.15,725.0,431.85,2,165.4686398872445,True
+CMPD_0445,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds,41,31,233.15,373.18,140.03,2,157.7319587628866,True
+CMPD_0552,cyclohexene,Non-Polar Compounds,22,22,273.1,373.1,100.0,2,151.5151515151515,True
+CMPD_0711,ethyl lactate,Polar Strong Hydrogen-Bonding Compounds,10,10,273.33,373.15,99.82,2,112.77777777777777,True
+CMPD_0470,Benzonitrile,Polar Weak Hydrogen-Bonding Compounds,24,20,250.0,463.65,213.64999999999998,2,52.945766679672246,True
+CMPD_1112,Propionic anhydride,Polar Weak Hydrogen-Bonding Compounds,35,27,273.62,437.71,164.08999999999997,2,51.38504155124654,True
+CMPD_1090,Phenol,Polar Strong Hydrogen-Bonding Compounds,44,36,291.45,456.15,164.7,2,41.50702426564496,True
+CMPD_0562,cyclopentane,Non-Polar Compounds,14,11,253.15,323.15,69.99999999999997,2,38.70056497175142,True
+CMPD_0847,lodoethane,Polar Weak Hydrogen-Bonding Compounds,18,16,273.434,366.13,92.69599999999997,2,35.83860759493672,True
+CMPD_0171,"2,2-Dimethylpropane",Non-Polar Compounds,48,16,258.15,410.94,152.79000000000002,2,24.912037037037035,True
+CMPD_1056,p-cresol,Polar Strong Hydrogen-Bonding Compounds,29,29,283.15,472.85,189.70000000000005,2,17.576318223866785,True
+CMPD_0499,Butyl amine,Polar Strong Hydrogen-Bonding Compounds,15,15,278.15,350.85,72.70000000000005,2,15.488518685276908,True
+CMPD_1009,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds,33,28,273.46,480.75,207.29000000000002,2,13.397389412617834,True
+CMPD_0444,Acetone,Polar Weak Hydrogen-Bonding Compounds,60,41,183.15,333.15,149.99999999999997,2,8.86935677187375,True
+CMPD_1026,o-Chlorophenol,Polar Strong Hydrogen-Bonding Compounds,24,24,273.15,447.15,174.0,2,6.703146374829,True
+CMPD_0492,bromobenzene,Polar Weak Hydrogen-Bonding Compounds,36,27,219.15,415.65,196.49999999999997,2,6.495969653864392,True
+CMPD_1165,Sucrose,Polar Strong Hydrogen-Bonding Compounds,6,6,298.15,397.75,99.60000000000002,1,23430962243.096233,True
+CMPD_0755,Fluoroethylacetate,Polar Weak Hydrogen-Bonding Compounds,10,6,293.15,373.0,79.85000000000002,1,873512.2971818957,True
+CMPD_0665,Dipropyl amine,Polar Strong Hydrogen-Bonding Compounds,16,15,278.15,382.05,103.90000000000003,1,473012.7827380952,True
+CMPD_0551,cyclohexanone,Polar Weak Hydrogen-Bonding Compounds,13,12,288.15,426.65,138.5,1,419678.8157894737,True
+CMPD_0491,bromal hydrate,Polar Strong Hydrogen-Bonding Compounds,8,7,313.15,373.15,60.0,1,330827.71853835246,True
+CMPD_0780,Heptylamine,Polar Strong Hydrogen-Bonding Compounds,9,9,288.15,398.15,110.0,1,83096.4624131396,True
+CMPD_1144,Pyrrole,Polar Weak Hydrogen-Bonding Compounds,13,13,249.74,343.55,93.81,1,15696.7032967033,True
+CMPD_0289,2-Nitro-2-butene,Polar Weak Hydrogen-Bonding Compounds,3,3,303.15,333.0,29.850000000000023,1,6158.692628650904,True
+CMPD_0358,3-Methyl hexane,Non-Polar Compounds,5,5,288.15,303.15,15.0,1,3786.010362694301,True
+CMPD_0989,n-Pentane,Non-Polar Compounds,69,32,153.15,444.27,291.12,1,2573.7967914438505,True
+CMPD_1172,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds,17,17,284.39,390.24,105.85000000000002,1,1784.4221105527638,True
+CMPD_0498,Butyl acrylate,Polar Weak Hydrogen-Bonding Compounds,7,7,278.3,313.15,34.849999999999966,1,1356.3106796116506,True
+CMPD_0241,2-Fluoroethanol,Polar Strong Hydrogen-Bonding Compounds,5,5,293.15,333.0,39.85000000000002,1,1336.7816091954023,True
+CMPD_0823,Isobutylamine,Polar Strong Hydrogen-Bonding Compounds,8,8,278.15,333.15,55.0,1,817.4311926605504,True
+CMPD_0664,diphenylamine,Polar Strong Hydrogen-Bonding Compounds,6,5,303.15,403.15,100.0,1,552.2727272727274,True
+CMPD_0412,4-Methyl benzonitrile,Polar Weak Hydrogen-Bonding Compounds,8,7,303.15,413.15,110.0,1,350.51020408163265,True
+CMPD_0206,2-Amyl undecy] acetate,Polar Weak Hydrogen-Bonding Compounds,7,7,213.15,373.15,159.99999999999997,1,314.4047857428915,True
+CMPD_0465,Anisole,Polar Weak Hydrogen-Bonding Compounds,12,11,287.7,425.35,137.65000000000003,1,228.18035426731078,True
+CMPD_0385,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds,11,6,273.15,353.15,80.0,1,212.24872688287326,True
+CMPD_1036,Octadecane,Non-Polar Compounds,12,11,303.15,373.15,70.0,1,186.04118993135012,True
+CMPD_0620,diethylamine,Polar Strong Hydrogen-Bonding Compounds,12,12,239.65,329.1,89.45000000000002,1,159.06735751295335,True
+CMPD_0760,furfural,Polar Weak Hydrogen-Bonding Compounds,23,23,212.0,373.15,161.14999999999998,1,152.99999999999997,True
+CMPD_0484,Benzylaniline,Polar Strong Hydrogen-Bonding Compounds,6,5,306.15,403.16,97.01000000000005,1,147.70642201834863,True
+CMPD_0964,n-Hexacontane,Non-Polar Compounds,5,5,407.89,465.52,57.629999999999995,1,113.82672280079771,True
+CMPD_0204,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds,6,6,303.15,353.15,50.0,1,93.82176549308575,True
+CMPD_0818,isobutyl iodide,Polar Weak Hydrogen-Bonding Compounds,27,16,273.6,389.22,115.62,1,81.07757822625439,True
+CMPD_0986,n-Octacosane,Non-Polar Compounds,8,7,300.15,573.81,273.65999999999997,1,69.17186613726602,True
+CMPD_0758,formic acid,Polar Strong Hydrogen-Bonding Compounds,17,16,280.15,370.38,90.23000000000002,1,62.38555442522888,True
+CMPD_0408,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds,6,6,403.65,433.15,29.5,1,59.307359307359306,True
+CMPD_0271,2-methyl-2-propanol,Polar Strong Hydrogen-Bonding Compounds,32,30,295.56,394.8,99.24000000000001,1,52.60355029585798,True
+CMPD_0153,1-undecanol,Polar Strong Hydrogen-Bonding Compounds,5,4,293.15,308.15,15.0,1,51.978021978021985,True
+CMPD_0069,"1,3-Dinitrobenzene",Polar Weak Hydrogen-Bonding Compounds,9,9,363.15,573.15,210.0,1,41.89723320158104,True
+CMPD_0898,methyl n-butyrate,Polar Weak Hydrogen-Bonding Compounds,37,28,203.155,371.43,168.275,1,40.350877192982466,True
+CMPD_0953,n-Eicosane,Non-Polar Compounds,21,20,310.9,493.15,182.25,1,35.858585858585876,True
+CMPD_0878,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds,24,13,253.15,393.16,140.01000000000002,1,35.57483731019522,True
+CMPD_1168,tert-amyl alcohol,Polar Strong Hydrogen-Bonding Compounds,35,25,273.64,369.85,96.21000000000004,1,35.199999999999996,True
+CMPD_0570,decahydronaphthalene,Non-Polar Compounds,4,4,294.2611111,348.15,53.88888889999998,1,35.06152125279641,True
+CMPD_0769,Heptadecane,Non-Polar Compounds,34,33,273.15,573.75,300.6,1,34.63480309660047,True
+CMPD_0090,1-Bromodecane,Polar Weak Hydrogen-Bonding Compounds,5,5,293.15,313.11,19.960000000000036,1,32.27450980392159,True
+CMPD_0925,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds,7,7,255.15,348.15,92.99999999999997,1,30.71895424836601,True
+CMPD_1212,Tributyl phosphate,Polar Weak Hydrogen-Bonding Compounds,18,14,208.15,338.15,129.99999999999997,1,30.588235294117645,True
+CMPD_0371,3-Methyl-5-heptanol,Polar Strong Hydrogen-Bonding Compounds,8,8,233.15,373.2,140.04999999999998,1,27.753659141652182,True
+CMPD_0644,Diisopropyl ether,Polar Weak Hydrogen-Bonding Compounds,12,12,266.4833333,329.35,62.866666699999996,1,23.589743589743573,True
+CMPD_0689,Ethyl bromide,Polar Weak Hydrogen-Bonding Compounds,20,18,263.69,433.16,169.47000000000003,1,21.93184729695107,True
+CMPD_0835,isopropylbenzene,Non-Polar Compounds,24,24,150.6,322.15,171.54999999999998,1,21.048326513911615,True
+CMPD_1183,Tetrahydrofuran,Polar Weak Hydrogen-Bonding Compounds,22,12,278.15,318.15,40.0,1,18.722466960352428,True
+CMPD_1088,Phenethyl alcohol,Polar Strong Hydrogen-Bonding Compounds,12,12,273.21,373.15,99.94,1,18.53166226912929,True
+CMPD_0601,Diclorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds,53,32,213.0,329.0,116.0,1,18.27102803738318,True
+CMPD_0441,Acetic acid,Polar Strong Hydrogen-Bonding Compounds,35,29,273.15,385.72,112.57000000000005,1,17.991699894214324,True
+CMPD_0806,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds,10,9,273.15,373.15,100.0,1,16.43379906852961,True
+CMPD_1262,Undecane,Non-Polar Compounds,36,25,263.05,474.31,211.26,1,15.000000000000002,True
+CMPD_1109,Propionaldehyde,Polar Weak Hydrogen-Bonding Compounds,14,13,273.15,320.95,47.80000000000001,1,14.910313901345281,True
+CMPD_0139,1-Nonanol,Polar Strong Hydrogen-Bonding Compounds,10,7,288.15,328.15,40.0,1,14.103149246919209,True
+CMPD_1053,Oxirane,Polar Weak Hydrogen-Bonding Compounds,20,13,223.25,288.15,64.89999999999998,1,13.976377952755895,True
+CMPD_0873,Methyl amine,Polar Strong Hydrogen-Bonding Compounds,36,36,202.45,295.25,92.80000000000001,1,13.056379821958453,True
+CMPD_1012,Nonadecane,Non-Polar Compounds,8,8,308.15,343.15,35.0,1,12.99999999999999,True
+CMPD_0103,1-Chlorobutane,Polar Weak Hydrogen-Bonding Compounds,5,4,293.15,322.15,29.0,1,12.915403851521068,True
+CMPD_0059,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds,7,4,283.15,336.15,53.0,1,12.39762882447665,True
+CMPD_0212,2-butanol,Polar Strong Hydrogen-Bonding Compounds,21,18,288.1,368.65,80.54999999999995,1,12.379603399433437,True
+CMPD_0936,"N,N-Dimethylaniline",Polar Weak Hydrogen-Bonding Compounds,36,21,273.15,466.15,193.0,1,11.883386427261316,True
+CMPD_0550,cyclohexanol,Polar Strong Hydrogen-Bonding Compounds,17,17,303.1518,431.65,128.4982,1,11.712598425196845,True
+CMPD_0254,2-Methoxyethanol,Polar Strong Hydrogen-Bonding Compounds,10,6,152.0,313.15,161.14999999999998,1,11.618798955613572,True
+CMPD_1196,Tin,Polar Weak Hydrogen-Bonding Compounds,13,12,511.95,766.45,254.50000000000006,1,11.276948590381435,True
+CMPD_0905,Methyl propionate,Polar Weak Hydrogen-Bonding Compounds,16,15,273.53,349.0,75.47000000000003,1,11.051788574479444,True
+CMPD_0439,Acetamide,Polar Strong Hydrogen-Bonding Compounds,14,13,364.25,495.95,131.7,1,10.681818181818183,True
+CMPD_0811,Isobutane,Non-Polar Compounds,52,24,193.15,377.6,184.45000000000002,1,10.294117647058812,True
+CMPD_0516,Butyronitrile,Polar Weak Hydrogen-Bonding Compounds,15,15,273.15,391.15,118.0,1,10.138658614792645,True
+CMPD_1221,Tridecane,Non-Polar Compounds,38,33,267.67,474.46,206.78999999999996,1,9.967426710097707,True
+CMPD_0749,Ethylenediamine,Polar Strong Hydrogen-Bonding Compounds,14,13,288.15,389.85,101.70000000000005,1,9.480519480519474,True
+CMPD_0598,Dichloroacetic acid,Polar Strong Hydrogen-Bonding Compounds,11,11,292.45,462.65,170.2,1,7.949203321167872,True
+CMPD_0612,diethyl ketone,Polar Weak Hydrogen-Bonding Compounds,27,16,273.61,371.97,98.36000000000001,1,7.3876618431073915,True
+CMPD_1104,Propane,Non-Polar Compounds,96,30,83.14999999999998,349.83,266.68,1,7.184709821428567,True
+CMPD_0354,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds,21,20,273.15,471.85,198.70000000000005,1,7.02247191011236,True
+CMPD_0911,Methyl tert-butyl ether,Polar Weak Hydrogen-Bonding Compounds,8,6,219.25,323.15,103.89999999999998,1,6.923652694610778,True
+CMPD_0804,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds,28,22,277.75,421.96,144.20999999999998,1,6.616257088846865,True
+CMPD_0359,3-Methyl pentane,Non-Polar Compounds,7,7,273.15,303.15,30.0,1,6.532497525569132,True
+CMPD_0537,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds,6,6,273.1,313.1,40.0,1,5.8823529411764595,True
+CMPD_0495,Butane,Non-Polar Compounds,18,17,183.157,405.38,222.22299999999998,1,5.7692307692307745,True
+CMPD_0144,1-Octanol,Polar Strong Hydrogen-Bonding Compounds,12,8,288.15,363.15,75.0,1,5.275083839390922,True
+CMPD_0742,Ethylene glycol,Polar Strong Hydrogen-Bonding Compounds,39,26,258.15,413.15,155.0,1,5.099736147757257,True

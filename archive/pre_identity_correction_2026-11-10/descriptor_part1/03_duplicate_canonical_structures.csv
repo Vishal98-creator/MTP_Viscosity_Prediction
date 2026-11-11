@@ -1,0 +1,21 @@
+Compound_ID,Final_Preferred_Compound_Name,Final_CAS,Final_SMILES,Final_Assigned_Group,SMILES_Validation_Status,RDKit_Canonical_SMILES,SMILES_Validation_Error,Canonical_Structure_Group_Size
+CMPD_0437,a-Pinene,80-56-8,CC1=CCC2CC1C2(C)C,Non-Polar Compounds,VALID,CC1=CCC2CC1C2(C)C,,2
+CMPD_0844,L-Pinene,7785-26-4,CC1=CCC2CC1C2(C)C,Non-Polar Compounds,VALID,CC1=CCC2CC1C2(C)C,,2
+CMPD_0263,2-Methyl-1-butanoi,137-32-6,CCC(C)CO,Polar Strong Hydrogen-Bonding Compounds,VALID,CCC(C)CO,,2
+CMPD_0264,2-Methyl-1-butanol (optically active),1565-80-6,CCC(C)CO,Polar Strong Hydrogen-Bonding Compounds,VALID,CCC(C)CO,,2
+CMPD_0496,Butanoic acid,107-92-6,CCCC(=O)O,Polar Strong Hydrogen-Bonding Compounds,VALID,CCCC(=O)O,,2
+CMPD_0513,Butyric acid,107-92-6,CCCC(=O)O,Polar Strong Hydrogen-Bonding Compounds,VALID,CCCC(=O)O,,2
+CMPD_0370,3-Methyl-4-heptanol,1838-73-9,CCCC(C)C(O)CC,Polar Strong Hydrogen-Bonding Compounds,VALID,CCCC(C)C(O)CC,,2
+CMPD_0418,4-Methyl-3-heptanol,14979-39-6,CCCC(C)C(O)CC,Polar Strong Hydrogen-Bonding Compounds,VALID,CCCC(C)C(O)CC,,2
+CMPD_0692,Ethyl caproate,123-66-0,CCCCCC(=O)OCC,Polar Weak Hydrogen-Bonding Compounds,VALID,CCCCCC(=O)OCC,,2
+CMPD_0712,Ethyl n-caproate,123-66-0,CCCCCC(=O)OCC,Polar Weak Hydrogen-Bonding Compounds,VALID,CCCCCC(=O)OCC,,2
+CMPD_0725,ethyl tetradecanoate,124-06-1,CCCCCCCCCCCCCC(=O)OCC,Polar Weak Hydrogen-Bonding Compounds,VALID,CCCCCCCCCCCCCC(=O)OCC,,2
+CMPD_0727,Ethyl tetradecyl acetate,,CCCCCCCCCCCCCC(=O)OCC,Polar Weak Hydrogen-Bonding Compounds,VALID,CCCCCCCCCCCCCC(=O)OCC,,2
+CMPD_0981,n-Nona decane,629-92-5,CCCCCCCCCCCCCCCCCCC,Non-Polar Compounds,VALID,CCCCCCCCCCCCCCCCCCC,,2
+CMPD_1012,Nonadecane,629-29-5,CCCCCCCCCCCCCCCCCCC,Non-Polar Compounds,VALID,CCCCCCCCCCCCCCCCCCC,,2
+CMPD_0195,"2,6-Diethyl aniline",579-66-8,CCc1cccc(CC)c1N,Polar Strong Hydrogen-Bonding Compounds,VALID,CCc1cccc(CC)c1N,,2
+CMPD_0196,"2,6-diethylaniline",579-66-8,CCc1cccc(CC)c1N,Polar Strong Hydrogen-Bonding Compounds,VALID,CCc1cccc(CC)c1N,,2
+CMPD_0883,Methyl diphenyl amine,1205-64-7,CN(c1ccccc1)c1ccccc1,Polar Weak Hydrogen-Bonding Compounds,VALID,CN(c1ccccc1)c1ccccc1,,2
+CMPD_0977,N-methyldiphenylamine,552-82-9,CN(c1ccccc1)c1ccccc1,Polar Weak Hydrogen-Bonding Compounds,VALID,CN(c1ccccc1)c1ccccc1,,2
+CMPD_0537,"cis-1,3-Dimethylcyclohexane",638-04-0,C[C@@H]1CCC[C@@H](C)C1,Non-Polar Compounds,VALID,C[C@@H]1CCC[C@@H](C)C1,,2
+CMPD_1201,"trans-1,3-dimethylcyclohexane",2207-03-6,C[C@@H]1CCC[C@@H](C)C1,Non-Polar Compounds,VALID,C[C@@H]1CCC[C@@H](C)C1,,2

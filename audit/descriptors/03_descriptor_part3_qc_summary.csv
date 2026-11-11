@@ -1,0 +1,11 @@
+Metric,Value
+Unique compounds,1276
+RDKit descriptors audited,217
+Total nonfinite descriptor cells,16
+Compounds with >=1 nonfinite descriptor,2
+Descriptors with >=1 nonfinite value,8
+Constant descriptors,25
+Near-zero-variance audit candidates,28
+High-correlation audit pairs,55
+Descriptors removed in Part 3,0
+Compounds removed in Part 3,0

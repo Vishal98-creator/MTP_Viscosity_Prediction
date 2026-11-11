@@ -1,0 +1,5 @@
+Property,Column,Missing_Compounds,Available_Compounds,Total_Compounds,Missing_Percent,Coverage_Percent
+Critical temperature (Tc),Final_Tc_K,39,1237,1276,3.0564263322884013,96.9435736677116
+Critical pressure (Pc),Final_Pc_MPa,39,1237,1276,3.0564263322884013,96.9435736677116
+Normal boiling point (Tb/NBP),Final_NBP_K,23,1253,1276,1.8025078369905956,98.1974921630094
+DeltaHvap at NBP,Final_DeltaHvap_NBP_kJ_mol,39,1237,1276,3.0564263322884013,96.9435736677116

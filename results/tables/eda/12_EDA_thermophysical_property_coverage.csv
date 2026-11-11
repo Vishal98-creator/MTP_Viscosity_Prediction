@@ -1,0 +1,5 @@
+Property,Column,Unique_Compounds_Available,Unique_Compounds_Total,Unique_Compound_Coverage_Percent,Measurement_Rows_Available,Measurement_Rows_Total,Measurement_Coverage_Percent
+Critical temperature (Tc),Final_Tc_K,1237,1276,96.9435736677116,10007,10202,98.0886100764556
+Critical pressure (Pc),Final_Pc_MPa,1237,1276,96.9435736677116,10007,10202,98.0886100764556
+Normal boiling point (Tb/NBP),Final_NBP_K,1253,1276,98.1974921630094,10082,10202,98.8237600470496
+DeltaHvap at NBP,Final_DeltaHvap_NBP_kJ_mol,1237,1276,96.9435736677116,10007,10202,98.0886100764556

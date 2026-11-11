@@ -1,0 +1,10 @@
+Metric,Value
+Unique compounds processed,1276
+RDKit descriptor count,217
+Descriptor calculation exceptions / None returns,0
+NaN descriptor cells,16
++inf descriptor cells,0
+-inf descriptor cells,0
+Compounds with >=1 nonfinite descriptor,2
+Descriptors with >=1 nonfinite value,8
+RDKit version,2026.09.1

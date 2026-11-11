@@ -1,0 +1,1381 @@
+Compound_ID,Alias,Alias_Type,Alias_Normalized
+CMPD_0001,(s)-(-)-Limonene,PREFERRED_NAME,(s)-(-)-limonene
+CMPD_0002,"1, 3-Bis(1-Isocynato-1-methylethyl) benzene",PREFERRED_NAME,"1, 3-bis(1-isocynato-1-methylethyl) benzene"
+CMPD_0003,"1, 3-Butadiene",PREFERRED_NAME,"1, 3-butadiene"
+CMPD_0004,"1, 3-Cyclohexadiene",PREFERRED_NAME,"1, 3-cyclohexadiene"
+CMPD_0005,"1,1,1,2-tetrachloro-2,2-difluoroethane",PREFERRED_NAME,"1,1,1,2-tetrachloro-2,2-difluoroethane"
+CMPD_0006,"1,1,1,2-tetrachloroethane",PREFERRED_NAME,"1,1,1,2-tetrachloroethane"
+CMPD_0007,"1,1,1,2-tetrafluoroethane",PREFERRED_NAME,"1,1,1,2-tetrafluoroethane"
+CMPD_0008,"1,1,1,3,3,3-hexamethyldisiloxane",PREFERRED_NAME,"1,1,1,3,3,3-hexamethyldisiloxane"
+CMPD_0009,"1,1,1,3,5,5,5-heptamethyl-3-trimethylsilanyloxy-trisiloxane",PREFERRED_NAME,"1,1,1,3,5,5,5-heptamethyl-3-trimethylsilanyloxy-trisiloxane"
+CMPD_0010,"1,1,1-Trichloroethane",PREFERRED_NAME,"1,1,1-trichloroethane"
+CMPD_0011,"1,1,1-Trifluoro acetone",PREFERRED_NAME,"1,1,1-trifluoro acetone"
+CMPD_0012,"1,1,1-Trifluoro isopropyl acetate",PREFERRED_NAME,"1,1,1-trifluoro isopropyl acetate"
+CMPD_0013,"1,1,1-Trifluoro isopropyl alcohol",PREFERRED_NAME,"1,1,1-trifluoro isopropyl alcohol"
+CMPD_0014,"1,1,1-Trifluoro-tert-butyl alcohol",PREFERRED_NAME,"1,1,1-trifluoro-tert-butyl alcohol"
+CMPD_0015,"1,1,1-Trifluoroethane (R143a)",PREFERRED_NAME,"1,1,1-trifluoroethane (r143a)"
+CMPD_0016,"1,1,2,2-Tetrabromo ethane",PREFERRED_NAME,"1,1,2,2-tetrabromo ethane"
+CMPD_0017,"1,1,2,2-Tetrachlorodifluoroethane",PREFERRED_NAME,"1,1,2,2-tetrachlorodifluoroethane"
+CMPD_0018,"1,1,2,2-Tetrachloroethane",PREFERRED_NAME,"1,1,2,2-tetrachloroethane"
+CMPD_0019,"1,1,2-Trichloroethane",PREFERRED_NAME,"1,1,2-trichloroethane"
+CMPD_0020,"1,1,2-Trifluoro-1,2,2-trichloro ethane",PREFERRED_NAME,"1,1,2-trifluoro-1,2,2-trichloro ethane"
+CMPD_0021,"1,1-Di-m-tolyl ethane",PREFERRED_NAME,"1,1-di-m-tolyl ethane"
+CMPD_0022,"1,1-Di-o-tolyl ethane",PREFERRED_NAME,"1,1-di-o-tolyl ethane"
+CMPD_0023,"1,1-Di-p-tolyl ethane",PREFERRED_NAME,"1,1-di-p-tolyl ethane"
+CMPD_0024,"1,1-Dibutoxyethane",PREFERRED_NAME,"1,1-dibutoxyethane"
+CMPD_0025,"1,1-Dichloro-1,2,2,2-tetrafluoroethane",PREFERRED_NAME,"1,1-dichloro-1,2,2,2-tetrafluoroethane"
+CMPD_0026,"1,1-dichloro-1-fluoroethane",PREFERRED_NAME,"1,1-dichloro-1-fluoroethane"
+CMPD_0027,"1,1-Dichloro-2,2-difluoro ethane",PREFERRED_NAME,"1,1-dichloro-2,2-difluoro ethane"
+CMPD_0028,"1,1-Dichloroethane",PREFERRED_NAME,"1,1-dichloroethane"
+CMPD_0029,"1,1-Dichloroethylene",PREFERRED_NAME,"1,1-dichloroethylene"
+CMPD_0030,"1,1-Diethoxyethane",PREFERRED_NAME,"1,1-diethoxyethane"
+CMPD_0031,"1,1-Difluoro ethyl acetate",PREFERRED_NAME,"1,1-difluoro ethyl acetate"
+CMPD_0032,"1,1-Difluoroethane (R152a)",PREFERRED_NAME,"1,1-difluoroethane (r152a)"
+CMPD_0032,"1,1-Difluoroethane",SYNONYM,"1,1-difluoroethane"
+CMPD_0033,"1,1-dimethylhydrazine",PREFERRED_NAME,"1,1-dimethylhydrazine"
+CMPD_0034,"1,1-Diphenylethane",PREFERRED_NAME,"1,1-diphenylethane"
+CMPD_0035,"1,2 Diamino propane",PREFERRED_NAME,"1,2 diamino propane"
+CMPD_0036,"1,2,3,4-Tetrahydro-2,6-dimethyl-7-octyl naphthalene",PREFERRED_NAME,"1,2,3,4-tetrahydro-2,6-dimethyl-7-octyl naphthalene"
+CMPD_0037,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",PREFERRED_NAME,"1,2,3,4-tetrahydro-5,8-dimethyl-1-octyl naphthalene"
+CMPD_0038,"1,2,3,4-Tetrahydro-6-butyl-7-hexyl naphthalene",PREFERRED_NAME,"1,2,3,4-tetrahydro-6-butyl-7-hexyl naphthalene"
+CMPD_0039,"1,2,3,4-Tetrahydro-7-butyl-1-hexyl naphthalene",PREFERRED_NAME,"1,2,3,4-tetrahydro-7-butyl-1-hexyl naphthalene"
+CMPD_0040,"1,2,3,4-tetrahydroquinoline",PREFERRED_NAME,"1,2,3,4-tetrahydroquinoline"
+CMPD_0041,"1,2,3-trichloropropane",PREFERRED_NAME,"1,2,3-trichloropropane"
+CMPD_0042,"1,2,3-trimethylbenzene",PREFERRED_NAME,"1,2,3-trimethylbenzene"
+CMPD_0043,"1,2,3-tris-(hexanoyloxy)-propane",PREFERRED_NAME,"1,2,3-tris-(hexanoyloxy)-propane"
+CMPD_0044,"1,2,3-tris-(propionyloxy)-propane",PREFERRED_NAME,"1,2,3-tris-(propionyloxy)-propane"
+CMPD_0045,"1,2,4-trichlorobenzene",PREFERRED_NAME,"1,2,4-trichlorobenzene"
+CMPD_0046,"1,2,4-Trimethylbenzene",PREFERRED_NAME,"1,2,4-trimethylbenzene"
+CMPD_0047,"1,2-acetylene dibromide",PREFERRED_NAME,"1,2-acetylene dibromide"
+CMPD_0048,"1,2-butanediol",PREFERRED_NAME,"1,2-butanediol"
+CMPD_0049,"1,2-Dibromo ethane",PREFERRED_NAME,"1,2-dibromo ethane"
+CMPD_0050,"1,2-Dibromo ethylene",PREFERRED_NAME,"1,2-dibromo ethylene"
+CMPD_0051,"1,2-dibromo-2-methylpropane",PREFERRED_NAME,"1,2-dibromo-2-methylpropane"
+CMPD_0051,"1,2-Dibromo-2-methyl propane",SYNONYM,"1,2-dibromo-2-methyl propane"
+CMPD_0052,"1,2-dibromotetrafluoroethane",PREFERRED_NAME,"1,2-dibromotetrafluoroethane"
+CMPD_0053,"1,2-Dichloro benzene",PREFERRED_NAME,"1,2-dichloro benzene"
+CMPD_0054,"1,2-Dichloro tetrafluoro ethane",PREFERRED_NAME,"1,2-dichloro tetrafluoro ethane"
+CMPD_0055,"1,2-Dichloroethane",PREFERRED_NAME,"1,2-dichloroethane"
+CMPD_0055,"1,2-Dichloro ethane",SYNONYM,"1,2-dichloro ethane"
+CMPD_0055,Ethylene chloride,SYNONYM,ethylene chloride
+CMPD_0056,"1,2-Dichloropropane",PREFERRED_NAME,"1,2-dichloropropane"
+CMPD_0057,"1,2-Difluoro ethane",PREFERRED_NAME,"1,2-difluoro ethane"
+CMPD_0058,"1,2-Dimethoxybenzene",PREFERRED_NAME,"1,2-dimethoxybenzene"
+CMPD_0059,"1,2-dimethoxyethane",PREFERRED_NAME,"1,2-dimethoxyethane"
+CMPD_0059,Ethylene glycol dimethyl ether,SYNONYM,ethylene glycol dimethyl ether
+CMPD_0060,"1,2-Diphenylbenzene",PREFERRED_NAME,"1,2-diphenylbenzene"
+CMPD_0061,"1,2-diphenylethane",PREFERRED_NAME,"1,2-diphenylethane"
+CMPD_0062,"1,2-Epoxybutane",PREFERRED_NAME,"1,2-epoxybutane"
+CMPD_0063,"1,2-Phenylene diamine",PREFERRED_NAME,"1,2-phenylene diamine"
+CMPD_0064,"1,2-Propylene oxide",PREFERRED_NAME,"1,2-propylene oxide"
+CMPD_0065,"1,3-Dichloro benzene",PREFERRED_NAME,"1,3-dichloro benzene"
+CMPD_0066,"1,3-Difluoro benzene",PREFERRED_NAME,"1,3-difluoro benzene"
+CMPD_0067,"1,3-Dimethoxy benzene",PREFERRED_NAME,"1,3-dimethoxy benzene"
+CMPD_0068,"1,3-Dimethyl-3,4,5,6-tetrahydro-2 (1H) pyrimidinone",PREFERRED_NAME,"1,3-dimethyl-3,4,5,6-tetrahydro-2 (1h) pyrimidinone"
+CMPD_0069,"1,3-Dinitrobenzene",PREFERRED_NAME,"1,3-dinitrobenzene"
+CMPD_0070,"1,3-dioxolane",PREFERRED_NAME,"1,3-dioxolane"
+CMPD_0071,"1,3-Propane sulfone",PREFERRED_NAME,"1,3-propane sulfone"
+CMPD_0072,"1,3-Propanediol",PREFERRED_NAME,"1,3-propanediol"
+CMPD_0073,"1,4 Dibromo benzene",PREFERRED_NAME,"1,4 dibromo benzene"
+CMPD_0074,"1,4-Dichloro benzene",PREFERRED_NAME,"1,4-dichloro benzene"
+CMPD_0075,"1,4-Dichlorobutane",PREFERRED_NAME,"1,4-dichlorobutane"
+CMPD_0076,"1,4-diethylbenzene",PREFERRED_NAME,"1,4-diethylbenzene"
+CMPD_0077,"1,4-Difluorobenzene",PREFERRED_NAME,"1,4-difluorobenzene"
+CMPD_0078,"1,4-Dimethoxy benzene",PREFERRED_NAME,"1,4-dimethoxy benzene"
+CMPD_0079,"1,4-Dimethyl-5-octyl decahydro naphthalene",PREFERRED_NAME,"1,4-dimethyl-5-octyl decahydro naphthalene"
+CMPD_0080,"1,4-Dimethyl]-5-octyl naphthalene",PREFERRED_NAME,"1,4-dimethyl]-5-octyl naphthalene"
+CMPD_0081,"1,4-Dioxane",PREFERRED_NAME,"1,4-dioxane"
+CMPD_0082,"1,5-Hexadiene",PREFERRED_NAME,"1,5-hexadiene"
+CMPD_0083,"1,8-cineole",PREFERRED_NAME,"1,8-cineole"
+CMPD_0084,1-(I[socyanato-1-methylethy])-3-(1-ethylethenyl) benzene,PREFERRED_NAME,1-(i[socyanato-1-methylethy])-3-(1-ethylethenyl) benzene
+CMPD_0085,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,PREFERRED_NAME,1-(isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene
+CMPD_0086,1-0-Tolyl-1-p-tolyl ethane,PREFERRED_NAME,1-0-tolyl-1-p-tolyl ethane
+CMPD_0087,"1-Bromo-2,-2-difluoro ethane",PREFERRED_NAME,"1-bromo-2,-2-difluoro ethane"
+CMPD_0088,1-Bromo-2-methylpropane,PREFERRED_NAME,1-bromo-2-methylpropane
+CMPD_0089,1-Bromobutane,PREFERRED_NAME,1-bromobutane
+CMPD_0090,1-Bromodecane,PREFERRED_NAME,1-bromodecane
+CMPD_0091,1-Bromoheptane,PREFERRED_NAME,1-bromoheptane
+CMPD_0092,1-Bromohexadecane,PREFERRED_NAME,1-bromohexadecane
+CMPD_0093,1-Bromohexane,PREFERRED_NAME,1-bromohexane
+CMPD_0094,1-Bromooctane,PREFERRED_NAME,1-bromooctane
+CMPD_0095,1-Bromopentane,PREFERRED_NAME,1-bromopentane
+CMPD_0096,1-Butanethiol,PREFERRED_NAME,1-butanethiol
+CMPD_0097,1-Butanol,PREFERRED_NAME,1-butanol
+CMPD_0098,1-Butene,PREFERRED_NAME,1-butene
+CMPD_0099,1-chloro-2-methoxyethane,PREFERRED_NAME,1-chloro-2-methoxyethane
+CMPD_0100,1-Chloro-2-methylpropane,PREFERRED_NAME,1-chloro-2-methylpropane
+CMPD_0100,1-Chloro-2-methyl propane,SYNONYM,1-chloro-2-methyl propane
+CMPD_0101,1-chloro-2-nitrobenzene,PREFERRED_NAME,1-chloro-2-nitrobenzene
+CMPD_0102,1-chloro-4-nitrobenzene,PREFERRED_NAME,1-chloro-4-nitrobenzene
+CMPD_0103,1-Chlorobutane,PREFERRED_NAME,1-chlorobutane
+CMPD_0104,1-Chlorodifluoro ethane,PREFERRED_NAME,1-chlorodifluoro ethane
+CMPD_0105,1-Chloroheptane,PREFERRED_NAME,1-chloroheptane
+CMPD_0106,1-Chlorohexadecane,PREFERRED_NAME,1-chlorohexadecane
+CMPD_0107,1-Chlorohexane,PREFERRED_NAME,1-chlorohexane
+CMPD_0108,1-Chloronaphthalene,PREFERRED_NAME,1-chloronaphthalene
+CMPD_0109,1-Chlorooctane,PREFERRED_NAME,1-chlorooctane
+CMPD_0110,1-Chloropentane,PREFERRED_NAME,1-chloropentane
+CMPD_0111,1-Decanol,PREFERRED_NAME,1-decanol
+CMPD_0112,1-dodecanol,PREFERRED_NAME,1-dodecanol
+CMPD_0113,1-Dodecene,PREFERRED_NAME,1-dodecene
+CMPD_0114,1-eicosene,PREFERRED_NAME,1-eicosene
+CMPD_0115,1-fluoro-1-chloroethane,PREFERRED_NAME,1-fluoro-1-chloroethane
+CMPD_0116,1-Fluoro-2-nitrobenzene,PREFERRED_NAME,1-fluoro-2-nitrobenzene
+CMPD_0117,1-Fluoro-3-nitrobenzene,PREFERRED_NAME,1-fluoro-3-nitrobenzene
+CMPD_0118,1-Fluoro-4-nitrobenzene,PREFERRED_NAME,1-fluoro-4-nitrobenzene
+CMPD_0119,1-Fluorohexane,PREFERRED_NAME,1-fluorohexane
+CMPD_0120,1-Fluoropentane,PREFERRED_NAME,1-fluoropentane
+CMPD_0121,1-Hepta decene,PREFERRED_NAME,1-hepta decene
+CMPD_0122,1-Heptanol,PREFERRED_NAME,1-heptanol
+CMPD_0123,1-Heptene,PREFERRED_NAME,1-heptene
+CMPD_0124,1-hexadecene,PREFERRED_NAME,1-hexadecene
+CMPD_0125,1-Hexanethiol,PREFERRED_NAME,1-hexanethiol
+CMPD_0126,1-Hexanol,PREFERRED_NAME,1-hexanol
+CMPD_0127,1-Hexyne,PREFERRED_NAME,1-hexyne
+CMPD_0128,1-Iodobutane,PREFERRED_NAME,1-iodobutane
+CMPD_0129,1-Iodohexane,PREFERRED_NAME,1-iodohexane
+CMPD_0130,1-lodopropane,PREFERRED_NAME,1-lodopropane
+CMPD_0131,1-m-Tolyl-1-o-tolylethane,PREFERRED_NAME,1-m-tolyl-1-o-tolylethane
+CMPD_0132,1-m-Tolyl-1-p-tolyl ethane,PREFERRED_NAME,1-m-tolyl-1-p-tolyl ethane
+CMPD_0133,1-Menthol,PREFERRED_NAME,1-menthol
+CMPD_0134,1-methoxy-2-hydroxypropane,PREFERRED_NAME,1-methoxy-2-hydroxypropane
+CMPD_0135,1-Methylcyclohex-1-ene,PREFERRED_NAME,1-methylcyclohex-1-ene
+CMPD_0136,1-n-hexylnaphthalene,PREFERRED_NAME,1-n-hexylnaphthalene
+CMPD_0137,1-nitropropane,PREFERRED_NAME,1-nitropropane
+CMPD_0138,1-Nonanethiol,PREFERRED_NAME,1-nonanethiol
+CMPD_0139,1-Nonanol,PREFERRED_NAME,1-nonanol
+CMPD_0140,1-Nonene,PREFERRED_NAME,1-nonene
+CMPD_0141,1-Nonodecene,PREFERRED_NAME,1-nonodecene
+CMPD_0142,1-Octa decene,PREFERRED_NAME,1-octa decene
+CMPD_0143,1-Octanethiol,PREFERRED_NAME,1-octanethiol
+CMPD_0144,1-Octanol,PREFERRED_NAME,1-octanol
+CMPD_0145,1-Octene,PREFERRED_NAME,1-octene
+CMPD_0146,1-p-Propyl phenyl-p-tolylethane,PREFERRED_NAME,1-p-propyl phenyl-p-tolylethane
+CMPD_0147,1-Pentadodecene,PREFERRED_NAME,1-pentadodecene
+CMPD_0148,1-Pentanol,PREFERRED_NAME,1-pentanol
+CMPD_0148,d-amyl alcohol,SYNONYM,d-amyl alcohol
+CMPD_0149,1-Pentene,PREFERRED_NAME,1-pentene
+CMPD_0150,1-Propanethiol,PREFERRED_NAME,1-propanethiol
+CMPD_0151,1-Propanol,PREFERRED_NAME,1-propanol
+CMPD_0151,n-Propyl alcohol,SYNONYM,n-propyl alcohol
+CMPD_0152,1-Tetra decene,PREFERRED_NAME,1-tetra decene
+CMPD_0153,1-undecanol,PREFERRED_NAME,1-undecanol
+CMPD_0154,1-Undecene,PREFERRED_NAME,1-undecene
+CMPD_0155,1-vinyl-2-pyrrolidone,PREFERRED_NAME,1-vinyl-2-pyrrolidone
+CMPD_0156,1-α-Naphthylpentadecane,PREFERRED_NAME,1-α-naphthylpentadecane
+CMPD_0157,"2,2,2-Trifluoroethanol",PREFERRED_NAME,"2,2,2-trifluoroethanol"
+CMPD_0158,"2,2,3-Trimethylbutane",PREFERRED_NAME,"2,2,3-trimethylbutane"
+CMPD_0159,"2,2,3-Trimethylpentane",PREFERRED_NAME,"2,2,3-trimethylpentane"
+CMPD_0160,"2,2,4,4,6,6,8,8,10,10,12,12,14,14-tetradecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane",PREFERRED_NAME,"2,2,4,4,6,6,8,8,10,10,12,12,14,14-tetradecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane"
+CMPD_0161,"2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane",PREFERRED_NAME,"2,2,4,4,6,6,8,8,10,10,12,12-dodecamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane"
+CMPD_0162,"2,2,4,4,6,6-hexamethyl-3-oxa-2,4,6-trisila-heptane",PREFERRED_NAME,"2,2,4,4,6,6-hexamethyl-3-oxa-2,4,6-trisila-heptane"
+CMPD_0163,"2,2,4,4-tetramethylpentane",PREFERRED_NAME,"2,2,4,4-tetramethylpentane"
+CMPD_0164,"2,2,4-trimethyl-heptane",PREFERRED_NAME,"2,2,4-trimethyl-heptane"
+CMPD_0165,"2,2,4-Trimethylpentane",PREFERRED_NAME,"2,2,4-trimethylpentane"
+CMPD_0166,"2,2-Di-p-tolylbutane",PREFERRED_NAME,"2,2-di-p-tolylbutane"
+CMPD_0167,"2,2-Dichloropropane",PREFERRED_NAME,"2,2-dichloropropane"
+CMPD_0168,"2,2-Difluoroethyl alcohol",PREFERRED_NAME,"2,2-difluoroethyl alcohol"
+CMPD_0169,"2,2-dimethylbutane",PREFERRED_NAME,"2,2-dimethylbutane"
+CMPD_0169,"2,2-Dimethyl butane",SYNONYM,"2,2-dimethyl butane"
+CMPD_0170,"2,2-dimethylhexane",PREFERRED_NAME,"2,2-dimethylhexane"
+CMPD_0171,"2,2-Dimethylpropane",PREFERRED_NAME,"2,2-dimethylpropane"
+CMPD_0172,"2,2_x0005_-Dichloroethyl ether",PREFERRED_NAME,"2,2_x0005_-dichloroethyl ether"
+CMPD_0173,"2,3,3-trimethylpentane",PREFERRED_NAME,"2,3,3-trimethylpentane"
+CMPD_0174,"2,3-Dimethyl-1,3-butadiene",PREFERRED_NAME,"2,3-dimethyl-1,3-butadiene"
+CMPD_0175,"2,3-Dimethylbutane",PREFERRED_NAME,"2,3-dimethylbutane"
+CMPD_0176,"2,3-Dimethylpentane",PREFERRED_NAME,"2,3-dimethylpentane"
+CMPD_0177,"2,4,6-trimethyl-decane",PREFERRED_NAME,"2,4,6-trimethyl-decane"
+CMPD_0178,"2,4,6-trimethyl-dodecane",PREFERRED_NAME,"2,4,6-trimethyl-dodecane"
+CMPD_0179,"2,4,6-trimethyl-heptadecane",PREFERRED_NAME,"2,4,6-trimethyl-heptadecane"
+CMPD_0180,"2,4,6-trimethyl-octane",PREFERRED_NAME,"2,4,6-trimethyl-octane"
+CMPD_0181,"2,4,6-trimethyl-pentadecane",PREFERRED_NAME,"2,4,6-trimethyl-pentadecane"
+CMPD_0182,"2,4,6-trimethyl-tridecane",PREFERRED_NAME,"2,4,6-trimethyl-tridecane"
+CMPD_0183,"2,4,6-trimethylpyridine",PREFERRED_NAME,"2,4,6-trimethylpyridine"
+CMPD_0184,"2,4-Dimethyl sulfolane",PREFERRED_NAME,"2,4-dimethyl sulfolane"
+CMPD_0185,"2,4-Dimethyl-3-pentanone",PREFERRED_NAME,"2,4-dimethyl-3-pentanone"
+CMPD_0186,"2,4-dimethylpentane",PREFERRED_NAME,"2,4-dimethylpentane"
+CMPD_0187,"2,4-Dimethylpyridine",PREFERRED_NAME,"2,4-dimethylpyridine"
+CMPD_0188,"2,4-dinitrotoluene",PREFERRED_NAME,"2,4-dinitrotoluene"
+CMPD_0189,"2,4-Pentanedione",PREFERRED_NAME,"2,4-pentanedione"
+CMPD_0190,"2,5-Difluoro aniline",PREFERRED_NAME,"2,5-difluoro aniline"
+CMPD_0191,"2,5-dimethylhexane",PREFERRED_NAME,"2,5-dimethylhexane"
+CMPD_0192,"2,5-Dimethylphenol",PREFERRED_NAME,"2,5-dimethylphenol"
+CMPD_0193,"2,5-dinitrotoluene",PREFERRED_NAME,"2,5-dinitrotoluene"
+CMPD_0194,"2,6-di-tert-butyl-p-cresol",PREFERRED_NAME,"2,6-di-tert-butyl-p-cresol"
+CMPD_0195,"2,6-Diethyl aniline",PREFERRED_NAME,"2,6-diethyl aniline"
+CMPD_0196,"2,6-diethylaniline",PREFERRED_NAME,"2,6-diethylaniline"
+CMPD_0197,"2,6-Dimethy] aniline",PREFERRED_NAME,"2,6-dimethy] aniline"
+CMPD_0198,"2,6-Dimethyl pyridine-N-oxide",PREFERRED_NAME,"2,6-dimethyl pyridine-n-oxide"
+CMPD_0199,"2,6-Dimethyl-3-octyl decahydro naphthalene",PREFERRED_NAME,"2,6-dimethyl-3-octyl decahydro naphthalene"
+CMPD_0200,"2,6-Dimethyl-4-heptanone",PREFERRED_NAME,"2,6-dimethyl-4-heptanone"
+CMPD_0201,"2,6-lutidine",PREFERRED_NAME,"2,6-lutidine"
+CMPD_0202,"2,7-dimethyloctane",PREFERRED_NAME,"2,7-dimethyloctane"
+CMPD_0202,"2,7-Dimethyl octane",SYNONYM,"2,7-dimethyl octane"
+CMPD_0203,2-(2-Methoxyethoxy)ethanol,PREFERRED_NAME,2-(2-methoxyethoxy)ethanol
+CMPD_0203,Di ethylene glycol monomethyl ether,SYNONYM,di ethylene glycol monomethyl ether
+CMPD_0204,2-Amino-2-methyl-1-propanol,PREFERRED_NAME,2-amino-2-methyl-1-propanol
+CMPD_0205,2-Amyl undecanol,PREFERRED_NAME,2-amyl undecanol
+CMPD_0206,2-Amyl undecy] acetate,PREFERRED_NAME,2-amyl undecy] acetate
+CMPD_0207,2-Bromo aniline,PREFERRED_NAME,2-bromo aniline
+CMPD_0208,2-Bromopropane,PREFERRED_NAME,2-bromopropane
+CMPD_0209,2-Bromopyridine,PREFERRED_NAME,2-bromopyridine
+CMPD_0210,2-Bromotoluene,PREFERRED_NAME,2-bromotoluene
+CMPD_0211,2-Butanethiol,PREFERRED_NAME,2-butanethiol
+CMPD_0212,2-butanol,PREFERRED_NAME,2-butanol
+CMPD_0213,2-Butoxyethanol,PREFERRED_NAME,2-butoxyethanol
+CMPD_0214,2-Butyl dodecanol,PREFERRED_NAME,2-butyl dodecanol
+CMPD_0215,2-Butyl-3-hexyl decahydro naphthalene,PREFERRED_NAME,2-butyl-3-hexyl decahydro naphthalene
+CMPD_0216,2-Butyl-3-hexyl naphthalene,PREFERRED_NAME,2-butyl-3-hexyl naphthalene
+CMPD_0217,2-Chloro phenyl methyl ether,PREFERRED_NAME,2-chloro phenyl methyl ether
+CMPD_0218,"2-chloro-1,1,1,2-tetrafluoroethane",PREFERRED_NAME,"2-chloro-1,1,1,2-tetrafluoroethane"
+CMPD_0219,2-Chloro-2-methylbutane,PREFERRED_NAME,2-chloro-2-methylbutane
+CMPD_0220,2-Chloro-2-methylpropane,PREFERRED_NAME,2-chloro-2-methylpropane
+CMPD_0221,2-Chloro-6-methy] aniline,PREFERRED_NAME,2-chloro-6-methy] aniline
+CMPD_0222,2-chloroaniline,PREFERRED_NAME,2-chloroaniline
+CMPD_0223,2-Chlorobutane,PREFERRED_NAME,2-chlorobutane
+CMPD_0224,2-chloroethanol,PREFERRED_NAME,2-chloroethanol
+CMPD_0225,2-Chlorooctane,PREFERRED_NAME,2-chlorooctane
+CMPD_0226,2-Chloropropane,PREFERRED_NAME,2-chloropropane
+CMPD_0227,2-Chloropyridine,PREFERRED_NAME,2-chloropyridine
+CMPD_0228,2-chlorotoluene,PREFERRED_NAME,2-chlorotoluene
+CMPD_0229,2-Cyanopyridine,PREFERRED_NAME,2-cyanopyridine
+CMPD_0230,2-dimethylaminoethanol,PREFERRED_NAME,2-dimethylaminoethanol
+CMPD_0231,2-Ethoxybenzenamine,PREFERRED_NAME,2-ethoxybenzenamine
+CMPD_0232,2-Ethoxyethanol,PREFERRED_NAME,2-ethoxyethanol
+CMPD_0233,2-Ethoxytoluene,PREFERRED_NAME,2-ethoxytoluene
+CMPD_0234,2-Ethyl-1-butanol,PREFERRED_NAME,2-ethyl-1-butanol
+CMPD_0235,2-ethyl-1-hexanol,PREFERRED_NAME,2-ethyl-1-hexanol
+CMPD_0236,2-Ethyl-l-hexene,PREFERRED_NAME,2-ethyl-l-hexene
+CMPD_0237,2-Ethylaniline,PREFERRED_NAME,2-ethylaniline
+CMPD_0238,2-Ethylbutanoic acid,PREFERRED_NAME,2-ethylbutanoic acid
+CMPD_0239,2-ethylhexaldehyde,PREFERRED_NAME,2-ethylhexaldehyde
+CMPD_0240,2-Fluoroaniline,PREFERRED_NAME,2-fluoroaniline
+CMPD_0241,2-Fluoroethanol,PREFERRED_NAME,2-fluoroethanol
+CMPD_0242,2-Fluorophenetole,PREFERRED_NAME,2-fluorophenetole
+CMPD_0243,2-Fluorotoluene,PREFERRED_NAME,2-fluorotoluene
+CMPD_0244,2-Heptanethiol,PREFERRED_NAME,2-heptanethiol
+CMPD_0245,2-Heptanol,PREFERRED_NAME,2-heptanol
+CMPD_0246,2-Heptanone,PREFERRED_NAME,2-heptanone
+CMPD_0247,2-Heptyl nonanol,PREFERRED_NAME,2-heptyl nonanol
+CMPD_0248,2-Heptyl nonyl acetate,PREFERRED_NAME,2-heptyl nonyl acetate
+CMPD_0249,2-Hexadecanol,PREFERRED_NAME,2-hexadecanol
+CMPD_0250,2-Hexadecyl acetate,PREFERRED_NAME,2-hexadecyl acetate
+CMPD_0251,2-Hexanethiol,PREFERRED_NAME,2-hexanethiol
+CMPD_0252,2-hexanol,PREFERRED_NAME,2-hexanol
+CMPD_0253,2-Hydroxy acetophenone,PREFERRED_NAME,2-hydroxy acetophenone
+CMPD_0254,2-Methoxyethanol,PREFERRED_NAME,2-methoxyethanol
+CMPD_0254,Ethylene glycol monomethyl ether,SYNONYM,ethylene glycol monomethyl ether
+CMPD_0255,2-Methoxyphenol,PREFERRED_NAME,2-methoxyphenol
+CMPD_0256,2-methy Ihexane,PREFERRED_NAME,2-methy ihexane
+CMPD_0256,Isoheptane,SYNONYM,isoheptane
+CMPD_0257,2-Methyl benzenamine,PREFERRED_NAME,2-methyl benzenamine
+CMPD_0258,2-Methyl benzonitrile,PREFERRED_NAME,2-methyl benzonitrile
+CMPD_0259,2-Methyl butane,PREFERRED_NAME,2-methyl butane
+CMPD_0260,2-Methyl octane-2-thiol,PREFERRED_NAME,2-methyl octane-2-thiol
+CMPD_0261,2-Methyl pentadecyl acetate,PREFERRED_NAME,2-methyl pentadecyl acetate
+CMPD_0262,"2-Methyl-1,3-butadiene",PREFERRED_NAME,"2-methyl-1,3-butadiene"
+CMPD_0263,2-Methyl-1-butanoi,PREFERRED_NAME,2-methyl-1-butanoi
+CMPD_0264,2-Methyl-1-butanol (optically active),PREFERRED_NAME,2-methyl-1-butanol (optically active)
+CMPD_0265,2-Methyl-1-heptanol,PREFERRED_NAME,2-methyl-1-heptanol
+CMPD_0266,2-Methyl-1-pentanol,PREFERRED_NAME,2-methyl-1-pentanol
+CMPD_0267,2-Methyl-2-butanethiol,PREFERRED_NAME,2-methyl-2-butanethiol
+CMPD_0268,2-Methyl-2-butene,PREFERRED_NAME,2-methyl-2-butene
+CMPD_0269,2-Methyl-2-hexanol,PREFERRED_NAME,2-methyl-2-hexanol
+CMPD_0270,2-Methyl-2-propanethiol,PREFERRED_NAME,2-methyl-2-propanethiol
+CMPD_0271,2-methyl-2-propanol,PREFERRED_NAME,2-methyl-2-propanol
+CMPD_0272,2-Methyl-3-heptanoi,PREFERRED_NAME,2-methyl-3-heptanoi
+CMPD_0273,2-Methyl-4-heptanol,PREFERRED_NAME,2-methyl-4-heptanol
+CMPD_0274,2-Methyl-5-heptanol,PREFERRED_NAME,2-methyl-5-heptanol
+CMPD_0275,2-Methyl-6-ethyl aniline,PREFERRED_NAME,2-methyl-6-ethyl aniline
+CMPD_0276,2-Methyl-7-heptanol,PREFERRED_NAME,2-methyl-7-heptanol
+CMPD_0277,2-Methyl-l-pentene,PREFERRED_NAME,2-methyl-l-pentene
+CMPD_0278,2-Methyl-l-propanol,PREFERRED_NAME,2-methyl-l-propanol
+CMPD_0279,2-methylaminoethanol,PREFERRED_NAME,2-methylaminoethanol
+CMPD_0280,2-Methylbutyl acetate,PREFERRED_NAME,2-methylbutyl acetate
+CMPD_0281,2-methylbutyric acid,PREFERRED_NAME,2-methylbutyric acid
+CMPD_0282,2-Methylheptane,PREFERRED_NAME,2-methylheptane
+CMPD_0283,2-methyloctane,PREFERRED_NAME,2-methyloctane
+CMPD_0284,2-methylpentaldehyde,PREFERRED_NAME,2-methylpentaldehyde
+CMPD_0285,2-methylpentane,PREFERRED_NAME,2-methylpentane
+CMPD_0286,2-Methyltetrahydrofuran,PREFERRED_NAME,2-methyltetrahydrofuran
+CMPD_0287,2-methyltridecane,PREFERRED_NAME,2-methyltridecane
+CMPD_0288,2-methylundecane,PREFERRED_NAME,2-methylundecane
+CMPD_0289,2-Nitro-2-butene,PREFERRED_NAME,2-nitro-2-butene
+CMPD_0290,2-Nitro-2-heptene,PREFERRED_NAME,2-nitro-2-heptene
+CMPD_0291,2-Nitro-2-hexene,PREFERRED_NAME,2-nitro-2-hexene
+CMPD_0292,2-Nitro-2-nonene,PREFERRED_NAME,2-nitro-2-nonene
+CMPD_0293,2-Nitro-2-octene,PREFERRED_NAME,2-nitro-2-octene
+CMPD_0294,2-Nitro-2-pentene,PREFERRED_NAME,2-nitro-2-pentene
+CMPD_0295,2-Nitrophenyl methyl ether,PREFERRED_NAME,2-nitrophenyl methyl ether
+CMPD_0296,2-nitropropane,PREFERRED_NAME,2-nitropropane
+CMPD_0297,2-Nitroresorcinol,PREFERRED_NAME,2-nitroresorcinol
+CMPD_0298,2-Nitrotoluene,PREFERRED_NAME,2-nitrotoluene
+CMPD_0299,2-Nonanethiol,PREFERRED_NAME,2-nonanethiol
+CMPD_0300,2-Octanethiol,PREFERRED_NAME,2-octanethiol
+CMPD_0301,2-p-Propyl phenyl-2-p-tolylbutane,PREFERRED_NAME,2-p-propyl phenyl-2-p-tolylbutane
+CMPD_0302,2-Pentanethiol,PREFERRED_NAME,2-pentanethiol
+CMPD_0303,2-Pentanol,PREFERRED_NAME,2-pentanol
+CMPD_0304,2-Pentanone,PREFERRED_NAME,2-pentanone
+CMPD_0305,2-Pentene,PREFERRED_NAME,2-pentene
+CMPD_0306,2-Phenyl-1-propanol,PREFERRED_NAME,2-phenyl-1-propanol
+CMPD_0307,2-Phenylacetamide,PREFERRED_NAME,2-phenylacetamide
+CMPD_0308,2-Picoline,PREFERRED_NAME,2-picoline
+CMPD_0309,2-Picoline N-oxide,PREFERRED_NAME,2-picoline n-oxide
+CMPD_0310,2-Propanamine,PREFERRED_NAME,2-propanamine
+CMPD_0311,2-Propanethiol,PREFERRED_NAME,2-propanethiol
+CMPD_0312,2-Propanol,PREFERRED_NAME,2-propanol
+CMPD_0313,2-Propyl tridecanol,PREFERRED_NAME,2-propyl tridecanol
+CMPD_0314,2-Propyl tridecyl acetate,PREFERRED_NAME,2-propyl tridecyl acetate
+CMPD_0315,2-Propyn-1-ol,PREFERRED_NAME,2-propyn-1-ol
+CMPD_0316,2-pyrrolidinone,PREFERRED_NAME,2-pyrrolidinone
+CMPD_0317,2-Undecanone,PREFERRED_NAME,2-undecanone
+CMPD_0318,2-vinylpyridine,PREFERRED_NAME,2-vinylpyridine
+CMPD_0319,"3,3,3-Trifluoroethanol",PREFERRED_NAME,"3,3,3-trifluoroethanol"
+CMPD_0320,"3,3-diethyl-1,1,1,5,5,5-hexamethyl-trisiloxane",PREFERRED_NAME,"3,3-diethyl-1,1,1,5,5,5-hexamethyl-trisiloxane"
+CMPD_0321,"3,3-Diethylpentane",PREFERRED_NAME,"3,3-diethylpentane"
+CMPD_0322,"3,3-Dimethyl-2-butanol",PREFERRED_NAME,"3,3-dimethyl-2-butanol"
+CMPD_0323,"3,3-dimethylpentane",PREFERRED_NAME,"3,3-dimethylpentane"
+CMPD_0324,"3,4-Dimethylphenol",PREFERRED_NAME,"3,4-dimethylphenol"
+CMPD_0325,"3,5,5-trimethylhexan-1-ol",PREFERRED_NAME,"3,5,5-trimethylhexan-1-ol"
+CMPD_0326,"3,5,5-trimethylhexanal",PREFERRED_NAME,"3,5,5-trimethylhexanal"
+CMPD_0327,"3,5-Dimethylphenol",PREFERRED_NAME,"3,5-dimethylphenol"
+CMPD_0328,"3,5-dinitrotoluene",PREFERRED_NAME,"3,5-dinitrotoluene"
+CMPD_0329,3-[sopropylsydnone,PREFERRED_NAME,3-[sopropylsydnone
+CMPD_0330,3-Bromoaniline,PREFERRED_NAME,3-bromoaniline
+CMPD_0331,3-bromopropylene,PREFERRED_NAME,3-bromopropylene
+CMPD_0331,Allyl bromide,SYNONYM,allyl bromide
+CMPD_0332,3-Bromotoluene,PREFERRED_NAME,3-bromotoluene
+CMPD_0333,3-Butenoic acid,PREFERRED_NAME,3-butenoic acid
+CMPD_0334,3-Butyl-2-oxazolidone,PREFERRED_NAME,3-butyl-2-oxazolidone
+CMPD_0335,3-Chloronitrobenzene,PREFERRED_NAME,3-chloronitrobenzene
+CMPD_0336,3-Chlorophenol,PREFERRED_NAME,3-chlorophenol
+CMPD_0337,3-Chlorotoluene,PREFERRED_NAME,3-chlorotoluene
+CMPD_0338,3-Cyanopyridine,PREFERRED_NAME,3-cyanopyridine
+CMPD_0339,3-Ethoxy benzenamine,PREFERRED_NAME,3-ethoxy benzenamine
+CMPD_0340,3-Ethoxytoluene,PREFERRED_NAME,3-ethoxytoluene
+CMPD_0341,"3-ethyl-1,1,1,5,5,5-hexamethyl-3-trimethylsilanyloxy-trisiloxane",PREFERRED_NAME,"3-ethyl-1,1,1,5,5,5-hexamethyl-3-trimethylsilanyloxy-trisiloxane"
+CMPD_0342,3-Ethyl-2-oxazolidionone,PREFERRED_NAME,3-ethyl-2-oxazolidionone
+CMPD_0343,3-ethylhexane,PREFERRED_NAME,3-ethylhexane
+CMPD_0344,3-Fluoroaniline,PREFERRED_NAME,3-fluoroaniline
+CMPD_0345,3-Fluorophenetole,PREFERRED_NAME,3-fluorophenetole
+CMPD_0346,3-Fluorotoluene,PREFERRED_NAME,3-fluorotoluene
+CMPD_0347,3-heptanol,PREFERRED_NAME,3-heptanol
+CMPD_0348,3-heptanone,PREFERRED_NAME,3-heptanone
+CMPD_0349,3-hexanol,PREFERRED_NAME,3-hexanol
+CMPD_0350,3-Hydroxy acetophenone,PREFERRED_NAME,3-hydroxy acetophenone
+CMPD_0351,3-iodopropylene,PREFERRED_NAME,3-iodopropylene
+CMPD_0351,Allyl iodide,SYNONYM,allyl iodide
+CMPD_0352,3-Isopropyl-2-oxazolidinone,PREFERRED_NAME,3-isopropyl-2-oxazolidinone
+CMPD_0353,3-Methoxyphenol,PREFERRED_NAME,3-methoxyphenol
+CMPD_0354,3-Methyl benzenamine,PREFERRED_NAME,3-methyl benzenamine
+CMPD_0355,3-Methyl benzonitrile,PREFERRED_NAME,3-methyl benzonitrile
+CMPD_0356,3-Methyl cyclohexanol,PREFERRED_NAME,3-methyl cyclohexanol
+CMPD_0357,3-Methyl cyclohexanone,PREFERRED_NAME,3-methyl cyclohexanone
+CMPD_0358,3-Methyl hexane,PREFERRED_NAME,3-methyl hexane
+CMPD_0359,3-Methyl pentane,PREFERRED_NAME,3-methyl pentane
+CMPD_0360,3-Methyl sulfolane,PREFERRED_NAME,3-methyl sulfolane
+CMPD_0361,3-Methyl sydnone,PREFERRED_NAME,3-methyl sydnone
+CMPD_0362,3-Methyl-1-butanol (optically inactive),PREFERRED_NAME,3-methyl-1-butanol (optically inactive)
+CMPD_0363,3-Methyl-1-heptanol,PREFERRED_NAME,3-methyl-1-heptanol
+CMPD_0364,3-methyl-1-pentanol,PREFERRED_NAME,3-methyl-1-pentanol
+CMPD_0365,3-Methyl-2-butanol,PREFERRED_NAME,3-methyl-2-butanol
+CMPD_0366,3-Methyl-2-heptanol,PREFERRED_NAME,3-methyl-2-heptanol
+CMPD_0367,3-Methyl-2-oxazolidinone,PREFERRED_NAME,3-methyl-2-oxazolidinone
+CMPD_0368,3-Methyl-3-heptanol,PREFERRED_NAME,3-methyl-3-heptanol
+CMPD_0369,3-Methyl-3-pentanol,PREFERRED_NAME,3-methyl-3-pentanol
+CMPD_0370,3-Methyl-4-heptanol,PREFERRED_NAME,3-methyl-4-heptanol
+CMPD_0371,3-Methyl-5-heptanol,PREFERRED_NAME,3-methyl-5-heptanol
+CMPD_0372,3-Methyl-6-heptanol,PREFERRED_NAME,3-methyl-6-heptanol
+CMPD_0373,3-Methyl-7-heptanol,PREFERRED_NAME,3-methyl-7-heptanol
+CMPD_0374,3-Methylcyclopentene,PREFERRED_NAME,3-methylcyclopentene
+CMPD_0375,3-n-Propyl-4-methylsydnone,PREFERRED_NAME,3-n-propyl-4-methylsydnone
+CMPD_0376,3-Nitro-2-heptene,PREFERRED_NAME,3-nitro-2-heptene
+CMPD_0377,3-Nitro-2-hexene,PREFERRED_NAME,3-nitro-2-hexene
+CMPD_0378,3-Nitro-2-nonene,PREFERRED_NAME,3-nitro-2-nonene
+CMPD_0379,3-Nitro-2-octene,PREFERRED_NAME,3-nitro-2-octene
+CMPD_0380,3-Nitro-2-pentene,PREFERRED_NAME,3-nitro-2-pentene
+CMPD_0381,3-Nitro-3-heptene,PREFERRED_NAME,3-nitro-3-heptene
+CMPD_0382,3-Nitro-3-hexene,PREFERRED_NAME,3-nitro-3-hexene
+CMPD_0383,3-Nitro-3-nonene,PREFERRED_NAME,3-nitro-3-nonene
+CMPD_0384,3-Nitro-3-octene,PREFERRED_NAME,3-nitro-3-octene
+CMPD_0385,3-Nitrotoluene,PREFERRED_NAME,3-nitrotoluene
+CMPD_0386,3-Pentanol,PREFERRED_NAME,3-pentanol
+CMPD_0387,3-phenyl-1-propanol,PREFERRED_NAME,3-phenyl-1-propanol
+CMPD_0388,3-phenylpropylamine,PREFERRED_NAME,3-phenylpropylamine
+CMPD_0389,3-Picoline N-oxide,PREFERRED_NAME,3-picoline n-oxide
+CMPD_0390,3-tert-Butyl-2-oxazolidinone,PREFERRED_NAME,3-tert-butyl-2-oxazolidinone
+CMPD_0391,"4,4'-diaminodiphenylmethane",PREFERRED_NAME,"4,4'-diaminodiphenylmethane"
+CMPD_0392,"4,4-Dimethyl-2-oxazolidinone",PREFERRED_NAME,"4,4-dimethyl-2-oxazolidinone"
+CMPD_0393,4-Bromoaniline,PREFERRED_NAME,4-bromoaniline
+CMPD_0394,4-Bromotoluene,PREFERRED_NAME,4-bromotoluene
+CMPD_0395,4-Chloroaniline,PREFERRED_NAME,4-chloroaniline
+CMPD_0396,4-Chlorobromobenzene,PREFERRED_NAME,4-chlorobromobenzene
+CMPD_0397,4-Chloroiodobenzene,PREFERRED_NAME,4-chloroiodobenzene
+CMPD_0398,4-Chlorophenol,PREFERRED_NAME,4-chlorophenol
+CMPD_0399,4-chlorotoluene,PREFERRED_NAME,4-chlorotoluene
+CMPD_0400,4-Cyanopyridine,PREFERRED_NAME,4-cyanopyridine
+CMPD_0401,4-Ethoxy benzenamine,PREFERRED_NAME,4-ethoxy benzenamine
+CMPD_0402,4-Ethoxy toluene,PREFERRED_NAME,4-ethoxy toluene
+CMPD_0403,4-Ethyl-2-oxazolidinone,PREFERRED_NAME,4-ethyl-2-oxazolidinone
+CMPD_0404,4-Fluoroaniline,PREFERRED_NAME,4-fluoroaniline
+CMPD_0405,4-Fluorophenetole,PREFERRED_NAME,4-fluorophenetole
+CMPD_0406,4-Fluorotoluene,PREFERRED_NAME,4-fluorotoluene
+CMPD_0407,4-Heptanol,PREFERRED_NAME,4-heptanol
+CMPD_0408,4-Hydroxy benzaldehyde,PREFERRED_NAME,4-hydroxy benzaldehyde
+CMPD_0409,4-hydroxyacetophenone,PREFERRED_NAME,4-hydroxyacetophenone
+CMPD_0410,4-Methoxy phenol,PREFERRED_NAME,4-methoxy phenol
+CMPD_0411,4-Methyl benzenamine,PREFERRED_NAME,4-methyl benzenamine
+CMPD_0412,4-Methyl benzonitrile,PREFERRED_NAME,4-methyl benzonitrile
+CMPD_0413,4-Methyl cyclohexanol,PREFERRED_NAME,4-methyl cyclohexanol
+CMPD_0414,4-Methyl cyclohexanone,PREFERRED_NAME,4-methyl cyclohexanone
+CMPD_0415,4-Methyl-2-pentanol,PREFERRED_NAME,4-methyl-2-pentanol
+CMPD_0416,4-Methyl-2-pentanone,PREFERRED_NAME,4-methyl-2-pentanone
+CMPD_0417,4-methyl-2-pentyl acetate,PREFERRED_NAME,4-methyl-2-pentyl acetate
+CMPD_0418,4-Methyl-3-heptanol,PREFERRED_NAME,4-methyl-3-heptanol
+CMPD_0419,4-methylpyridine,PREFERRED_NAME,4-methylpyridine
+CMPD_0420,4-Nitro-3-heptene,PREFERRED_NAME,4-nitro-3-heptene
+CMPD_0421,4-Nitro-3-nonene,PREFERRED_NAME,4-nitro-3-nonene
+CMPD_0422,4-Nitro-3-octene,PREFERRED_NAME,4-nitro-3-octene
+CMPD_0423,4-Nitro-4-nonene,PREFERRED_NAME,4-nitro-4-nonene
+CMPD_0424,4-Nitro-4-octene,PREFERRED_NAME,4-nitro-4-octene
+CMPD_0425,4-Nitrotoluene,PREFERRED_NAME,4-nitrotoluene
+CMPD_0426,4-vinyltoluene,PREFERRED_NAME,4-vinyltoluene
+CMPD_0427,5-methyl-2-hexanone,PREFERRED_NAME,5-methyl-2-hexanone
+CMPD_0428,5-Methyl-2-oxazolidinone,PREFERRED_NAME,5-methyl-2-oxazolidinone
+CMPD_0429,5-Nitro-4-nonene,PREFERRED_NAME,5-nitro-4-nonene
+CMPD_0430,5-Nonanone,PREFERRED_NAME,5-nonanone
+CMPD_0431,"6,8,10-triethyl-2,2,4,4,6,8,10,12,12,14,14-undecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane",PREFERRED_NAME,"6,8,10-triethyl-2,2,4,4,6,8,10,12,12,14,14-undecamethyl-5,7,9,11-tetraoxa-2,4,6,8,10,12,14-heptasila-pentadecane"
+CMPD_0432,"6,8-diethyl-2,2,4,4,6,8,10,10,12,12-decamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane",PREFERRED_NAME,"6,8-diethyl-2,2,4,4,6,8,10,10,12,12-decamethyl-5,7,9-trioxa-2,4,6,8,10,12-hexasila-tridecane"
+CMPD_0433,7-Butyl-1-hexyl decahydro naphthalene,PREFERRED_NAME,7-butyl-1-hexyl decahydro naphthalene
+CMPD_0434,"7-n-Hexadecyl spiro(4,5)decane",PREFERRED_NAME,"7-n-hexadecyl spiro(4,5)decane"
+CMPD_0435,9-(2-Phenylethyl)heptadecane,PREFERRED_NAME,9-(2-phenylethyl)heptadecane
+CMPD_0436,"a,,a,a,-Trifluorotoluene",PREFERRED_NAME,"a,,a,a,-trifluorotoluene"
+CMPD_0437,a-Pinene,PREFERRED_NAME,a-pinene
+CMPD_0438,Acetaldehyde,PREFERRED_NAME,acetaldehyde
+CMPD_0439,Acetamide,PREFERRED_NAME,acetamide
+CMPD_0440,acetanilide,PREFERRED_NAME,acetanilide
+CMPD_0441,Acetic acid,PREFERRED_NAME,acetic acid
+CMPD_0441,Ethanoic acid,SYNONYM,ethanoic acid
+CMPD_0442,"Acetic acid, allyl ester",PREFERRED_NAME,"acetic acid, allyl ester"
+CMPD_0443,acetic anhydride,PREFERRED_NAME,acetic anhydride
+CMPD_0444,Acetone,PREFERRED_NAME,acetone
+CMPD_0445,Acetonitrile,PREFERRED_NAME,acetonitrile
+CMPD_0446,Acetophenone,PREFERRED_NAME,acetophenone
+CMPD_0447,Acetyl chloride,PREFERRED_NAME,acetyl chloride
+CMPD_0448,Acrolein,PREFERRED_NAME,acrolein
+CMPD_0449,Acrylamide,PREFERRED_NAME,acrylamide
+CMPD_0450,acrylic acid,PREFERRED_NAME,acrylic acid
+CMPD_0451,acrylonitrile,PREFERRED_NAME,acrylonitrile
+CMPD_0452,Adiponitrile,PREFERRED_NAME,adiponitrile
+CMPD_0453,allyl alcohol,PREFERRED_NAME,allyl alcohol
+CMPD_0454,Allyl chloride,PREFERRED_NAME,allyl chloride
+CMPD_0455,Allyl chloroformate,PREFERRED_NAME,allyl chloroformate
+CMPD_0456,Allyl ether,PREFERRED_NAME,allyl ether
+CMPD_0457,allyl thiocyanate,PREFERRED_NAME,allyl thiocyanate
+CMPD_0457,Allyl thiocynate,SYNONYM,allyl thiocynate
+CMPD_0458,allylamine,PREFERRED_NAME,allylamine
+CMPD_0459,allylaniline,PREFERRED_NAME,allylaniline
+CMPD_0460,Alpha-methyl styrene,PREFERRED_NAME,alpha-methyl styrene
+CMPD_0461,alpha-methylbenzyl alcohol,PREFERRED_NAME,alpha-methylbenzyl alcohol
+CMPD_0462,Amyl amine,PREFERRED_NAME,amyl amine
+CMPD_0463,Amyl butyrate,PREFERRED_NAME,amyl butyrate
+CMPD_0464,aniline,PREFERRED_NAME,aniline
+CMPD_0465,Anisole,PREFERRED_NAME,anisole
+CMPD_0466,B-Pinene,PREFERRED_NAME,b-pinene
+CMPD_0467,Benzaldehyde,PREFERRED_NAME,benzaldehyde
+CMPD_0468,Benzene,PREFERRED_NAME,benzene
+CMPD_0469,Benzoic acid,PREFERRED_NAME,benzoic acid
+CMPD_0470,Benzonitrile,PREFERRED_NAME,benzonitrile
+CMPD_0471,Benzophenone,PREFERRED_NAME,benzophenone
+CMPD_0472,Benzotrichloride,PREFERRED_NAME,benzotrichloride
+CMPD_0473,Benzoyl bromide,PREFERRED_NAME,benzoyl bromide
+CMPD_0474,benzoyl chloride,PREFERRED_NAME,benzoyl chloride
+CMPD_0475,benzyl acetate,PREFERRED_NAME,benzyl acetate
+CMPD_0476,benzyl alcohol,PREFERRED_NAME,benzyl alcohol
+CMPD_0477,Benzyl amine,PREFERRED_NAME,benzyl amine
+CMPD_0478,benzyl benzoate,PREFERRED_NAME,benzyl benzoate
+CMPD_0479,Benzyl chloride,PREFERRED_NAME,benzyl chloride
+CMPD_0480,Benzyl chloroformate,PREFERRED_NAME,benzyl chloroformate
+CMPD_0481,benzyl cyanide,PREFERRED_NAME,benzyl cyanide
+CMPD_0482,Benzyl ether,PREFERRED_NAME,benzyl ether
+CMPD_0483,benzyl methyl ether,PREFERRED_NAME,benzyl methyl ether
+CMPD_0484,Benzylaniline,PREFERRED_NAME,benzylaniline
+CMPD_0485,bicyclohexyl,PREFERRED_NAME,bicyclohexyl
+CMPD_0486,Biphenyl,PREFERRED_NAME,biphenyl
+CMPD_0487,Bis(2-chloro-1-methylethyl) ether,PREFERRED_NAME,bis(2-chloro-1-methylethyl) ether
+CMPD_0488,Bis(2-ethylhexyl) phthalate,PREFERRED_NAME,bis(2-ethylhexyl) phthalate
+CMPD_0489,Bis(dimethylamino)phosphoryl chloride,PREFERRED_NAME,bis(dimethylamino)phosphoryl chloride
+CMPD_0490,bromal,PREFERRED_NAME,bromal
+CMPD_0491,bromal hydrate,PREFERRED_NAME,bromal hydrate
+CMPD_0492,bromobenzene,PREFERRED_NAME,bromobenzene
+CMPD_0493,bromoform,PREFERRED_NAME,bromoform
+CMPD_0494,Bromotrichloromethane,PREFERRED_NAME,bromotrichloromethane
+CMPD_0495,Butane,PREFERRED_NAME,butane
+CMPD_0496,Butanoic acid,PREFERRED_NAME,butanoic acid
+CMPD_0497,Butyl acetate,PREFERRED_NAME,butyl acetate
+CMPD_0497,butyl ethanoate,SYNONYM,butyl ethanoate
+CMPD_0498,Butyl acrylate,PREFERRED_NAME,butyl acrylate
+CMPD_0499,Butyl amine,PREFERRED_NAME,butyl amine
+CMPD_0500,Butyl butyrate,PREFERRED_NAME,butyl butyrate
+CMPD_0501,Butyl dodecylacetate,PREFERRED_NAME,butyl dodecylacetate
+CMPD_0502,Butyl ether,PREFERRED_NAME,butyl ether
+CMPD_0503,Butyl ethyl ether,PREFERRED_NAME,butyl ethyl ether
+CMPD_0504,Butyl formate,PREFERRED_NAME,butyl formate
+CMPD_0505,Butyl methyl ether,PREFERRED_NAME,butyl methyl ether
+CMPD_0506,butyl octadecanoate,PREFERRED_NAME,butyl octadecanoate
+CMPD_0507,butyl pentanoate,PREFERRED_NAME,butyl pentanoate
+CMPD_0507,Butyl valerate,SYNONYM,butyl valerate
+CMPD_0508,Butyl phenyl ether,PREFERRED_NAME,butyl phenyl ether
+CMPD_0509,Butyl propionate,PREFERRED_NAME,butyl propionate
+CMPD_0509,butyl propanoate,SYNONYM,butyl propanoate
+CMPD_0510,Butyl sydnone,PREFERRED_NAME,butyl sydnone
+CMPD_0511,Butyraldehyde,PREFERRED_NAME,butyraldehyde
+CMPD_0512,Butyramide,PREFERRED_NAME,butyramide
+CMPD_0513,Butyric acid,PREFERRED_NAME,butyric acid
+CMPD_0513,n-butyric acid,SYNONYM,n-butyric acid
+CMPD_0514,butyric acid 1-methyl-decyl ester,PREFERRED_NAME,butyric acid 1-methyl-decyl ester
+CMPD_0515,Butyric anhydride,PREFERRED_NAME,butyric anhydride
+CMPD_0516,Butyronitrile,PREFERRED_NAME,butyronitrile
+CMPD_0517,Butyryl chloride,PREFERRED_NAME,butyryl chloride
+CMPD_0518,Camphor,PREFERRED_NAME,camphor
+CMPD_0519,caproic acid,PREFERRED_NAME,caproic acid
+CMPD_0520,Caprolactam,PREFERRED_NAME,caprolactam
+CMPD_0521,Caprophenone,PREFERRED_NAME,caprophenone
+CMPD_0522,carbon disulfide,PREFERRED_NAME,carbon disulfide
+CMPD_0523,Carbon tetrachloride,PREFERRED_NAME,carbon tetrachloride
+CMPD_0524,carbonic acid dihexyl ester,PREFERRED_NAME,carbonic acid dihexyl ester
+CMPD_0525,Catechol 3,PREFERRED_NAME,catechol 3
+CMPD_0526,cetyl alcohol,PREFERRED_NAME,cetyl alcohol
+CMPD_0527,chloral,PREFERRED_NAME,chloral
+CMPD_0528,Chloroacetic acid,PREFERRED_NAME,chloroacetic acid
+CMPD_0529,Chlorobenzene,PREFERRED_NAME,chlorobenzene
+CMPD_0530,Chlorodifluoromethane,PREFERRED_NAME,chlorodifluoromethane
+CMPD_0531,Chlorofluoromethane,PREFERRED_NAME,chlorofluoromethane
+CMPD_0532,Chloroform,PREFERRED_NAME,chloroform
+CMPD_0533,cinnamaldehyde,PREFERRED_NAME,cinnamaldehyde
+CMPD_0534,"cis-1,2-Dichloroethylene",PREFERRED_NAME,"cis-1,2-dichloroethylene"
+CMPD_0535,"cis-1,2-dimethylcyclohexane",PREFERRED_NAME,"cis-1,2-dimethylcyclohexane"
+CMPD_0536,"cis-1,3,5-Trimethylcyclohexane",PREFERRED_NAME,"cis-1,3,5-trimethylcyclohexane"
+CMPD_0537,"cis-1,3-Dimethylcyclohexane",PREFERRED_NAME,"cis-1,3-dimethylcyclohexane"
+CMPD_0538,"cis-1,4-dimethylcyclohexane",PREFERRED_NAME,"cis-1,4-dimethylcyclohexane"
+CMPD_0539,cis-2-methylcyclohexanol,PREFERRED_NAME,cis-2-methylcyclohexanol
+CMPD_0540,cis-2-pentene,PREFERRED_NAME,cis-2-pentene
+CMPD_0541,cis-3-Methylcyclohexanol,PREFERRED_NAME,cis-3-methylcyclohexanol
+CMPD_0542,cis-4-methylcyclohexanol,PREFERRED_NAME,cis-4-methylcyclohexanol
+CMPD_0543,cis-decahydronaphthalene,PREFERRED_NAME,cis-decahydronaphthalene
+CMPD_0543,cis-Decahydro naphthalene,SYNONYM,cis-decahydro naphthalene
+CMPD_0544,Citronellol,PREFERRED_NAME,citronellol
+CMPD_0545,cyclobutanecarboxylic acid,PREFERRED_NAME,cyclobutanecarboxylic acid
+CMPD_0546,Cyclobutanone,PREFERRED_NAME,cyclobutanone
+CMPD_0547,cycloheptane,PREFERRED_NAME,cycloheptane
+CMPD_0548,cycloheptene,PREFERRED_NAME,cycloheptene
+CMPD_0549,Cyclohexane,PREFERRED_NAME,cyclohexane
+CMPD_0550,cyclohexanol,PREFERRED_NAME,cyclohexanol
+CMPD_0551,cyclohexanone,PREFERRED_NAME,cyclohexanone
+CMPD_0552,cyclohexene,PREFERRED_NAME,cyclohexene
+CMPD_0553,cyclohexyl acetate,PREFERRED_NAME,cyclohexyl acetate
+CMPD_0554,Cyclohexyl amine,PREFERRED_NAME,cyclohexyl amine
+CMPD_0555,Cyclohexyl bromide,PREFERRED_NAME,cyclohexyl bromide
+CMPD_0556,Cyclohexyl chloride,PREFERRED_NAME,cyclohexyl chloride
+CMPD_0556,Chlorocyclohexane,SYNONYM,chlorocyclohexane
+CMPD_0557,Cyclohexyl methacrylate,PREFERRED_NAME,cyclohexyl methacrylate
+CMPD_0558,cyclooctane,PREFERRED_NAME,cyclooctane
+CMPD_0559,Cyclooctatetraene,PREFERRED_NAME,cyclooctatetraene
+CMPD_0560,cyclooctene,PREFERRED_NAME,cyclooctene
+CMPD_0561,cyclopentadiene,PREFERRED_NAME,cyclopentadiene
+CMPD_0562,cyclopentane,PREFERRED_NAME,cyclopentane
+CMPD_0563,Cyclopentanethiol,PREFERRED_NAME,cyclopentanethiol
+CMPD_0564,Cyclopentanol,PREFERRED_NAME,cyclopentanol
+CMPD_0565,Cyclopentanone,PREFERRED_NAME,cyclopentanone
+CMPD_0566,cyclopentene,PREFERRED_NAME,cyclopentene
+CMPD_0567,d-carvol,PREFERRED_NAME,d-carvol
+CMPD_0568,d-sec-octyl alcohol,PREFERRED_NAME,d-sec-octyl alcohol
+CMPD_0569,Decafluoro bipheny!,PREFERRED_NAME,decafluoro bipheny!
+CMPD_0570,decahydronaphthalene,PREFERRED_NAME,decahydronaphthalene
+CMPD_0570,Decahydro naphthalene,SYNONYM,decahydro naphthalene
+CMPD_0571,Decamethylcyclopentasiloxane,PREFERRED_NAME,decamethylcyclopentasiloxane
+CMPD_0572,Decamethyltetrasiloxane,PREFERRED_NAME,decamethyltetrasiloxane
+CMPD_0573,"decan-1,10-diol",PREFERRED_NAME,"decan-1,10-diol"
+CMPD_0574,decanedioic acid bis-(2-ethyl-hexyl) ester,PREFERRED_NAME,decanedioic acid bis-(2-ethyl-hexyl) ester
+CMPD_0575,decanedioic acid bis-(3-methyl-butyl) ester,PREFERRED_NAME,decanedioic acid bis-(3-methyl-butyl) ester
+CMPD_0576,decanedioic acid diethyl ester,PREFERRED_NAME,decanedioic acid diethyl ester
+CMPD_0577,decanedioic acid dihexyl ester,PREFERRED_NAME,decanedioic acid dihexyl ester
+CMPD_0578,Decanoic acid,PREFERRED_NAME,decanoic acid
+CMPD_0579,Decene,PREFERRED_NAME,decene
+CMPD_0580,Decyl cyclo pentane,PREFERRED_NAME,decyl cyclo pentane
+CMPD_0581,decyl ethanoate,PREFERRED_NAME,decyl ethanoate
+CMPD_0582,Deet,PREFERRED_NAME,deet
+CMPD_0583,di(2-ethylhexyl)adipate,PREFERRED_NAME,di(2-ethylhexyl)adipate
+CMPD_0584,di-n-butyl phthalate,PREFERRED_NAME,di-n-butyl phthalate
+CMPD_0584,Dibutyl phthalate,SYNONYM,dibutyl phthalate
+CMPD_0585,di-n-butyl sulfide,PREFERRED_NAME,di-n-butyl sulfide
+CMPD_0586,di-n-heptyl phthalate,PREFERRED_NAME,di-n-heptyl phthalate
+CMPD_0587,Di-tert-butyl ether,PREFERRED_NAME,di-tert-butyl ether
+CMPD_0588,diacetone alcohol,PREFERRED_NAME,diacetone alcohol
+CMPD_0589,diallyl maleate,PREFERRED_NAME,diallyl maleate
+CMPD_0590,Diallyl phthalate,PREFERRED_NAME,diallyl phthalate
+CMPD_0591,Diamylketoxime,PREFERRED_NAME,diamylketoxime
+CMPD_0592,dibenzylamine,PREFERRED_NAME,dibenzylamine
+CMPD_0593,Dibromotetrafluoroethane,PREFERRED_NAME,dibromotetrafluoroethane
+CMPD_0594,Dibutyl amine,PREFERRED_NAME,dibutyl amine
+CMPD_0595,Dibutyl carbonate,PREFERRED_NAME,dibutyl carbonate
+CMPD_0596,dibutyl maleate,PREFERRED_NAME,dibutyl maleate
+CMPD_0596,Dibutylmaleate,SYNONYM,dibutylmaleate
+CMPD_0597,dibutyl sebacate,PREFERRED_NAME,dibutyl sebacate
+CMPD_0598,Dichloroacetic acid,PREFERRED_NAME,dichloroacetic acid
+CMPD_0599,Dichlorofluoromethane,PREFERRED_NAME,dichlorofluoromethane
+CMPD_0600,Dichloromethane,PREFERRED_NAME,dichloromethane
+CMPD_0600,Methylene chloride,SYNONYM,methylene chloride
+CMPD_0601,Diclorodifluoromethane,PREFERRED_NAME,diclorodifluoromethane
+CMPD_0601,Dichlorodifluoromethane,SYNONYM,dichlorodifluoromethane
+CMPD_0601,Freon-12,SYNONYM,freon-12
+CMPD_0602,Dicyclopentadiene,PREFERRED_NAME,dicyclopentadiene
+CMPD_0603,Diethoxymethane,PREFERRED_NAME,diethoxymethane
+CMPD_0604,diethyl adipate,PREFERRED_NAME,diethyl adipate
+CMPD_0605,Diethyl carbonate,PREFERRED_NAME,diethyl carbonate
+CMPD_0606,"diethyl cyclopropane 1,1-dicarboxylate",PREFERRED_NAME,"diethyl cyclopropane 1,1-dicarboxylate"
+CMPD_0607,diethyl dimethylmalonate,PREFERRED_NAME,diethyl dimethylmalonate
+CMPD_0608,Diethyl disulfide,PREFERRED_NAME,diethyl disulfide
+CMPD_0609,Diethyl ethyl phosphonate,PREFERRED_NAME,diethyl ethyl phosphonate
+CMPD_0610,diethyl fumarate,PREFERRED_NAME,diethyl fumarate
+CMPD_0611,diethyl glutarate,PREFERRED_NAME,diethyl glutarate
+CMPD_0612,diethyl ketone,PREFERRED_NAME,diethyl ketone
+CMPD_0612,3-Pentanone,SYNONYM,3-pentanone
+CMPD_0613,diethyl maleate,PREFERRED_NAME,diethyl maleate
+CMPD_0614,diethyl malonate,PREFERRED_NAME,diethyl malonate
+CMPD_0615,diethyl n-pimelate,PREFERRED_NAME,diethyl n-pimelate
+CMPD_0616,diethyl oxalate,PREFERRED_NAME,diethyl oxalate
+CMPD_0617,diethyl phthalate,PREFERRED_NAME,diethyl phthalate
+CMPD_0618,diethyl suberate,PREFERRED_NAME,diethyl suberate
+CMPD_0619,diethyl succinate,PREFERRED_NAME,diethyl succinate
+CMPD_0620,diethylamine,PREFERRED_NAME,diethylamine
+CMPD_0621,Diethylaminoethanol,PREFERRED_NAME,diethylaminoethanol
+CMPD_0622,"diethylcyclobutane-1,1-dicarboxylate",PREFERRED_NAME,"diethylcyclobutane-1,1-dicarboxylate"
+CMPD_0623,Diethylene glycol diethyl ether,PREFERRED_NAME,diethylene glycol diethyl ether
+CMPD_0623,Di ethylene glycol diethyl ether,SYNONYM,di ethylene glycol diethyl ether
+CMPD_0624,Diethylene glycol dinitrate,PREFERRED_NAME,diethylene glycol dinitrate
+CMPD_0625,Diethylene Glycol Ethyl Ether,PREFERRED_NAME,diethylene glycol ethyl ether
+CMPD_0626,Diethylene glycol hexyl ether,PREFERRED_NAME,diethylene glycol hexyl ether
+CMPD_0627,Diethylene glycol mono-n-butyl ether,PREFERRED_NAME,diethylene glycol mono-n-butyl ether
+CMPD_0628,Diethylene glycol monobutyl ether acetate,PREFERRED_NAME,diethylene glycol monobutyl ether acetate
+CMPD_0629,diethylene glycol monopropyl ether,PREFERRED_NAME,diethylene glycol monopropyl ether
+CMPD_0630,Diethylenetriamine,PREFERRED_NAME,diethylenetriamine
+CMPD_0631,Diethylsulfate,PREFERRED_NAME,diethylsulfate
+CMPD_0632,Difluoro methane,PREFERRED_NAME,difluoro methane
+CMPD_0633,Difluoroacetic acid,PREFERRED_NAME,difluoroacetic acid
+CMPD_0634,Diglyme,PREFERRED_NAME,diglyme
+CMPD_0634,Diethylene glycol dimethyl ether,SYNONYM,diethylene glycol dimethyl ether
+CMPD_0634,Di ethylene glycol dimethyl ether,SYNONYM,di ethylene glycol dimethyl ether
+CMPD_0635,Diheptyl amine,PREFERRED_NAME,diheptyl amine
+CMPD_0636,dihexyl adipate,PREFERRED_NAME,dihexyl adipate
+CMPD_0637,diiodomethane,PREFERRED_NAME,diiodomethane
+CMPD_0638,Diisobutyl amine,PREFERRED_NAME,diisobutyl amine
+CMPD_0639,Diisobutyl phthalate,PREFERRED_NAME,diisobutyl phthalate
+CMPD_0640,diisodecyl phthalate,PREFERRED_NAME,diisodecyl phthalate
+CMPD_0641,diisononyl phthalate,PREFERRED_NAME,diisononyl phthalate
+CMPD_0642,Diisopentyl amine,PREFERRED_NAME,diisopentyl amine
+CMPD_0643,Diisopropanolamine,PREFERRED_NAME,diisopropanolamine
+CMPD_0644,Diisopropyl ether,PREFERRED_NAME,diisopropyl ether
+CMPD_0644,Diisopropenyl,SYNONYM,diisopropenyl
+CMPD_0645,Diisopropyl amine,PREFERRED_NAME,diisopropyl amine
+CMPD_0646,Dimethenamid-p,PREFERRED_NAME,dimethenamid-p
+CMPD_0647,Dimethoxymethane,PREFERRED_NAME,dimethoxymethane
+CMPD_0648,Dimethyl amine,PREFERRED_NAME,dimethyl amine
+CMPD_0649,Dimethyl carbonate,PREFERRED_NAME,dimethyl carbonate
+CMPD_0650,Dimethyl disulfide,PREFERRED_NAME,dimethyl disulfide
+CMPD_0651,Dimethyl hexahydroterephthalate,PREFERRED_NAME,dimethyl hexahydroterephthalate
+CMPD_0652,Dimethyl hexanedioate,PREFERRED_NAME,dimethyl hexanedioate
+CMPD_0653,dimethyl maleate,PREFERRED_NAME,dimethyl maleate
+CMPD_0654,dimethyl phthalate,PREFERRED_NAME,dimethyl phthalate
+CMPD_0655,dimethyl sulfate,PREFERRED_NAME,dimethyl sulfate
+CMPD_0656,Dimethyl sulfite,PREFERRED_NAME,dimethyl sulfite
+CMPD_0657,dimethyl-Å’Â±-naphthylamine,PREFERRED_NAME,dimethyl-å’â±-naphthylamine
+CMPD_0658,dimethylmalonate,PREFERRED_NAME,dimethylmalonate
+CMPD_0659,dioctyl adipate,PREFERRED_NAME,dioctyl adipate
+CMPD_0660,Dipentyl amine,PREFERRED_NAME,dipentyl amine
+CMPD_0661,Dipentyl o-phthalate,PREFERRED_NAME,dipentyl o-phthalate
+CMPD_0662,Dipheny! methane,PREFERRED_NAME,dipheny! methane
+CMPD_0663,diphenyl ether,PREFERRED_NAME,diphenyl ether
+CMPD_0664,diphenylamine,PREFERRED_NAME,diphenylamine
+CMPD_0664,Diphenyl amine,SYNONYM,diphenyl amine
+CMPD_0665,Dipropyl amine,PREFERRED_NAME,dipropyl amine
+CMPD_0666,dipropyl carbonate,PREFERRED_NAME,dipropyl carbonate
+CMPD_0667,dipropyl ketone,PREFERRED_NAME,dipropyl ketone
+CMPD_0668,dipropylacetic acid,PREFERRED_NAME,dipropylacetic acid
+CMPD_0669,Dipropylene glycol butyl ether,PREFERRED_NAME,dipropylene glycol butyl ether
+CMPD_0670,Dipropylene glycol ethyl ether,PREFERRED_NAME,dipropylene glycol ethyl ether
+CMPD_0671,Dipropylene glycol methyl ether,PREFERRED_NAME,dipropylene glycol methyl ether
+CMPD_0672,dipropylene glycol n-butyl ether,PREFERRED_NAME,dipropylene glycol n-butyl ether
+CMPD_0673,dodecamethylpentasiloxane,PREFERRED_NAME,dodecamethylpentasiloxane
+CMPD_0674,Dodecanoic acid,PREFERRED_NAME,dodecanoic acid
+CMPD_0675,dodecanoic acid 1-methyl-hexyl ester,PREFERRED_NAME,dodecanoic acid 1-methyl-hexyl ester
+CMPD_0676,dodecanoic acid 1-methyl-nonyl ester,PREFERRED_NAME,dodecanoic acid 1-methyl-nonyl ester
+CMPD_0677,dodecanoic acid 1-methyl-pentyl ester,PREFERRED_NAME,dodecanoic acid 1-methyl-pentyl ester
+CMPD_0678,Dodecyl benzene,PREFERRED_NAME,dodecyl benzene
+CMPD_0679,Dodecyl cyclo pentane,PREFERRED_NAME,dodecyl cyclo pentane
+CMPD_0680,Dodecyl thiopalmitate,PREFERRED_NAME,dodecyl thiopalmitate
+CMPD_0681,Ethane,PREFERRED_NAME,ethane
+CMPD_0682,Ethanethiol,PREFERRED_NAME,ethanethiol
+CMPD_0683,Ethanol,PREFERRED_NAME,ethanol
+CMPD_0684,ethyl a-methylbutyrate,PREFERRED_NAME,ethyl a-methylbutyrate
+CMPD_0685,Ethyl acetate,PREFERRED_NAME,ethyl acetate
+CMPD_0686,ethyl acetoacetate,PREFERRED_NAME,ethyl acetoacetate
+CMPD_0687,ethyl anthranilate,PREFERRED_NAME,ethyl anthranilate
+CMPD_0688,Ethyl benzoate,PREFERRED_NAME,ethyl benzoate
+CMPD_0689,Ethyl bromide,PREFERRED_NAME,ethyl bromide
+CMPD_0689,Bromoethane,SYNONYM,bromoethane
+CMPD_0690,Ethyl butyrate,PREFERRED_NAME,ethyl butyrate
+CMPD_0690,Ethyl butanoate,SYNONYM,ethyl butanoate
+CMPD_0691,Ethyl caprate,PREFERRED_NAME,ethyl caprate
+CMPD_0692,Ethyl caproate,PREFERRED_NAME,ethyl caproate
+CMPD_0693,Ethyl chloride,PREFERRED_NAME,ethyl chloride
+CMPD_0694,Ethyl chloroacetate,PREFERRED_NAME,ethyl chloroacetate
+CMPD_0695,Ethyl cyanoacetate,PREFERRED_NAME,ethyl cyanoacetate
+CMPD_0696,ethyl cyclobutanecarboxylate,PREFERRED_NAME,ethyl cyclobutanecarboxylate
+CMPD_0697,Ethyl cyclohexane,PREFERRED_NAME,ethyl cyclohexane
+CMPD_0698,ethyl cyclohexanecarboxylate,PREFERRED_NAME,ethyl cyclohexanecarboxylate
+CMPD_0699,ethyl diethylacetoacetate,PREFERRED_NAME,ethyl diethylacetoacetate
+CMPD_0700,ethyl dimethylacetoacetate,PREFERRED_NAME,ethyl dimethylacetoacetate
+CMPD_0701,ethyl dodecanoate,PREFERRED_NAME,ethyl dodecanoate
+CMPD_0701,Ethyl laurate,SYNONYM,ethyl laurate
+CMPD_0702,ethyl elaidate,PREFERRED_NAME,ethyl elaidate
+CMPD_0703,Ethyl ether,PREFERRED_NAME,ethyl ether
+CMPD_0703,Ether,SYNONYM,ether
+CMPD_0704,ethyl ethylacetoacetate,PREFERRED_NAME,ethyl ethylacetoacetate
+CMPD_0705,Ethyl formate,PREFERRED_NAME,ethyl formate
+CMPD_0706,Ethyl heptanoate,PREFERRED_NAME,ethyl heptanoate
+CMPD_0707,ethyl hexyl ether,PREFERRED_NAME,ethyl hexyl ether
+CMPD_0708,ethyl isobutyl ether,PREFERRED_NAME,ethyl isobutyl ether
+CMPD_0709,ethyl isobutyrate,PREFERRED_NAME,ethyl isobutyrate
+CMPD_0710,Ethyl isovalerate,PREFERRED_NAME,ethyl isovalerate
+CMPD_0711,ethyl lactate,PREFERRED_NAME,ethyl lactate
+CMPD_0712,Ethyl n-caproate,PREFERRED_NAME,ethyl n-caproate
+CMPD_0712,Ethyl hexanoate,SYNONYM,ethyl hexanoate
+CMPD_0713,ethyl n-caprylate,PREFERRED_NAME,ethyl n-caprylate
+CMPD_0714,Ethyl orthoformate,PREFERRED_NAME,ethyl orthoformate
+CMPD_0715,ethyl palmitate,PREFERRED_NAME,ethyl palmitate
+CMPD_0716,ethyl pelargonate,PREFERRED_NAME,ethyl pelargonate
+CMPD_0717,ethyl phenyl acetate,PREFERRED_NAME,ethyl phenyl acetate
+CMPD_0718,ethyl propionate,PREFERRED_NAME,ethyl propionate
+CMPD_0719,ethyl propyl ether,PREFERRED_NAME,ethyl propyl ether
+CMPD_0720,ethyl propylacetoacetate,PREFERRED_NAME,ethyl propylacetoacetate
+CMPD_0721,ethyl salicylate,PREFERRED_NAME,ethyl salicylate
+CMPD_0722,Ethyl silicate,PREFERRED_NAME,ethyl silicate
+CMPD_0723,ethyl stearate,PREFERRED_NAME,ethyl stearate
+CMPD_0724,ethyl sulfide,PREFERRED_NAME,ethyl sulfide
+CMPD_0725,ethyl tetradecanoate,PREFERRED_NAME,ethyl tetradecanoate
+CMPD_0725,Ethyl myristate,SYNONYM,ethyl myristate
+CMPD_0726,Ethyl tetradecanol,PREFERRED_NAME,ethyl tetradecanol
+CMPD_0727,Ethyl tetradecyl acetate,PREFERRED_NAME,ethyl tetradecyl acetate
+CMPD_0728,ethyl thiocyanate,PREFERRED_NAME,ethyl thiocyanate
+CMPD_0729,Ethyl trans-cinnamate,PREFERRED_NAME,ethyl trans-cinnamate
+CMPD_0730,ethyl trichloroacetate,PREFERRED_NAME,ethyl trichloroacetate
+CMPD_0731,Ethyl valerate,PREFERRED_NAME,ethyl valerate
+CMPD_0731,ethyl n-valerate,SYNONYM,ethyl n-valerate
+CMPD_0732,ethyl Å’â‰¤-phenylpropionate,PREFERRED_NAME,ethyl å’â‰¤-phenylpropionate
+CMPD_0733,ethyl-3-ethoxypropionate,PREFERRED_NAME,ethyl-3-ethoxypropionate
+CMPD_0734,Ethyl-N-methyl carbamate,PREFERRED_NAME,ethyl-n-methyl carbamate
+CMPD_0735,ethyl-n-propylamine,PREFERRED_NAME,ethyl-n-propylamine
+CMPD_0736,ethyl-o-toluidine,PREFERRED_NAME,ethyl-o-toluidine
+CMPD_0737,ethylbenzene,PREFERRED_NAME,ethylbenzene
+CMPD_0737,Ethyl benzene,SYNONYM,ethyl benzene
+CMPD_0738,ethylbenzylaniline,PREFERRED_NAME,ethylbenzylaniline
+CMPD_0739,ethylcyclopentane,PREFERRED_NAME,ethylcyclopentane
+CMPD_0740,Ethylene,PREFERRED_NAME,ethylene
+CMPD_0741,Ethylene carbonate,PREFERRED_NAME,ethylene carbonate
+CMPD_0742,Ethylene glycol,PREFERRED_NAME,ethylene glycol
+CMPD_0742,"1,2-Ethanediol",SYNONYM,"1,2-ethanediol"
+CMPD_0743,Ethylene glycol diethyl ether,PREFERRED_NAME,ethylene glycol diethyl ether
+CMPD_0744,Ethylene glycol dinitrate,PREFERRED_NAME,ethylene glycol dinitrate
+CMPD_0745,Ethylene Glycol Hexyl Ether,PREFERRED_NAME,ethylene glycol hexyl ether
+CMPD_0746,Ethylene glycol monoethyl ether acetate,PREFERRED_NAME,ethylene glycol monoethyl ether acetate
+CMPD_0747,Ethylene Glycol Propyl Ether,PREFERRED_NAME,ethylene glycol propyl ether
+CMPD_0748,Ethylene sulfite,PREFERRED_NAME,ethylene sulfite
+CMPD_0749,Ethylenediamine,PREFERRED_NAME,ethylenediamine
+CMPD_0749,"1,2-Ethanediamine",SYNONYM,"1,2-ethanediamine"
+CMPD_0750,ethylisopropyl carbinol,PREFERRED_NAME,ethylisopropyl carbinol
+CMPD_0751,Ethyltrifluoro acetate,PREFERRED_NAME,ethyltrifluoro acetate
+CMPD_0752,Eugenol,PREFERRED_NAME,eugenol
+CMPD_0753,F2ClC-CF3,PREFERRED_NAME,f2clc-cf3
+CMPD_0754,fluorobenzene,PREFERRED_NAME,fluorobenzene
+CMPD_0755,Fluoroethylacetate,PREFERRED_NAME,fluoroethylacetate
+CMPD_0756,Formaldehyde,PREFERRED_NAME,formaldehyde
+CMPD_0757,Formamide,PREFERRED_NAME,formamide
+CMPD_0758,formic acid,PREFERRED_NAME,formic acid
+CMPD_0759,Furan,PREFERRED_NAME,furan
+CMPD_0760,furfural,PREFERRED_NAME,furfural
+CMPD_0760,2-Furaldehyde,SYNONYM,2-furaldehyde
+CMPD_0761,furfuryl alcohol,PREFERRED_NAME,furfuryl alcohol
+CMPD_0762,Gadobenate dimeglumine,PREFERRED_NAME,gadobenate dimeglumine
+CMPD_0763,Gadobutrol,PREFERRED_NAME,gadobutrol
+CMPD_0764,gamma-butyrolactone,PREFERRED_NAME,gamma-butyrolactone
+CMPD_0765,Glycerol,PREFERRED_NAME,glycerol
+CMPD_0766,Glycerol tris(nitrate),PREFERRED_NAME,glycerol tris(nitrate)
+CMPD_0767,Glycidyl methacrylate,PREFERRED_NAME,glycidyl methacrylate
+CMPD_0768,Hedecyl cyclo pentane,PREFERRED_NAME,hedecyl cyclo pentane
+CMPD_0769,Heptadecane,PREFERRED_NAME,heptadecane
+CMPD_0770,heptanedioic acid dipentyl ester,PREFERRED_NAME,heptanedioic acid dipentyl ester
+CMPD_0771,Heptanoic acid,PREFERRED_NAME,heptanoic acid
+CMPD_0772,heptanoic acid 1-methyl-decyl ester,PREFERRED_NAME,heptanoic acid 1-methyl-decyl ester
+CMPD_0773,heptanoic acid 1-methyl-heptyl ester,PREFERRED_NAME,heptanoic acid 1-methyl-heptyl ester
+CMPD_0774,Heptyl thiolaurate,PREFERRED_NAME,heptyl thiolaurate
+CMPD_0775,Heptyl cyclo pentane,PREFERRED_NAME,heptyl cyclo pentane
+CMPD_0776,heptyl ethanoate,PREFERRED_NAME,heptyl ethanoate
+CMPD_0776,Heptyl acetate,SYNONYM,heptyl acetate
+CMPD_0777,Heptyl mercaptan,PREFERRED_NAME,heptyl mercaptan
+CMPD_0778,heptyl methanoate,PREFERRED_NAME,heptyl methanoate
+CMPD_0779,Heptyl thioacetate,PREFERRED_NAME,heptyl thioacetate
+CMPD_0780,Heptylamine,PREFERRED_NAME,heptylamine
+CMPD_0781,Hexa decyl benzene,PREFERRED_NAME,hexa decyl benzene
+CMPD_0782,"Hexachloro-1,3-butadiene",PREFERRED_NAME,"hexachloro-1,3-butadiene"
+CMPD_0783,hexachloroethane,PREFERRED_NAME,hexachloroethane
+CMPD_0784,Hexadecane,PREFERRED_NAME,hexadecane
+CMPD_0785,Hexadecyl acetate,PREFERRED_NAME,hexadecyl acetate
+CMPD_0786,Hexadecylnitrile,PREFERRED_NAME,hexadecylnitrile
+CMPD_0787,hexafluoro-2-propanol,PREFERRED_NAME,hexafluoro-2-propanol
+CMPD_0788,hexahydrobenzoic acid,PREFERRED_NAME,hexahydrobenzoic acid
+CMPD_0789,hexamethyl-cyclotrisiloxane,PREFERRED_NAME,hexamethyl-cyclotrisiloxane
+CMPD_0790,Hexanedioic acid,PREFERRED_NAME,hexanedioic acid
+CMPD_0791,Hexanenitrile,PREFERRED_NAME,hexanenitrile
+CMPD_0792,Hexyl benzene,PREFERRED_NAME,hexyl benzene
+CMPD_0793,Hexyl cyclo pentane,PREFERRED_NAME,hexyl cyclo pentane
+CMPD_0794,hexyl ethanoate,PREFERRED_NAME,hexyl ethanoate
+CMPD_0795,hexyl methanoate,PREFERRED_NAME,hexyl methanoate
+CMPD_0796,Hexyl thiohexanoate,PREFERRED_NAME,hexyl thiohexanoate
+CMPD_0797,Hexyl thiolaurate,PREFERRED_NAME,hexyl thiolaurate
+CMPD_0798,Hexyl thiomyristate,PREFERRED_NAME,hexyl thiomyristate
+CMPD_0799,Hydrogen cyanide,PREFERRED_NAME,hydrogen cyanide
+CMPD_0800,Hydroxyethyl carbamate,PREFERRED_NAME,hydroxyethyl carbamate
+CMPD_0801,hydroxypivalyl hydroxypivalate,PREFERRED_NAME,hydroxypivalyl hydroxypivalate
+CMPD_0802,Indan,PREFERRED_NAME,indan
+CMPD_0803,indene,PREFERRED_NAME,indene
+CMPD_0804,Iodobenzene,PREFERRED_NAME,iodobenzene
+CMPD_0804,lodobenzene,SYNONYM,lodobenzene
+CMPD_0805,Isoamyl acetate,PREFERRED_NAME,isoamyl acetate
+CMPD_0806,Isoamyl ether,PREFERRED_NAME,isoamyl ether
+CMPD_0807,isoamyl formate,PREFERRED_NAME,isoamyl formate
+CMPD_0808,isoamylamine,PREFERRED_NAME,isoamylamine
+CMPD_0809,isoamylaniline,PREFERRED_NAME,isoamylaniline
+CMPD_0810,Isoamylcyanide,PREFERRED_NAME,isoamylcyanide
+CMPD_0811,Isobutane,PREFERRED_NAME,isobutane
+CMPD_0811,2-Methyl propane,SYNONYM,2-methyl propane
+CMPD_0812,Isobutanenitrile,PREFERRED_NAME,isobutanenitrile
+CMPD_0813,isobuthylbenzene,PREFERRED_NAME,isobuthylbenzene
+CMPD_0814,isobutyl acetate,PREFERRED_NAME,isobutyl acetate
+CMPD_0815,Isobutyl acrylate,PREFERRED_NAME,isobutyl acrylate
+CMPD_0816,isobutyl ether,PREFERRED_NAME,isobutyl ether
+CMPD_0817,isobutyl formate,PREFERRED_NAME,isobutyl formate
+CMPD_0818,isobutyl iodide,PREFERRED_NAME,isobutyl iodide
+CMPD_0818,1-lodo-2-methy! propane,SYNONYM,1-lodo-2-methy! propane
+CMPD_0819,isobutyl methacrylate,PREFERRED_NAME,isobutyl methacrylate
+CMPD_0820,isobutyl n-butyrate,PREFERRED_NAME,isobutyl n-butyrate
+CMPD_0821,isobutyl n-valerate,PREFERRED_NAME,isobutyl n-valerate
+CMPD_0822,isobutyl propionate,PREFERRED_NAME,isobutyl propionate
+CMPD_0823,Isobutylamine,PREFERRED_NAME,isobutylamine
+CMPD_0824,Isobutylcyclopentane,PREFERRED_NAME,isobutylcyclopentane
+CMPD_0825,Isobutyleyclohexane,PREFERRED_NAME,isobutyleyclohexane
+CMPD_0826,Isobutyraldehyde,PREFERRED_NAME,isobutyraldehyde
+CMPD_0827,Isobutyric acid,PREFERRED_NAME,isobutyric acid
+CMPD_0827,2-Methyl propionic acid,SYNONYM,2-methyl propionic acid
+CMPD_0828,isoeugenol,PREFERRED_NAME,isoeugenol
+CMPD_0829,Isophorone,PREFERRED_NAME,isophorone
+CMPD_0830,isopropyl acetate,PREFERRED_NAME,isopropyl acetate
+CMPD_0831,Isopropyl chloroformate,PREFERRED_NAME,isopropyl chloroformate
+CMPD_0832,isopropyl formate,PREFERRED_NAME,isopropyl formate
+CMPD_0833,isopropyl iodide,PREFERRED_NAME,isopropyl iodide
+CMPD_0833,2-lodopropane,SYNONYM,2-lodopropane
+CMPD_0834,isopropyl myristate,PREFERRED_NAME,isopropyl myristate
+CMPD_0835,isopropylbenzene,PREFERRED_NAME,isopropylbenzene
+CMPD_0835,Cumene,SYNONYM,cumene
+CMPD_0836,Isopropylcyclohexane,PREFERRED_NAME,isopropylcyclohexane
+CMPD_0837,isopropylcyclopentane,PREFERRED_NAME,isopropylcyclopentane
+CMPD_0838,isoquinoline,PREFERRED_NAME,isoquinoline
+CMPD_0839,isosafrol,PREFERRED_NAME,isosafrol
+CMPD_0840,isovaleric acid,PREFERRED_NAME,isovaleric acid
+CMPD_0841,"l,2-dibromopropane",PREFERRED_NAME,"l,2-dibromopropane"
+CMPD_0841,"1,2 Dibromo propane",SYNONYM,"1,2 dibromo propane"
+CMPD_0842,"l,3-dibromopropane",PREFERRED_NAME,"l,3-dibromopropane"
+CMPD_0843,"l,3-dichloropropane",PREFERRED_NAME,"l,3-dichloropropane"
+CMPD_0844,L-Pinene,PREFERRED_NAME,l-pinene
+CMPD_0845,Lactonitrile,PREFERRED_NAME,lactonitrile
+CMPD_0846,Linalool,PREFERRED_NAME,linalool
+CMPD_0847,lodoethane,PREFERRED_NAME,lodoethane
+CMPD_0848,lsovaleraldehyde,PREFERRED_NAME,lsovaleraldehyde
+CMPD_0849,M-(trifluoromethyl)nitrobenzene,PREFERRED_NAME,m-(trifluoromethyl)nitrobenzene
+CMPD_0850,m-chloroaniline,PREFERRED_NAME,m-chloroaniline
+CMPD_0851,m-cresol,PREFERRED_NAME,m-cresol
+CMPD_0852,m-cresyl methyl ether,PREFERRED_NAME,m-cresyl methyl ether
+CMPD_0853,m-diethylbenzene,PREFERRED_NAME,m-diethylbenzene
+CMPD_0854,m-ethyltoluene,PREFERRED_NAME,m-ethyltoluene
+CMPD_0855,m-Nitrophenol,PREFERRED_NAME,m-nitrophenol
+CMPD_0856,m-Terphenyl,PREFERRED_NAME,m-terphenyl
+CMPD_0857,m-xylene,PREFERRED_NAME,m-xylene
+CMPD_0858,Maleic anhydride,PREFERRED_NAME,maleic anhydride
+CMPD_0859,Malic acid,PREFERRED_NAME,malic acid
+CMPD_0860,menthol,PREFERRED_NAME,menthol
+CMPD_0861,menthone,PREFERRED_NAME,menthone
+CMPD_0862,Mercaptoacetic acid,PREFERRED_NAME,mercaptoacetic acid
+CMPD_0863,Mesitylene,PREFERRED_NAME,mesitylene
+CMPD_0864,Methacrolein,PREFERRED_NAME,methacrolein
+CMPD_0865,Methacrylic acid,PREFERRED_NAME,methacrylic acid
+CMPD_0866,Methacrylonitrile,PREFERRED_NAME,methacrylonitrile
+CMPD_0867,Methane,PREFERRED_NAME,methane
+CMPD_0868,Methanol,PREFERRED_NAME,methanol
+CMPD_0869,methoxybenzaldehyde,PREFERRED_NAME,methoxybenzaldehyde
+CMPD_0870,Methyl 2-cyanoacrylate,PREFERRED_NAME,methyl 2-cyanoacrylate
+CMPD_0871,methyl acetoacetate,PREFERRED_NAME,methyl acetoacetate
+CMPD_0872,methyl acrylate,PREFERRED_NAME,methyl acrylate
+CMPD_0873,Methyl amine,PREFERRED_NAME,methyl amine
+CMPD_0874,methyl benzoate,PREFERRED_NAME,methyl benzoate
+CMPD_0875,Methyl bromide,PREFERRED_NAME,methyl bromide
+CMPD_0876,methyl carbamate,PREFERRED_NAME,methyl carbamate
+CMPD_0877,Methyl cellosolve acetate,PREFERRED_NAME,methyl cellosolve acetate
+CMPD_0878,Methyl chloride,PREFERRED_NAME,methyl chloride
+CMPD_0879,Methyl chloroacetate,PREFERRED_NAME,methyl chloroacetate
+CMPD_0880,Methyl cyanoacetate,PREFERRED_NAME,methyl cyanoacetate
+CMPD_0881,Methyl cyclohexane,PREFERRED_NAME,methyl cyclohexane
+CMPD_0882,Methyl decanoate,PREFERRED_NAME,methyl decanoate
+CMPD_0883,Methyl diphenyl amine,PREFERRED_NAME,methyl diphenyl amine
+CMPD_0884,methyl dodecanoate,PREFERRED_NAME,methyl dodecanoate
+CMPD_0885,methyl ethanoate,PREFERRED_NAME,methyl ethanoate
+CMPD_0886,methyl ethyl ketone,PREFERRED_NAME,methyl ethyl ketone
+CMPD_0887,Methyl ethyl sulfide,PREFERRED_NAME,methyl ethyl sulfide
+CMPD_0887,Ethyl methyl sulfide,SYNONYM,ethyl methyl sulfide
+CMPD_0888,methyl formate,PREFERRED_NAME,methyl formate
+CMPD_0889,methyl heptanoate,PREFERRED_NAME,methyl heptanoate
+CMPD_0890,Methyl hexanoate,PREFERRED_NAME,methyl hexanoate
+CMPD_0891,Methyl iodide,PREFERRED_NAME,methyl iodide
+CMPD_0891,lodomethane,SYNONYM,lodomethane
+CMPD_0892,methyl isobutyl ether,PREFERRED_NAME,methyl isobutyl ether
+CMPD_0893,methyl isobutyrate,PREFERRED_NAME,methyl isobutyrate
+CMPD_0894,Methyl isovalerate,PREFERRED_NAME,methyl isovalerate
+CMPD_0895,methyl lactate,PREFERRED_NAME,methyl lactate
+CMPD_0896,Methyl methacrylate,PREFERRED_NAME,methyl methacrylate
+CMPD_0897,Methyl myristate,PREFERRED_NAME,methyl myristate
+CMPD_0898,methyl n-butyrate,PREFERRED_NAME,methyl n-butyrate
+CMPD_0898,Methyl butyrate,SYNONYM,methyl butyrate
+CMPD_0898,Methyl butanoate,SYNONYM,methyl butanoate
+CMPD_0899,methyl nonanoate,PREFERRED_NAME,methyl nonanoate
+CMPD_0900,Methyl octanoate,PREFERRED_NAME,methyl octanoate
+CMPD_0901,Methyl oleate,PREFERRED_NAME,methyl oleate
+CMPD_0902,Methyl palmitate,PREFERRED_NAME,methyl palmitate
+CMPD_0903,methyl pentanoate,PREFERRED_NAME,methyl pentanoate
+CMPD_0904,Methyl pentyl ether,PREFERRED_NAME,methyl pentyl ether
+CMPD_0905,Methyl propionate,PREFERRED_NAME,methyl propionate
+CMPD_0906,methyl propyl ether,PREFERRED_NAME,methyl propyl ether
+CMPD_0906,1-Methoxy propane,SYNONYM,1-methoxy propane
+CMPD_0907,methyl salicylate,PREFERRED_NAME,methyl salicylate
+CMPD_0908,Methyl stearate,PREFERRED_NAME,methyl stearate
+CMPD_0909,methyl sulfide,PREFERRED_NAME,methyl sulfide
+CMPD_0910,Methyl Sulfoxide,PREFERRED_NAME,methyl sulfoxide
+CMPD_0911,Methyl tert-butyl ether,PREFERRED_NAME,methyl tert-butyl ether
+CMPD_0911,Tert-butyl methyl ether,SYNONYM,tert-butyl methyl ether
+CMPD_0912,Methyl thiocyanate,PREFERRED_NAME,methyl thiocyanate
+CMPD_0913,Methyl vinyl ketone,PREFERRED_NAME,methyl vinyl ketone
+CMPD_0914,Methyl-4-hydroxy benzoate,PREFERRED_NAME,methyl-4-hydroxy benzoate
+CMPD_0915,methyl-i-propyl ketone,PREFERRED_NAME,methyl-i-propyl ketone
+CMPD_0916,methyl-n-octyl carbinol,PREFERRED_NAME,methyl-n-octyl carbinol
+CMPD_0917,methyl-o-toluidine,PREFERRED_NAME,methyl-o-toluidine
+CMPD_0918,Methylamylketoxime,PREFERRED_NAME,methylamylketoxime
+CMPD_0919,Methylbutyl ketone,PREFERRED_NAME,methylbutyl ketone
+CMPD_0919,Methyl butyl ketone,SYNONYM,methyl butyl ketone
+CMPD_0920,methylcyclopentane,PREFERRED_NAME,methylcyclopentane
+CMPD_0920,Methyl cyclopentane,SYNONYM,methyl cyclopentane
+CMPD_0921,Methylene bromide,PREFERRED_NAME,methylene bromide
+CMPD_0921,Methylene bromide (Dibromomethane),SYNONYM,methylene bromide (dibromomethane)
+CMPD_0922,Methylhydrazine,PREFERRED_NAME,methylhydrazine
+CMPD_0923,methylnonyl carbinol,PREFERRED_NAME,methylnonyl carbinol
+CMPD_0924,methylpropylacetic acid,PREFERRED_NAME,methylpropylacetic acid
+CMPD_0925,Monodimethyl aminophosphoryl chloride,PREFERRED_NAME,monodimethyl aminophosphoryl chloride
+CMPD_0926,Monoethanolamine,PREFERRED_NAME,monoethanolamine
+CMPD_0926,2-aminoethanol,SYNONYM,2-aminoethanol
+CMPD_0927,Morpholine,PREFERRED_NAME,morpholine
+CMPD_0928,myristic acid,PREFERRED_NAME,myristic acid
+CMPD_0929,"N,N-Diethyl-m-toluidine",PREFERRED_NAME,"n,n-diethyl-m-toluidine"
+CMPD_0930,"N,N-Diethylaniline",PREFERRED_NAME,"n,n-diethylaniline"
+CMPD_0931,"N,N-diethylformamide",PREFERRED_NAME,"n,n-diethylformamide"
+CMPD_0932,"N,N-Dimethyl-o-toluidine",PREFERRED_NAME,"n,n-dimethyl-o-toluidine"
+CMPD_0933,"N,N-Dimethyl-p-toluidine",PREFERRED_NAME,"n,n-dimethyl-p-toluidine"
+CMPD_0934,"N,N-Dimethylacetamide",PREFERRED_NAME,"n,n-dimethylacetamide"
+CMPD_0935,"N,n-dimethylaminoethyl methacrylate",PREFERRED_NAME,"n,n-dimethylaminoethyl methacrylate"
+CMPD_0936,"N,N-Dimethylaniline",PREFERRED_NAME,"n,n-dimethylaniline"
+CMPD_0937,"N,N-Dimethylethyleneurea",PREFERRED_NAME,"n,n-dimethylethyleneurea"
+CMPD_0938,"N,N-Dimethylformamide",PREFERRED_NAME,"n,n-dimethylformamide"
+CMPD_0939,"N,N-dimethylthioformamide",PREFERRED_NAME,"n,n-dimethylthioformamide"
+CMPD_0940,N-2-Methoxyethyl acetamide,PREFERRED_NAME,n-2-methoxyethyl acetamide
+CMPD_0941,n-Amyl propionate,PREFERRED_NAME,n-amyl propionate
+CMPD_0942,n-butyl methacrylate,PREFERRED_NAME,n-butyl methacrylate
+CMPD_0943,N-Butylaniline,PREFERRED_NAME,n-butylaniline
+CMPD_0944,n-Butylbenzene,PREFERRED_NAME,n-butylbenzene
+CMPD_0944,Butyl benzene,SYNONYM,butyl benzene
+CMPD_0945,n-butylcyclohexane,PREFERRED_NAME,n-butylcyclohexane
+CMPD_0946,n-Butylcyclopentane,PREFERRED_NAME,n-butylcyclopentane
+CMPD_0947,n-Decane,PREFERRED_NAME,n-decane
+CMPD_0947,Decane,SYNONYM,decane
+CMPD_0948,n-decylbenzene,PREFERRED_NAME,n-decylbenzene
+CMPD_0949,n-docosane,PREFERRED_NAME,n-docosane
+CMPD_0950,n-Dodecane,PREFERRED_NAME,n-dodecane
+CMPD_0950,Dodecane,SYNONYM,dodecane
+CMPD_0951,n-Dodecyl cyclo hexane,PREFERRED_NAME,n-dodecyl cyclo hexane
+CMPD_0952,n-dotriacontane,PREFERRED_NAME,n-dotriacontane
+CMPD_0953,n-Eicosane,PREFERRED_NAME,n-eicosane
+CMPD_0953,Eicosane,SYNONYM,eicosane
+CMPD_0954,N-Ethyl formamide,PREFERRED_NAME,n-ethyl formamide
+CMPD_0955,N-Ethyl-N-methyl aniline,PREFERRED_NAME,n-ethyl-n-methyl aniline
+CMPD_0956,N-ethylaniline,PREFERRED_NAME,n-ethylaniline
+CMPD_0957,N-ethylmorpholine,PREFERRED_NAME,n-ethylmorpholine
+CMPD_0958,n-heneicosane,PREFERRED_NAME,n-heneicosane
+CMPD_0959,N-heptanal,PREFERRED_NAME,n-heptanal
+CMPD_0960,n-Heptane,PREFERRED_NAME,n-heptane
+CMPD_0960,Heptane,SYNONYM,heptane
+CMPD_0961,n-Heptyl cyclo hexane,PREFERRED_NAME,n-heptyl cyclo hexane
+CMPD_0962,n-heptylbenzene,PREFERRED_NAME,n-heptylbenzene
+CMPD_0963,n-Hexa decyl cyclo hexane,PREFERRED_NAME,n-hexa decyl cyclo hexane
+CMPD_0964,n-Hexacontane,PREFERRED_NAME,n-hexacontane
+CMPD_0965,n-hexacosane,PREFERRED_NAME,n-hexacosane
+CMPD_0966,n-Hexane,PREFERRED_NAME,n-hexane
+CMPD_0966,Hexane,SYNONYM,hexane
+CMPD_0967,n-Hexatriacontane,PREFERRED_NAME,n-hexatriacontane
+CMPD_0968,n-Hexyl cyclo hexane,PREFERRED_NAME,n-hexyl cyclo hexane
+CMPD_0969,n-hexylacetylene,PREFERRED_NAME,n-hexylacetylene
+CMPD_0970,N-Hexylamine,PREFERRED_NAME,n-hexylamine
+CMPD_0971,N-Methyl aniline,PREFERRED_NAME,n-methyl aniline
+CMPD_0971,methylaniline,SYNONYM,methylaniline
+CMPD_0972,N-Methyl propanamide,PREFERRED_NAME,n-methyl propanamide
+CMPD_0973,N-Methyl-2-chloroacetamide,PREFERRED_NAME,n-methyl-2-chloroacetamide
+CMPD_0974,N-methylacetamide,PREFERRED_NAME,n-methylacetamide
+CMPD_0975,N-methylacetanilide,PREFERRED_NAME,n-methylacetanilide
+CMPD_0976,N-Methyldiethanolamine,PREFERRED_NAME,n-methyldiethanolamine
+CMPD_0977,N-methyldiphenylamine,PREFERRED_NAME,n-methyldiphenylamine
+CMPD_0978,N-methylformamide,PREFERRED_NAME,n-methylformamide
+CMPD_0979,N-methylpyrrolidinone,PREFERRED_NAME,n-methylpyrrolidinone
+CMPD_0980,N-methylthiopyrrolidinone,PREFERRED_NAME,n-methylthiopyrrolidinone
+CMPD_0981,n-Nona decane,PREFERRED_NAME,n-nona decane
+CMPD_0982,n-Nonane,PREFERRED_NAME,n-nonane
+CMPD_0982,Nonane,SYNONYM,nonane
+CMPD_0983,n-Nonyl bromide,PREFERRED_NAME,n-nonyl bromide
+CMPD_0984,n-Nonyl cyclo hexane,PREFERRED_NAME,n-nonyl cyclo hexane
+CMPD_0985,n-nonylbenzene,PREFERRED_NAME,n-nonylbenzene
+CMPD_0986,n-Octacosane,PREFERRED_NAME,n-octacosane
+CMPD_0987,n-Octane,PREFERRED_NAME,n-octane
+CMPD_0987,Octane,SYNONYM,octane
+CMPD_0988,n-Octyl cyclo hexane,PREFERRED_NAME,n-octyl cyclo hexane
+CMPD_0989,n-Pentane,PREFERRED_NAME,n-pentane
+CMPD_0989,Pentane,SYNONYM,pentane
+CMPD_0990,n-Pentyl decyl cyclo hexane,PREFERRED_NAME,n-pentyl decyl cyclo hexane
+CMPD_0991,N-phenylformamide,PREFERRED_NAME,n-phenylformamide
+CMPD_0992,n-propyl bromide,PREFERRED_NAME,n-propyl bromide
+CMPD_0992,1-Bromopropane,SYNONYM,1-bromopropane
+CMPD_0993,n-propyl chloride,PREFERRED_NAME,n-propyl chloride
+CMPD_0993,1-Chloropropane,SYNONYM,1-chloropropane
+CMPD_0994,N-propyl chloroformate,PREFERRED_NAME,n-propyl chloroformate
+CMPD_0995,n-propyl n-valerate,PREFERRED_NAME,n-propyl n-valerate
+CMPD_0996,n-Propylamine,PREFERRED_NAME,n-propylamine
+CMPD_0996,1-Propanamine,SYNONYM,1-propanamine
+CMPD_0997,n-Propylbenzene,PREFERRED_NAME,n-propylbenzene
+CMPD_0998,n-propylcyclohexane,PREFERRED_NAME,n-propylcyclohexane
+CMPD_0999,n-tetradecane,PREFERRED_NAME,n-tetradecane
+CMPD_1000,n-Tetrahexacontane,PREFERRED_NAME,n-tetrahexacontane
+CMPD_1001,n-Tetratetracontane,PREFERRED_NAME,n-tetratetracontane
+CMPD_1002,n-Tri decyl cyclo hexane,PREFERRED_NAME,n-tri decyl cyclo hexane
+CMPD_1003,n-triacontane,PREFERRED_NAME,n-triacontane
+CMPD_1004,n-tricosane,PREFERRED_NAME,n-tricosane
+CMPD_1005,n-Undecyl cyclo hexane,PREFERRED_NAME,n-undecyl cyclo hexane
+CMPD_1006,n-valeric acid,PREFERRED_NAME,n-valeric acid
+CMPD_1007,Naphthalene,PREFERRED_NAME,naphthalene
+CMPD_1008,Neopentyl alcohol,PREFERRED_NAME,neopentyl alcohol
+CMPD_1009,Nitrobenzene,PREFERRED_NAME,nitrobenzene
+CMPD_1010,nitroethane,PREFERRED_NAME,nitroethane
+CMPD_1011,Nitromethane,PREFERRED_NAME,nitromethane
+CMPD_1012,Nonadecane,PREFERRED_NAME,nonadecane
+CMPD_1013,Nonadecyl benzene,PREFERRED_NAME,nonadecyl benzene
+CMPD_1014,nonan-2-one,PREFERRED_NAME,nonan-2-one
+CMPD_1015,nonanedioic acid bis-(1-ethyl-propyl) ester,PREFERRED_NAME,nonanedioic acid bis-(1-ethyl-propyl) ester
+CMPD_1016,nonanedioic acid diethyl ester,PREFERRED_NAME,nonanedioic acid diethyl ester
+CMPD_1017,Nonanoic acid,PREFERRED_NAME,nonanoic acid
+CMPD_1018,nonanoic acid 1-methyl-decyl ester,PREFERRED_NAME,nonanoic acid 1-methyl-decyl ester
+CMPD_1019,nonanoic acid 1-methyl-hexyl ester,PREFERRED_NAME,nonanoic acid 1-methyl-hexyl ester
+CMPD_1020,Nonyl cyclo pentane,PREFERRED_NAME,nonyl cyclo pentane
+CMPD_1021,nonyl ethanoate,PREFERRED_NAME,nonyl ethanoate
+CMPD_1022,Nonyl thiopalmitate,PREFERRED_NAME,nonyl thiopalmitate
+CMPD_1023,nonylphenol,PREFERRED_NAME,nonylphenol
+CMPD_1024,o-Anisaldehyde,PREFERRED_NAME,o-anisaldehyde
+CMPD_1025,o-Anisidine,PREFERRED_NAME,o-anisidine
+CMPD_1026,o-Chlorophenol,PREFERRED_NAME,o-chlorophenol
+CMPD_1026,2-Chloro phenol,SYNONYM,2-chloro phenol
+CMPD_1027,o-cresol,PREFERRED_NAME,o-cresol
+CMPD_1028,o-cresyl methyl ether,PREFERRED_NAME,o-cresyl methyl ether
+CMPD_1029,o-cymene,PREFERRED_NAME,o-cymene
+CMPD_1030,o-diethylbenzene,PREFERRED_NAME,o-diethylbenzene
+CMPD_1031,o-ethyltoluene,PREFERRED_NAME,o-ethyltoluene
+CMPD_1032,o-hexahydrocresol,PREFERRED_NAME,o-hexahydrocresol
+CMPD_1032,2-Methyl cyclohexanol,SYNONYM,2-methyl cyclohexanol
+CMPD_1033,o-methylcyclohexanone,PREFERRED_NAME,o-methylcyclohexanone
+CMPD_1033,2-Methyl cyclohexanone,SYNONYM,2-methyl cyclohexanone
+CMPD_1034,o-Nitrophenol,PREFERRED_NAME,o-nitrophenol
+CMPD_1034,2-Nitrophenol,SYNONYM,2-nitrophenol
+CMPD_1035,o-Xylene,PREFERRED_NAME,o-xylene
+CMPD_1035,o-Xylene (xylol),SYNONYM,o-xylene (xylol)
+CMPD_1036,Octadecane,PREFERRED_NAME,octadecane
+CMPD_1036,n-octadecane,SYNONYM,n-octadecane
+CMPD_1037,Octadecyl thiomyristate,PREFERRED_NAME,octadecyl thiomyristate
+CMPD_1038,Octamethylcyclotetrasiloxane,PREFERRED_NAME,octamethylcyclotetrasiloxane
+CMPD_1039,octamethyltrisiloxane,PREFERRED_NAME,octamethyltrisiloxane
+CMPD_1040,octan-2-one,PREFERRED_NAME,octan-2-one
+CMPD_1041,Octanenitrile,PREFERRED_NAME,octanenitrile
+CMPD_1042,Octanoic acid,PREFERRED_NAME,octanoic acid
+CMPD_1043,octanoic acid 1-methyl-heptyl ester,PREFERRED_NAME,octanoic acid 1-methyl-heptyl ester
+CMPD_1044,Octyl benzene,PREFERRED_NAME,octyl benzene
+CMPD_1045,Octyl cyclo pentane,PREFERRED_NAME,octyl cyclo pentane
+CMPD_1046,octyl ethanoate,PREFERRED_NAME,octyl ethanoate
+CMPD_1047,octyl methanoate,PREFERRED_NAME,octyl methanoate
+CMPD_1048,octyl octanoate,PREFERRED_NAME,octyl octanoate
+CMPD_1049,Octyl thiomyristate,PREFERRED_NAME,octyl thiomyristate
+CMPD_1050,Octylamine,PREFERRED_NAME,octylamine
+CMPD_1051,Oleic acid,PREFERRED_NAME,oleic acid
+CMPD_1052,Oxane,PREFERRED_NAME,oxane
+CMPD_1053,Oxirane,PREFERRED_NAME,oxirane
+CMPD_1054,P-aminodiphenylamine,PREFERRED_NAME,p-aminodiphenylamine
+CMPD_1055,p-anisidine,PREFERRED_NAME,p-anisidine
+CMPD_1056,p-cresol,PREFERRED_NAME,p-cresol
+CMPD_1057,p-cresyl methyl ether,PREFERRED_NAME,p-cresyl methyl ether
+CMPD_1058,p-Cymene,PREFERRED_NAME,p-cymene
+CMPD_1059,p-ethyltoluene,PREFERRED_NAME,p-ethyltoluene
+CMPD_1060,p-Nitrophenol,PREFERRED_NAME,p-nitrophenol
+CMPD_1060,4-Nitrophenol,SYNONYM,4-nitrophenol
+CMPD_1061,P-tert-butylphenol,PREFERRED_NAME,p-tert-butylphenol
+CMPD_1062,p-xylene,PREFERRED_NAME,p-xylene
+CMPD_1063,Palmitic acid,PREFERRED_NAME,palmitic acid
+CMPD_1064,Paracetaldehyde,PREFERRED_NAME,paracetaldehyde
+CMPD_1065,Parathion,PREFERRED_NAME,parathion
+CMPD_1066,Penta decyl cyclo pentane,PREFERRED_NAME,penta decyl cyclo pentane
+CMPD_1067,Pentachloroethane,PREFERRED_NAME,pentachloroethane
+CMPD_1068,Pentadecane,PREFERRED_NAME,pentadecane
+CMPD_1068,n-pentadecane,SYNONYM,n-pentadecane
+CMPD_1069,Pentafluoroethane (R125),PREFERRED_NAME,pentafluoroethane (r125)
+CMPD_1070,Pentanal,PREFERRED_NAME,pentanal
+CMPD_1071,pentanoic acid 1-methyl-decyl ester,PREFERRED_NAME,pentanoic acid 1-methyl-decyl ester
+CMPD_1072,Pentyl benzene,PREFERRED_NAME,pentyl benzene
+CMPD_1073,Pentyl cyclo hexane,PREFERRED_NAME,pentyl cyclo hexane
+CMPD_1074,pentyl ethanoate,PREFERRED_NAME,pentyl ethanoate
+CMPD_1075,Pentyl ether,PREFERRED_NAME,pentyl ether
+CMPD_1076,pentyl methanoate,PREFERRED_NAME,pentyl methanoate
+CMPD_1077,Peracetic acid,PREFERRED_NAME,peracetic acid
+CMPD_1078,"Perfluoro-1,4-diisopropoxybutane",PREFERRED_NAME,"perfluoro-1,4-diisopropoxybutane"
+CMPD_1079,Perfluoro-1-isopropoxy hexane,PREFERRED_NAME,perfluoro-1-isopropoxy hexane
+CMPD_1080,perfluoro-decalin,PREFERRED_NAME,perfluoro-decalin
+CMPD_1081,Perfluoro-iso-pentane,PREFERRED_NAME,perfluoro-iso-pentane
+CMPD_1082,perfluoro-methylcyclohexane,PREFERRED_NAME,perfluoro-methylcyclohexane
+CMPD_1083,perfluoro-n-heptane,PREFERRED_NAME,perfluoro-n-heptane
+CMPD_1084,Perfluoro-n-hexane,PREFERRED_NAME,perfluoro-n-hexane
+CMPD_1085,Perfluoro-n-pentane,PREFERRED_NAME,perfluoro-n-pentane
+CMPD_1086,Perfluorocyclopentane,PREFERRED_NAME,perfluorocyclopentane
+CMPD_1087,phenanthrene,PREFERRED_NAME,phenanthrene
+CMPD_1088,Phenethyl alcohol,PREFERRED_NAME,phenethyl alcohol
+CMPD_1088,2-phenylethanol,SYNONYM,2-phenylethanol
+CMPD_1089,phenetole,PREFERRED_NAME,phenetole
+CMPD_1089,Ethoxybenzene,SYNONYM,ethoxybenzene
+CMPD_1090,Phenol,PREFERRED_NAME,phenol
+CMPD_1091,phenyl acetate,PREFERRED_NAME,phenyl acetate
+CMPD_1092,Phenyl acetic acid,PREFERRED_NAME,phenyl acetic acid
+CMPD_1092,phenylacetic acid,SYNONYM,phenylacetic acid
+CMPD_1093,Phenyl isothiocyanate,PREFERRED_NAME,phenyl isothiocyanate
+CMPD_1094,Phenyl propyl ketone,PREFERRED_NAME,phenyl propyl ketone
+CMPD_1095,phenyl thiocyanate,PREFERRED_NAME,phenyl thiocyanate
+CMPD_1096,Phenyl-N-amyl ether,PREFERRED_NAME,phenyl-n-amyl ether
+CMPD_1097,phenylacetylene,PREFERRED_NAME,phenylacetylene
+CMPD_1098,phorone,PREFERRED_NAME,phorone
+CMPD_1099,Phosgene,PREFERRED_NAME,phosgene
+CMPD_1100,Pinacolone,PREFERRED_NAME,pinacolone
+CMPD_1101,Piperdine,PREFERRED_NAME,piperdine
+CMPD_1102,Pristane,PREFERRED_NAME,pristane
+CMPD_1103,propadiene,PREFERRED_NAME,propadiene
+CMPD_1104,Propane,PREFERRED_NAME,propane
+CMPD_1105,"propane-1,2,3-tricarboxylic acid tributyl ester",PREFERRED_NAME,"propane-1,2,3-tricarboxylic acid tributyl ester"
+CMPD_1106,"propane-1,2,3-tricarboxylic acid trihexyl ester",PREFERRED_NAME,"propane-1,2,3-tricarboxylic acid trihexyl ester"
+CMPD_1107,"propane-1,2,3-tricarboxylic acid tripentyl ester",PREFERRED_NAME,"propane-1,2,3-tricarboxylic acid tripentyl ester"
+CMPD_1108,"propane-1,2,3-tricarboxylic acid tripropyl ester",PREFERRED_NAME,"propane-1,2,3-tricarboxylic acid tripropyl ester"
+CMPD_1109,Propionaldehyde,PREFERRED_NAME,propionaldehyde
+CMPD_1109,Propyl aldehyde,SYNONYM,propyl aldehyde
+CMPD_1110,Propionamide,PREFERRED_NAME,propionamide
+CMPD_1111,Propionic acid,PREFERRED_NAME,propionic acid
+CMPD_1112,Propionic anhydride,PREFERRED_NAME,propionic anhydride
+CMPD_1113,propionitrile,PREFERRED_NAME,propionitrile
+CMPD_1114,Propionitrile chloride,PREFERRED_NAME,propionitrile chloride
+CMPD_1115,Propoxybenzene,PREFERRED_NAME,propoxybenzene
+CMPD_1116,propyl butanoate,PREFERRED_NAME,propyl butanoate
+CMPD_1117,Propyl carbamate,PREFERRED_NAME,propyl carbamate
+CMPD_1118,propyl ethanoate,PREFERRED_NAME,propyl ethanoate
+CMPD_1119,propyl ether,PREFERRED_NAME,propyl ether
+CMPD_1120,propyl isobutyrate,PREFERRED_NAME,propyl isobutyrate
+CMPD_1121,propyl methanoate,PREFERRED_NAME,propyl methanoate
+CMPD_1122,propyl o-tolyl ether,PREFERRED_NAME,propyl o-tolyl ether
+CMPD_1123,Propyl oleate,PREFERRED_NAME,propyl oleate
+CMPD_1124,propyl propanoate,PREFERRED_NAME,propyl propanoate
+CMPD_1125,Propyl sulfone,PREFERRED_NAME,propyl sulfone
+CMPD_1126,Propyl sulfoxide,PREFERRED_NAME,propyl sulfoxide
+CMPD_1127,Propyl thioacetate,PREFERRED_NAME,propyl thioacetate
+CMPD_1128,Propylbenzenamine,PREFERRED_NAME,propylbenzenamine
+CMPD_1129,Propylcyclopentane,PREFERRED_NAME,propylcyclopentane
+CMPD_1130,Propylene,PREFERRED_NAME,propylene
+CMPD_1131,Propylene carbonate,PREFERRED_NAME,propylene carbonate
+CMPD_1132,Propylene glycol,PREFERRED_NAME,propylene glycol
+CMPD_1133,propylene glycol ethyl ether acetate,PREFERRED_NAME,propylene glycol ethyl ether acetate
+CMPD_1134,Propylene glycol mono-t-butyl ether,PREFERRED_NAME,propylene glycol mono-t-butyl ether
+CMPD_1135,propylene glycol monoallyl ether,PREFERRED_NAME,propylene glycol monoallyl ether
+CMPD_1136,propylene glycol monomethyl ether acetate,PREFERRED_NAME,propylene glycol monomethyl ether acetate
+CMPD_1137,Propylene glycol phenyl ether,PREFERRED_NAME,propylene glycol phenyl ether
+CMPD_1138,Propyleneglycol dinitrate,PREFERRED_NAME,propyleneglycol dinitrate
+CMPD_1139,Propyleneimine,PREFERRED_NAME,propyleneimine
+CMPD_1140,Pyrene,PREFERRED_NAME,pyrene
+CMPD_1141,Pyridine,PREFERRED_NAME,pyridine
+CMPD_1142,Pyridine N-oxide,PREFERRED_NAME,pyridine n-oxide
+CMPD_1143,pyrimidine,PREFERRED_NAME,pyrimidine
+CMPD_1144,Pyrrole,PREFERRED_NAME,pyrrole
+CMPD_1145,Pyrrolidine,PREFERRED_NAME,pyrrolidine
+CMPD_1146,quinoline,PREFERRED_NAME,quinoline
+CMPD_1147,S-propyl chlorothioformate,PREFERRED_NAME,s-propyl chlorothioformate
+CMPD_1148,safrol,PREFERRED_NAME,safrol
+CMPD_1149,salicylaldehyde,PREFERRED_NAME,salicylaldehyde
+CMPD_1150,Salicylic acid,PREFERRED_NAME,salicylic acid
+CMPD_1151,Salol,PREFERRED_NAME,salol
+CMPD_1152,sec-Butyl acetate,PREFERRED_NAME,sec-butyl acetate
+CMPD_1153,sec-Butylamine,PREFERRED_NAME,sec-butylamine
+CMPD_1154,sec-butylbenzene,PREFERRED_NAME,sec-butylbenzene
+CMPD_1155,"Spiro (4,5) decane",PREFERRED_NAME,"spiro (4,5) decane"
+CMPD_1156,"Spiro(5,5)undecane",PREFERRED_NAME,"spiro(5,5)undecane"
+CMPD_1157,"Spiro(5,6)dodecane",PREFERRED_NAME,"spiro(5,6)dodecane"
+CMPD_1158,Squalane,PREFERRED_NAME,squalane
+CMPD_1159,Squalene,PREFERRED_NAME,squalene
+CMPD_1160,Stearic acid,PREFERRED_NAME,stearic acid
+CMPD_1161,Styrene,PREFERRED_NAME,styrene
+CMPD_1162,"Styrene-7,8-oxide",PREFERRED_NAME,"styrene-7,8-oxide"
+CMPD_1163,suberone,PREFERRED_NAME,suberone
+CMPD_1164,Succinonitrile,PREFERRED_NAME,succinonitrile
+CMPD_1165,Sucrose,PREFERRED_NAME,sucrose
+CMPD_1166,Sulfolane,PREFERRED_NAME,sulfolane
+CMPD_1167,tert butyl acetate,PREFERRED_NAME,tert butyl acetate
+CMPD_1168,tert-amyl alcohol,PREFERRED_NAME,tert-amyl alcohol
+CMPD_1169,Tert-Amyl methyl ether,PREFERRED_NAME,tert-amyl methyl ether
+CMPD_1170,Tetra decyl cyclo hexane,PREFERRED_NAME,tetra decyl cyclo hexane
+CMPD_1171,Tetra decyl cyclo pentane,PREFERRED_NAME,tetra decyl cyclo pentane
+CMPD_1172,tetrachloroethylene,PREFERRED_NAME,tetrachloroethylene
+CMPD_1173,tetradecamethyl-cycloheptasiloxane,PREFERRED_NAME,tetradecamethyl-cycloheptasiloxane
+CMPD_1174,tetradecamethylhexasiloxane,PREFERRED_NAME,tetradecamethylhexasiloxane
+CMPD_1175,tetradecanoic acid 1-methyl-hexyl ester,PREFERRED_NAME,tetradecanoic acid 1-methyl-hexyl ester
+CMPD_1176,Tetradecyl thiolaurate,PREFERRED_NAME,tetradecyl thiolaurate
+CMPD_1177,Tetradecyl thiomyristate,PREFERRED_NAME,tetradecyl thiomyristate
+CMPD_1178,Tetradecylbenzene,PREFERRED_NAME,tetradecylbenzene
+CMPD_1179,tetraethylene glycol,PREFERRED_NAME,tetraethylene glycol
+CMPD_1180,tetraethylene glycol dimethyl ether,PREFERRED_NAME,tetraethylene glycol dimethyl ether
+CMPD_1181,tetraethylene glycol monomethyl ether,PREFERRED_NAME,tetraethylene glycol monomethyl ether
+CMPD_1182,tetraethylsilane,PREFERRED_NAME,tetraethylsilane
+CMPD_1183,Tetrahydrofuran,PREFERRED_NAME,tetrahydrofuran
+CMPD_1183,Oxolane,SYNONYM,oxolane
+CMPD_1184,tetrahydrofurfuryl alcohol,PREFERRED_NAME,tetrahydrofurfuryl alcohol
+CMPD_1185,Tetrahydropyran-2-methanol,PREFERRED_NAME,tetrahydropyran-2-methanol
+CMPD_1186,Tetralin,PREFERRED_NAME,tetralin
+CMPD_1186,"1,2,3,4 Tetra hydronaphthalene",SYNONYM,"1,2,3,4 tetra hydronaphthalene"
+CMPD_1187,Tetramethylsilane,PREFERRED_NAME,tetramethylsilane
+CMPD_1188,tetramethylurea,PREFERRED_NAME,tetramethylurea
+CMPD_1189,Tetranitromethane,PREFERRED_NAME,tetranitromethane
+CMPD_1190,tetrapropoxysilane,PREFERRED_NAME,tetrapropoxysilane
+CMPD_1191,Thallium,PREFERRED_NAME,thallium
+CMPD_1192,Thiacyclopentane,PREFERRED_NAME,thiacyclopentane
+CMPD_1193,thiobis(2-ethanol),PREFERRED_NAME,thiobis(2-ethanol)
+CMPD_1194,Thiophene,PREFERRED_NAME,thiophene
+CMPD_1195,thymyl methyl ether,PREFERRED_NAME,thymyl methyl ether
+CMPD_1196,Tin,PREFERRED_NAME,tin
+CMPD_1197,Toluene,PREFERRED_NAME,toluene
+CMPD_1198,"trans-1,2-Dichloroethylene",PREFERRED_NAME,"trans-1,2-dichloroethylene"
+CMPD_1199,"trans-1,2-Dimethylcyclohexane",PREFERRED_NAME,"trans-1,2-dimethylcyclohexane"
+CMPD_1200,"trans-1,3,5-Trimethylcyclohexane",PREFERRED_NAME,"trans-1,3,5-trimethylcyclohexane"
+CMPD_1201,"trans-1,3-dimethylcyclohexane",PREFERRED_NAME,"trans-1,3-dimethylcyclohexane"
+CMPD_1202,"trans-1,4-dimethylcyclohexane",PREFERRED_NAME,"trans-1,4-dimethylcyclohexane"
+CMPD_1203,trans-2-methylcyclohexanol,PREFERRED_NAME,trans-2-methylcyclohexanol
+CMPD_1204,trans-2-Octene,PREFERRED_NAME,trans-2-octene
+CMPD_1205,trans-3-methylcyclohexanol,PREFERRED_NAME,trans-3-methylcyclohexanol
+CMPD_1206,trans-crotonaldehyde,PREFERRED_NAME,trans-crotonaldehyde
+CMPD_1207,trans-decahydronaphthalene,PREFERRED_NAME,trans-decahydronaphthalene
+CMPD_1208,Tri-n-propyl ortho phosphate,PREFERRED_NAME,tri-n-propyl ortho phosphate
+CMPD_1209,Tri-o-tolyl phosphate,PREFERRED_NAME,tri-o-tolyl phosphate
+CMPD_1210,Triacetin,PREFERRED_NAME,triacetin
+CMPD_1211,tribenzylamine,PREFERRED_NAME,tribenzylamine
+CMPD_1212,Tributyl phosphate,PREFERRED_NAME,tributyl phosphate
+CMPD_1212,Tri-n-Butyl Phosphate,SYNONYM,tri-n-butyl phosphate
+CMPD_1213,Tributyl phosphite,PREFERRED_NAME,tributyl phosphite
+CMPD_1214,Tributylamine,PREFERRED_NAME,tributylamine
+CMPD_1215,Tributyrin,PREFERRED_NAME,tributyrin
+CMPD_1215,"1,2,3-tris-butyryloxy-propane",SYNONYM,"1,2,3-tris-butyryloxy-propane"
+CMPD_1216,tricaprylin,PREFERRED_NAME,tricaprylin
+CMPD_1217,Trichloro trifluoro ethane,PREFERRED_NAME,trichloro trifluoro ethane
+CMPD_1218,Trichloroethane,PREFERRED_NAME,trichloroethane
+CMPD_1219,Trichloroethylene,PREFERRED_NAME,trichloroethylene
+CMPD_1219,Trichloro ethylene,SYNONYM,trichloro ethylene
+CMPD_1220,Trichlorofluoromethane,PREFERRED_NAME,trichlorofluoromethane
+CMPD_1221,Tridecane,PREFERRED_NAME,tridecane
+CMPD_1222,Tridecyl benzene,PREFERRED_NAME,tridecyl benzene
+CMPD_1223,Tridecyl cyclopentane,PREFERRED_NAME,tridecyl cyclopentane
+CMPD_1224,Tridecyl thiopalmitate,PREFERRED_NAME,tridecyl thiopalmitate
+CMPD_1225,triethoxysilane,PREFERRED_NAME,triethoxysilane
+CMPD_1226,triethyl aconitate,PREFERRED_NAME,triethyl aconitate
+CMPD_1227,Triethyl phosphate,PREFERRED_NAME,triethyl phosphate
+CMPD_1228,Triethyl phosphite,PREFERRED_NAME,triethyl phosphite
+CMPD_1229,triethylamine,PREFERRED_NAME,triethylamine
+CMPD_1230,Triethylcarbinol,PREFERRED_NAME,triethylcarbinol
+CMPD_1230,3-ethyl-3-pentanol,SYNONYM,3-ethyl-3-pentanol
+CMPD_1231,Triethylene glycol,PREFERRED_NAME,triethylene glycol
+CMPD_1232,Triethylene glycol bis(2-ethylbutyrate),PREFERRED_NAME,triethylene glycol bis(2-ethylbutyrate)
+CMPD_1233,Triethylene glycol dimethyl ether,PREFERRED_NAME,triethylene glycol dimethyl ether
+CMPD_1234,Triethylene glycol monoethyl ether,PREFERRED_NAME,triethylene glycol monoethyl ether
+CMPD_1235,triethylene glycol monomethyl ether,PREFERRED_NAME,triethylene glycol monomethyl ether
+CMPD_1235,Triethyleneglycolmonomethylether,SYNONYM,triethyleneglycolmonomethylether
+CMPD_1236,Triethylene Glycol n-Butyl Ether,PREFERRED_NAME,triethylene glycol n-butyl ether
+CMPD_1237,Triethylphosphine oxide,PREFERRED_NAME,triethylphosphine oxide
+CMPD_1238,triethylsilane,PREFERRED_NAME,triethylsilane
+CMPD_1239,Trifluoro acetic acid-2 -propyl ester,PREFERRED_NAME,trifluoro acetic acid-2-propyl ester
+CMPD_1240,Trifluoro methyl cyclohexane,PREFERRED_NAME,trifluoro methyl cyclohexane
+CMPD_1241,Trifluoroacetic acid,PREFERRED_NAME,trifluoroacetic acid
+CMPD_1242,Trifluoroiodomethane,PREFERRED_NAME,trifluoroiodomethane
+CMPD_1243,Trihexylamine,PREFERRED_NAME,trihexylamine
+CMPD_1244,Trilaurin,PREFERRED_NAME,trilaurin
+CMPD_1245,Trimethyl phosphite,PREFERRED_NAME,trimethyl phosphite
+CMPD_1246,Trimethylamine,PREFERRED_NAME,trimethylamine
+CMPD_1247,Trimethylene sulfide,PREFERRED_NAME,trimethylene sulfide
+CMPD_1248,Trioctyl phosphine oxide,PREFERRED_NAME,trioctyl phosphine oxide
+CMPD_1249,Tripalmitin,PREFERRED_NAME,tripalmitin
+CMPD_1250,Triphenyl phosphate,PREFERRED_NAME,triphenyl phosphate
+CMPD_1251,Triphenyl! phosphite,PREFERRED_NAME,triphenyl! phosphite
+CMPD_1252,triphenylamine,PREFERRED_NAME,triphenylamine
+CMPD_1253,triphenylmethane,PREFERRED_NAME,triphenylmethane
+CMPD_1254,triphenylphosphine,PREFERRED_NAME,triphenylphosphine
+CMPD_1255,Tripropylene glycol butyl ether,PREFERRED_NAME,tripropylene glycol butyl ether
+CMPD_1256,Tripropylene glycol ethyl ether,PREFERRED_NAME,tripropylene glycol ethyl ether
+CMPD_1257,Tripropylene glycol isopropyl ether,PREFERRED_NAME,tripropylene glycol isopropyl ether
+CMPD_1258,Tripropylene glycol methyl ether,PREFERRED_NAME,tripropylene glycol methyl ether
+CMPD_1259,Tris(2-ethylhexyl) phosphate,PREFERRED_NAME,tris(2-ethylhexyl) phosphate
+CMPD_1260,Tris(dimethylamino)phosphine oxide,PREFERRED_NAME,tris(dimethylamino)phosphine oxide
+CMPD_1260,Hexamethylphosphoramide,SYNONYM,hexamethylphosphoramide
+CMPD_1260,Trisdimethy! aminophosphine oxide,SYNONYM,trisdimethy! aminophosphine oxide
+CMPD_1261,Tristearin,PREFERRED_NAME,tristearin
+CMPD_1262,Undecane,PREFERRED_NAME,undecane
+CMPD_1263,undecanoic acid 1-methyl-heptyl ester,PREFERRED_NAME,undecanoic acid 1-methyl-heptyl ester
+CMPD_1264,undecanoic acid 1-methyl-hexyl ester,PREFERRED_NAME,undecanoic acid 1-methyl-hexyl ester
+CMPD_1265,undecanoic acid 1-methyl-pentyl ester,PREFERRED_NAME,undecanoic acid 1-methyl-pentyl ester
+CMPD_1266,Undecyl benzene,PREFERRED_NAME,undecyl benzene
+CMPD_1267,Undecyl thiopalmitate,PREFERRED_NAME,undecyl thiopalmitate
+CMPD_1268,Undecyl thiostearate,PREFERRED_NAME,undecyl thiostearate
+CMPD_1269,Undecylcylopentane,PREFERRED_NAME,undecylcylopentane
+CMPD_1270,undecylic acid,PREFERRED_NAME,undecylic acid
+CMPD_1271,Urea,PREFERRED_NAME,urea
+CMPD_1272,urethane,PREFERRED_NAME,urethane
+CMPD_1273,Valeronitrile,PREFERRED_NAME,valeronitrile
+CMPD_1274,vinyl acetate,PREFERRED_NAME,vinyl acetate
+CMPD_1275,Vinyl chloride,PREFERRED_NAME,vinyl chloride
+CMPD_1276,Vinylcyclohexene dioxide,PREFERRED_NAME,vinylcyclohexene dioxide
+CMPD_1277,Å’Â±-naphthylamine,PREFERRED_NAME,å’â±-naphthylamine
+CMPD_1278,Å’â‰¤-chloroethylbenzene,PREFERRED_NAME,å’â‰¤-chloroethylbenzene
+CMPD_1279,Å’â‰¤-naphthylamine,PREFERRED_NAME,å’â‰¤-naphthylamine
+CMPD_1280,Å’â‰¤-phenylpropionic acid,PREFERRED_NAME,å’â‰¤-phenylpropionic acid
+CMPD_1281,Å’â‰¤-picoline,PREFERRED_NAME,å’â‰¤-picoline
+CMPD_1282,Å’â‰¥-chloropropylbenzene,PREFERRED_NAME,å’â‰¥-chloropropylbenzene

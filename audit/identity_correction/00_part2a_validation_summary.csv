@@ -1,0 +1,8 @@
+Metric,Value
+Provisional corrected unique identities,1278
+RDKit valid SMILES,1278
+Invalid/missing SMILES,-1279
+Rows in duplicate CAS groups,0
+Rows in duplicate exact isomeric-structure groups,0
+Property conflicts remaining after identity merges,6
+Finalization blocker rows,5

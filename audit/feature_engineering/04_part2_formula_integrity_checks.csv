@@ -1,0 +1,11 @@
+Check,Observed,Expected,Pass
+Measurement row count,10202,10202,True
+Unique Compound_ID count,1276,1276,True
+1/T formula,True,True,True
+T/Tc formula,True,True,True
+1-T/Tc formula,True,True,True
+T/NBP formula,True,True,True
+(T/Tc) + (1-T/Tc) = 1,True,True,True
+Compound_ID row sequence unchanged,True,True,True
+Target log10_Viscosity unchanged,True,True,True
+RDKit descriptor values unchanged,True,True,True

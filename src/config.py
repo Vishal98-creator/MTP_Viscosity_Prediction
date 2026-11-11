@@ -27,6 +27,12 @@ AUDIT_DIR = PROJECT_ROOT / "audit"
 RAW_VISCOSITY_FILE = RAW_DIR / "viscosity_master_raw.xlsx"
 RAW_COMPOUND_FILE = RAW_DIR / "compound_master_raw.xlsx"
 
+# Final identity-corrected compound table created by Notebook 00.
+# This is now the authoritative compound-level source of truth.
+CORRECTED_COMPOUND_FILE = (
+    INTERIM_DIR / "00_compound_master_identity_corrected.csv"
+)
+
 VISCOSITY_SHEET = "Master_Dataset"
 COMPOUND_SHEET = "Merged_Compounds_Final"
 

@@ -1,0 +1,10 @@
+Metric,Count
+Total measurement rows,10262
+Matched rows,10183
+Unmatched rows,79
+Unique matched Compound_ID,1281
+Match method: PREFERRED_NAME_EXACT,9118
+Match method: SYNONYM_EXACT,603
+Match method: SMILES_EXACT,411
+Match method: UNMATCHED,79
+Match method: CAS_EXACT,51

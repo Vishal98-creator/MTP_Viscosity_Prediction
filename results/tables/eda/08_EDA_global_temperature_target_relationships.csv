@@ -1,0 +1,3 @@
+Relationship,Pearson_r,Spearman_rho
+Temperature vs log10_Viscosity,-0.33349138390110206,-0.27885447947040454
+1/Temperature vs log10_Viscosity,0.3268623566615643,0.27885447947040454

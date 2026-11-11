@@ -1,0 +1,16 @@
+Name_Normalized,Displayed_Names,Measurement_Row_Count,Conflict_Category,CAS_Count,CAS_Values,Formula_Count,Formula_Values,Raw_SMILES_Count,Raw_SMILES_Values,RDKit_Isomeric_Count,RDKit_Isomeric_Structures,RDKit_Connectivity_Count,RDKit_Connectivity_Structures
+224trimethylpentane,"2,2,4-Trimethylpentane | 2,2,4-trimethylpentane",14,RAW_NAME_MULTI_STRUCTURE,0,,2,C7H16 | C8H18,2,CC(C)CC(C)(C)C | CCCC(C)(C)C,2,CC(C)CC(C)(C)C | CCCC(C)(C)C,2,CC(C)CC(C)(C)C | CCCC(C)(C)C
+2ethyl1hexanol,2-Ethyl-1-hexanol | 2-ethyl-1-hexanol,10,RAW_NAME_MULTI_STRUCTURE,1,104-76-7,2,C11H17F5O2 | C8H18O,2,CCCCC(CC)CO | CCCCC(CC)COC(=O)C(F)(F)C(F)(F)F,2,CCCCC(CC)CO | CCCCC(CC)COC(=O)C(F)(F)C(F)(F)F,2,CCCCC(CC)CO | CCCCC(CC)COC(=O)C(F)(F)C(F)(F)F
+cis13dimethylcyclohexane,"cis-1,3-Dimethylcyclohexane | cis-1,3-dimethylcyclohexane",6,RAW_NAME_MULTI_STEREO,0,,1,C8H16,2,CC1CCCC(C)C1 | C[C@@H]1CCC[C@H](C)C1,2,CC1CCCC(C)C1 | C[C@@H]1CCC[C@H](C)C1,1,CC1CCCC(C)C1
+cis3methylcyclohexanol,cis-3-Methylcyclohexanol | cis-3-methylcyclohexanol,4,RAW_NAME_MULTI_STEREO,0,,1,C7H14O,2,C[C@@H]1CCC[C@H](O)C1 | C[C@H]1CCC[C@@H](O)C1,2,C[C@@H]1CCC[C@H](O)C1 | C[C@H]1CCC[C@@H](O)C1,1,CC1CCCC(O)C1
+dibutylmaleate,Dibutylmaleate | dibutyl maleate,5,RAW_NAME_MULTI_STEREO,0,,1,C12H20O4,2,CCCCOC(=O)/C=C\C(=O)OCCCC | CCCCOC(=O)C=CC(=O)OCCCC,2,CCCCOC(=O)/C=C\C(=O)OCCCC | CCCCOC(=O)C=CC(=O)OCCCC,1,CCCCOC(=O)C=CC(=O)OCCCC
+diethylmaleate,Diethyl maleate | diethyl maleate,4,RAW_NAME_MULTI_STEREO,0,,1,C8H12O4,2,CCOC(=O)/C=C\C(=O)OCC | CCOC(=O)C=CC(=O)OCC,2,CCOC(=O)/C=C\C(=O)OCC | CCOC(=O)C=CC(=O)OCC,1,CCOC(=O)C=CC(=O)OCC
+dimethylmaleate,Dimethyl maleate | dimethyl maleate,5,RAW_NAME_MULTI_STEREO,0,,1,C6H8O4,2,COC(=O)/C=C\C(=O)OC | COC(=O)C=CC(=O)OC,2,COC(=O)/C=C\C(=O)OC | COC(=O)C=CC(=O)OC,1,COC(=O)C=CC(=O)OC
+ethylvalerate,Ethyl valerate,9,RAW_NAME_MULTI_CAS,2,539-82-2 | 539-88-8,1,C7H14O2,1,CCCCC(=O)OCC,1,CCCCC(=O)OCC,1,CCCCC(=O)OCC
+hydrogencyanide,Hydrogen cyanide | hydrogen cyanide,15,RAW_NAME_MULTI_FORMULA,0,,2,CHN | HCN,1,C#N,1,C#N,1,C#N
+isoeugenol,Isoeugenol | isoeugenol,2,RAW_NAME_MULTI_STEREO,0,,1,C10H12O2,2,C/C=C/c1ccc(O)c(OC)c1 | CC=Cc1ccc(O)c(OC)c1,2,C/C=C/c1ccc(O)c(OC)c1 | CC=Cc1ccc(O)c(OC)c1,1,CC=Cc1ccc(O)c(OC)c1
+naphthylamine,Å’Â±-naphthylamine | Å’â‰¤-naphthylamine,3,RAW_NAME_MULTI_STRUCTURE,0,,1,C10H9N,2,Nc1ccc2ccccc2c1 | Nc1cccc2ccccc12,2,Nc1ccc2ccccc2c1 | Nc1cccc2ccccc12,2,Nc1ccc2ccccc2c1 | Nc1cccc2ccccc12
+phenylaceticacid,Phenyl acetic acid | phenylacetic acid,5,RAW_NAME_MULTI_STRUCTURE,1,103-82-2,2,C8H8O2 | C9H12N2O4,2,NC(CO)C(O)c1ccc([N+](=O)[O-])cc1 | O=C(O)Cc1ccccc1,2,NC(CO)C(O)c1ccc([N+](=O)[O-])cc1 | O=C(O)Cc1ccccc1,2,NC(CO)C(O)c1ccc([N+](=O)[O-])cc1 | O=C(O)Cc1ccccc1
+trans12dimethylcyclohexane,"trans-1,2-Dimethylcyclohexane | trans-1,2-dimethylcyclohexane",4,RAW_NAME_MULTI_STEREO,0,,1,C8H16,2,CC1CCCCC1C | C[C@@H]1CCCC[C@H]1C,2,CC1CCCCC1C | C[C@@H]1CCCC[C@H]1C,1,CC1CCCCC1C
+trans3methylcyclohexanol,trans-3-Methylcyclohexanol | trans-3-methylcyclohexanol,3,RAW_NAME_MULTI_STEREO,0,,1,C7H14O,2,C[C@@H]1CCC[C@@H](O)C1 | C[C@H]1CCC[C@H](O)C1,2,C[C@@H]1CCC[C@@H](O)C1 | C[C@H]1CCC[C@H](O)C1,1,CC1CCCC(O)C1
+trifluoro2methylpropanol,Trifluoro-2-methyl propanol,2,RAW_NAME_MULTI_STRUCTURE,0,,1,C4H7F3O,2,CC(C)(O)C(F)(F)F | CC(CO)C(F)(F)F,2,CC(C)(O)C(F)(F)F | CC(CO)C(F)(F)F,2,CC(C)(O)C(F)(F)F | CC(CO)C(F)(F)F

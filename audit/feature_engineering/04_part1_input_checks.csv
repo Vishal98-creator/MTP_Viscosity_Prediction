@@ -1,0 +1,12 @@
+Check,Observed,Expected,Pass
+Phase-6 measurement rows,10202,10202,True
+Phase-6 unique Compound_ID,1276,1276,True
+Descriptor rows,1276,1276,True
+Descriptor unique Compound_ID,1276,1276,True
+Duplicate descriptor Compound_ID rows,0,0,True
+Phase-6 IDs missing descriptor row,0,0,True
+Descriptor IDs absent from Phase-6,0,0,True
+RDKit descriptor columns,217,217,True
+Non-numeric descriptor columns,0,0,True
+Missing Compound_ID in Phase-6,0,0,True
+Missing Compound_ID in descriptor matrix,0,0,True

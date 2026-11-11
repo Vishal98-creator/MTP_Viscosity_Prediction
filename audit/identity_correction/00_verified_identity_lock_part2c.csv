@@ -1,0 +1,2 @@
+Legacy_Compound_ID,Preferred_Compound_Name,Locked_CAS,SMILES_Action,Current_SMILES,Decision,Evidence,Source
+CMPD_0828,Isoeugenol,97-54-1,KEEP_CURRENT_STEREOCHEMICAL_SMILES,C/C=C/c1ccc(O)c(OC)c1,LOCK_IDENTITY_AND_CLEAR_BLOCKER,"User-supplied ECHA CHEM Identity screenshot showing Isoeugenol, EC 202-590-7, CAS 97-54-1, formula C10H12O2, IUPAC 2-methoxy-4-[(1E)-prop-1-en-1-yl]phenol.",https://chem.echa.europa.eu/100.002.356/identity

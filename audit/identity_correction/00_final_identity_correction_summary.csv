@@ -1,0 +1,10 @@
+Metric,Value
+Final corrected unique identities,1278
+RDKit valid SMILES,1278
+CAS present,1268
+CAS missing,10
+Present CAS failing format/check digit,0
+Rows in duplicate CAS groups,0
+Rows in duplicate exact isomeric-structure groups,0
+Compounds missing >=1 core property,40
+Remaining finalization blockers,0

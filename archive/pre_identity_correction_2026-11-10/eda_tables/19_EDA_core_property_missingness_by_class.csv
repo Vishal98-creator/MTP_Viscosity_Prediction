@@ -1,0 +1,13 @@
+Chemical_Class,Property,Missing_Compounds,Total_Compounds,Missing_Percent
+Non-Polar Compounds,Critical temperature (Tc),12,260,4.615384615384615
+Non-Polar Compounds,Critical pressure (Pc),12,260,4.615384615384615
+Non-Polar Compounds,Normal boiling point (Tb/NBP),7,260,2.6923076923076925
+Non-Polar Compounds,DeltaHvap at NBP,12,260,4.615384615384615
+Polar Strong Hydrogen-Bonding Compounds,Critical temperature (Tc),0,324,0.0
+Polar Strong Hydrogen-Bonding Compounds,Critical pressure (Pc),0,324,0.0
+Polar Strong Hydrogen-Bonding Compounds,Normal boiling point (Tb/NBP),1,324,0.30864197530864196
+Polar Strong Hydrogen-Bonding Compounds,DeltaHvap at NBP,0,324,0.0
+Polar Weak Hydrogen-Bonding Compounds,Critical temperature (Tc),26,696,3.735632183908046
+Polar Weak Hydrogen-Bonding Compounds,Critical pressure (Pc),26,696,3.735632183908046
+Polar Weak Hydrogen-Bonding Compounds,Normal boiling point (Tb/NBP),14,696,2.0114942528735633
+Polar Weak Hydrogen-Bonding Compounds,DeltaHvap at NBP,26,696,3.735632183908046

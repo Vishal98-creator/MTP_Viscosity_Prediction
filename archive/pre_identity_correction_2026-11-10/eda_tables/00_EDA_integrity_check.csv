@@ -1,0 +1,7 @@
+Check,Observed,Expected,Pass
+Row count,10202,10202,True
+Unique compounds,1280,1280,True
+Missing Compound_ID,0,0,True
+Missing log10_Viscosity,0,0,True
+Non-positive Viscosity mPa.s,0,0,True
+Non-positive Temperature K,0,0,True

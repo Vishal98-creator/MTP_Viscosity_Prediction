@@ -1,0 +1,7 @@
+Metric,Value
+Unique compounds,1280
+Valid SMILES,1280
+Invalid SMILES,0
+Missing SMILES,0
+Valid SMILES percent,100.0
+RDKit version,2026.09.1

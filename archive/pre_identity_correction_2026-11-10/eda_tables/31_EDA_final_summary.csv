@@ -1,0 +1,9 @@
+Metric,Value
+Final cleaned measurement rows,10202.0
+Unique compounds,1280.0
+Chemical classes,3.0
+Median measurements per compound,4.0
+Compounds missing >=1 core thermophysical property,39.0
+Trend-review compounds in final EDA re-screen,126.0
+Measurement rows with reported pressure,566.0
+Rows flagged by exploratory IQR screen,939.0

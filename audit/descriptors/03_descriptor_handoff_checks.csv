@@ -1,0 +1,10 @@
+Check,Observed,Expected,Pass
+Phase-6 measurement row count,10202,10202,True
+Phase-6 unique Compound_ID count,1276,1276,True
+Descriptor row count,1276,1276,True
+Descriptor unique Compound_ID count,1276,1276,True
+Duplicate descriptor Compound_ID rows,0,0,True
+Phase-6 IDs missing descriptors,0,0,True
+Descriptor IDs absent from Phase-6,0,0,True
+Descriptor columns present,217,217,True
+Non-numeric descriptor columns,0,0,True

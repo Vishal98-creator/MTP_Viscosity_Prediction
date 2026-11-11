@@ -1,0 +1,7 @@
+Compound_ID,Final_Preferred_Compound_Name,Final_Assigned_Group,Measurement_Count,Unique_Temperatures,Temperature_Min_K,Temperature_Max_K,Temperature_Span_K
+CMPD_0468,Benzene,Non-Polar Compounds,113,47,200.1,558.15,358.04999999999995
+CMPD_0960,n-Heptane,Non-Polar Compounds,108,84,183.15,483.16,300.01
+CMPD_0097,1-Butanol,Polar Strong Hydrogen-Bonding Compounds,94,59,203.15,473.15,270.0
+CMPD_0868,Methanol,Polar Strong Hydrogen-Bonding Compounds,90,54,176.15,443.15,267.0
+CMPD_0703,Ethyl ether,Polar Weak Hydrogen-Bonding Compounds,70,56,273.15,373.55,100.40000000000003
+CMPD_0685,Ethyl acetate,Polar Weak Hydrogen-Bonding Compounds,63,39,273.4,492.86,219.46000000000004

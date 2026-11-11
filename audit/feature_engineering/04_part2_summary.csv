@@ -1,0 +1,14 @@
+Metric,Value
+Measurement rows retained,10202
+Unique compounds retained,1276
+Engineered thermodynamic features created,4
+Rows missing Tc,195
+Rows missing NBP,120
+Rows with T/Tc >= 1,0
+Formula/integrity checks passed,10
+Formula/integrity checks total,10
+Engineered-feature +/-inf cells,0
+Rows removed in Part 2,0
+Imputation performed in Part 2,0
+Scaling performed in Part 2,0
+Categorical encoding performed in Part 2,0

@@ -1,0 +1,17 @@
+Compound_ID,Final_Preferred_Compound_Name,Descriptor_Name,Nonfinite_Type,Final_CAS,Final_SMILES,Final_Assigned_Group
+CMPD_1191,Thallium,BCUT2D_MWHI,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_MWHI,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_MWLOW,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_MWLOW,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_CHGHI,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_CHGHI,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_CHGLO,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_CHGLO,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_LOGPHI,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_LOGPHI,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_LOGPLOW,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_LOGPLOW,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_MRHI,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_MRHI,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1191,Thallium,BCUT2D_MRLOW,NaN,7440-28-0,[Tl],Polar Weak Hydrogen-Bonding Compounds
+CMPD_1196,Tin,BCUT2D_MRLOW,NaN,7440-31-5,[Sn],Polar Weak Hydrogen-Bonding Compounds

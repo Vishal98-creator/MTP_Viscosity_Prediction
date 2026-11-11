@@ -1,0 +1,12 @@
+Metric,Value
+Phase-6 measurement rows,10202
+Phase-6 unique compounds,1276
+Descriptor handoff rows,1276
+Descriptor columns handed to Notebook 04,217
+Descriptors included in handoff,217
+Nonfinite descriptor cells retained for later preprocessing,16
+Constant descriptors flagged in full-dataset audit,25
+Near-zero-variance candidates flagged in full-dataset audit,28
+High-correlation pairs flagged in full-dataset audit,55
+Descriptors removed before Notebook 04,0
+Compounds removed in Notebook 03,0

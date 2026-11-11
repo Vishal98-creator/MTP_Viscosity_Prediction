@@ -1,0 +1,4 @@
+Source_Column,Missing_Count,Nonpositive_Count,Finite_Minimum,Finite_Maximum
+Temperature K,0,0,83.14999999999998,766.45
+Final_Tc_K,195,0,190.56,5509.668874172185
+Final_NBP_K,120,0,111.66,1677.98

@@ -1,0 +1,15 @@
+Metric,Value
+Total measurement rows,10202.0
+Unique compounds,1280.0
+Unique CAS numbers,1266.0
+Unique canonical SMILES,1270.0
+Chemical classes,3.0
+Temperature minimum (K),83.14999999999998
+Temperature median (K),310.92777778
+Temperature maximum (K),766.45
+Viscosity minimum (mPa.s),0.035
+Viscosity median (mPa.s),0.77
+Viscosity maximum (mPa.s),280000000.0
+log10 viscosity minimum,-1.4559319556497243
+log10 viscosity median,-0.11350927482751812
+log10 viscosity maximum,8.44715803134222

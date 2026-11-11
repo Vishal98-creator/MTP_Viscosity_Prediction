@@ -1,0 +1,12 @@
+Metric,Value
+Phase-6 measurement rows,10202
+Phase-6 unique compounds,1276
+Descriptor rows before merge,1276
+RDKit descriptor columns,217
+Rows after descriptor merge,10202
+Unique compounds after descriptor merge,1276
+Descriptor columns with >=1 nonfinite measurement-level cell,8
+Nonfinite descriptor cells after measurement-level expansion,192
+Static descriptor inconsistency rows,0
+Engineered thermodynamic features created in Part 1,0
+Rows removed in Part 1,0

@@ -1,0 +1,5 @@
+Property,Column,Compounds_Used,Pearson_r,Spearman_rho
+Critical temperature (Tc),Final_Tc_K,1242,0.41214998017123844,0.6987847319939929
+Critical pressure (Pc),Final_Pc_MPa,1242,-0.34541616808541925,-0.3733276881386127
+Normal boiling point (Tb/NBP),Final_NBP_K,1258,0.6216928972232274,0.7411035576946662
+DeltaHvap at NBP,Final_DeltaHvap_NBP_kJ_mol,1242,0.6337534016421894,0.7489210954092366

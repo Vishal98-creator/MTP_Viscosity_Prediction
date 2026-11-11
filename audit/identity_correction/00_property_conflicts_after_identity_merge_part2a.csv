@@ -1,0 +1,7 @@
+Final_Compound_ID,Preferred Compound Name,Property,Legacy_Compound_IDs,Values,Part2A_Rule
+CMPD_0513,Butyric acid,ΔHvap @ NBP (kJ/mol),CMPD_0496 | CMPD_0513,46.4802357718 | 46.6868035622,Survivor kept if nonmissing; conflict requires Part 2B review.
+CMPD_0692,Ethyl hexanoate,"Normal Boiling Point, NBP (K)",CMPD_0692 | CMPD_0712,439.15 | 440.86,Survivor kept if nonmissing; conflict requires Part 2B review.
+CMPD_1012,Nonadecane,"Critical Temperature, Tc (K)",CMPD_0981 | CMPD_1012,755.0 | 755.3,Survivor kept if nonmissing; conflict requires Part 2B review.
+CMPD_1012,Nonadecane,"Normal Boiling Point, NBP (K)",CMPD_0981 | CMPD_1012,602.9 | 603.15,Survivor kept if nonmissing; conflict requires Part 2B review.
+CMPD_1012,Nonadecane,ΔHvap @ NBP (kJ/mol),CMPD_0981 | CMPD_1012,55.4850759915 | 55.6885128856,Survivor kept if nonmissing; conflict requires Part 2B review.
+CMPD_1012,Nonadecane,"Reduced Temperature @ NBP, Tr",CMPD_0981 | CMPD_1012,0.7982258705 | 0.7988741722,Survivor kept if nonmissing; conflict requires Part 2B review.

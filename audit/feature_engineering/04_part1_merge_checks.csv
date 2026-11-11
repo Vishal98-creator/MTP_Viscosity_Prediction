@@ -1,0 +1,9 @@
+Check,Observed,Expected,Pass
+Merged measurement rows,10202,10202,True
+Unique Compound_ID after merge,1276,1276,True
+Row count preserved,True,True,True
+All rows matched to descriptor table,True,True,True
+Compound_ID row sequence unchanged,True,True,True
+Record Id row sequence unchanged,True,True,True
+Target log10_Viscosity unchanged,True,True,True
+Descriptor columns appended,217,217,True
