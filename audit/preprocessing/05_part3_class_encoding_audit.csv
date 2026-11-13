@@ -1,0 +1,16 @@
+Feature_Set,CV_Fold,Categorical_Predictor_Count,Learned_Categorical_Levels,Transformed_Feature_Count
+B,1,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,222
+B,2,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,222
+B,3,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,222
+B,4,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,222
+B,5,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,222
+C,1,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,228
+C,2,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,228
+C,3,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,228
+C,4,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,228
+C,5,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,228
+D,1,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,229
+D,2,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,229
+D,3,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,229
+D,4,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,229
+D,5,1,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,229

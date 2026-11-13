@@ -1,0 +1,21 @@
+Check,Observed,Expected,Pass
+Feature Set A: measurement rows,10202,10202,True
+Feature Set A: unique compounds,1276,1276,True
+Feature Set A: predictors present,219,219,True
+Feature Set A: Compound_ID order unchanged,True,True,True
+Feature Set A: target unchanged,True,True,True
+Feature Set B: measurement rows,10202,10202,True
+Feature Set B: unique compounds,1276,1276,True
+Feature Set B: predictors present,220,220,True
+Feature Set B: Compound_ID order unchanged,True,True,True
+Feature Set B: target unchanged,True,True,True
+Feature Set C: measurement rows,10202,10202,True
+Feature Set C: unique compounds,1276,1276,True
+Feature Set C: predictors present,226,226,True
+Feature Set C: Compound_ID order unchanged,True,True,True
+Feature Set C: target unchanged,True,True,True
+Feature Set D: measurement rows,10202,10202,True
+Feature Set D: unique compounds,1276,1276,True
+Feature Set D: predictors present,227,227,True
+Feature Set D: Compound_ID order unchanged,True,True,True
+Feature Set D: target unchanged,True,True,True

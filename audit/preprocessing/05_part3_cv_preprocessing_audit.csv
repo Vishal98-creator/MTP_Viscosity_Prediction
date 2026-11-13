@@ -1,0 +1,21 @@
+Feature_Set,CV_Fold,Training_Compound_Count,Validation_Compound_Count,Train_Validation_Compound_Overlap,Training_Measurement_Count,Validation_Measurement_Count,Raw_Predictor_Count,Numeric_Predictor_Count,Categorical_Predictor_Count,Transformed_Feature_Count,Training_Nonfinite_After_Preprocessing,Validation_Nonfinite_After_Preprocessing,Learned_Categorical_Levels,Pass
+A,1,816,204,0,6590,1447,219,219,0,219,0,0,,True
+A,2,816,204,0,6320,1717,219,219,0,219,0,0,,True
+A,3,816,204,0,6402,1635,219,219,0,219,0,0,,True
+A,4,816,204,0,6459,1578,219,219,0,219,0,0,,True
+A,5,816,204,0,6377,1660,219,219,0,219,0,0,,True
+B,1,816,204,0,6590,1447,220,219,1,222,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+B,2,816,204,0,6320,1717,220,219,1,222,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+B,3,816,204,0,6402,1635,220,219,1,222,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+B,4,816,204,0,6459,1578,220,219,1,222,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+B,5,816,204,0,6377,1660,220,219,1,222,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+C,1,816,204,0,6590,1447,226,225,1,228,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+C,2,816,204,0,6320,1717,226,225,1,228,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+C,3,816,204,0,6402,1635,226,225,1,228,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+C,4,816,204,0,6459,1578,226,225,1,228,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+C,5,816,204,0,6377,1660,226,225,1,228,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+D,1,816,204,0,6590,1447,227,226,1,229,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+D,2,816,204,0,6320,1717,227,226,1,229,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+D,3,816,204,0,6402,1635,227,226,1,229,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+D,4,816,204,0,6459,1578,227,226,1,229,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True
+D,5,816,204,0,6377,1660,227,226,1,229,0,0,Non-Polar Compounds | Polar Strong Hydrogen-Bonding Compounds | Polar Weak Hydrogen-Bonding Compounds,True

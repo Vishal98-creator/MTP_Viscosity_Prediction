@@ -1,0 +1,5 @@
+Feature_Set,CV_Folds_Validated,Prefilter_Feature_Counts,Selected_Feature_Count_Range,Constant_Removed_Range,NZV_Removed_Range,Correlation_Removed_Range,All_Filtering_Scaling_Checks_Pass,Final_Test_Used
+A,5,219,130 to 132,28 to 31,23 to 28,31 to 35,True,NO
+B,5,222,132 to 134,28 to 31,23 to 28,32 to 36,True,NO
+C,5,228,135 to 137,28 to 31,23 to 28,35 to 39,True,NO
+D,5,229,136 to 138,28 to 31,23 to 28,35 to 39,True,NO

@@ -1,0 +1,7 @@
+Order,Notebook05_Step,Fit_On,Apply_To,Why
+1,Compound-wise split,Compound_ID groups,Create development/train and held-out test partitions,Prevents the same compound appearing on both sides.
+2,Missing-value strategy,Development/training data only,Validation/test with frozen fitted values,Prevents test-distribution leakage.
+3,One-hot encode Final_Assigned_Group,Development/training data only,Validation/test with handle_unknown='ignore',Keeps categorical preprocessing inside the fitted pipeline.
+4,Constant / near-zero-variance filtering,Development/training data only,Validation/test using frozen selected columns,Avoids held-out-data feature selection.
+5,Correlation pruning if used,Development/training data only,Validation/test using frozen selected columns,Avoids full-dataset feature-selection leakage.
+6,Feature scaling where required,Development/training data only,Validation/test using frozen scaler parameters,Prevents held-out mean/variance leakage.

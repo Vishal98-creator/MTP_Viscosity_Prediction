@@ -1,0 +1,10 @@
+Metric,Value
+Development compounds assigned to CV,1020
+Development measurement rows assigned to CV,8037
+Number of CV folds,5
+Compounds per validation fold,204
+Final-Test compounds included in CV,0
+Imputation performed in Part 2,NO
+Chemical-class encoding performed in Part 2,NO
+Feature scaling performed in Part 2,NO
+Feature pruning performed in Part 2,NO

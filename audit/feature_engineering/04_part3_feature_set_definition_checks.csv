@@ -1,0 +1,26 @@
+Check,Observed,Expected,Pass
+Feature Set A: all columns exist,0,0,True
+Feature Set A: predictor count,219,219,True
+Feature Set A: duplicate predictor names,0,0,True
+Feature Set A: target excluded,False,False,True
+Feature Set A: Compound_ID excluded from predictors,False,False,True
+Feature Set B: all columns exist,0,0,True
+Feature Set B: predictor count,220,220,True
+Feature Set B: duplicate predictor names,0,0,True
+Feature Set B: target excluded,False,False,True
+Feature Set B: Compound_ID excluded from predictors,False,False,True
+Feature Set C: all columns exist,0,0,True
+Feature Set C: predictor count,226,226,True
+Feature Set C: duplicate predictor names,0,0,True
+Feature Set C: target excluded,False,False,True
+Feature Set C: Compound_ID excluded from predictors,False,False,True
+Feature Set D: all columns exist,0,0,True
+Feature Set D: predictor count,227,227,True
+Feature Set D: duplicate predictor names,0,0,True
+Feature Set D: target excluded,False,False,True
+Feature Set D: Compound_ID excluded from predictors,False,False,True
+Hierarchy: A subset of B,True,True,True
+Hierarchy: B subset of C,True,True,True
+Hierarchy: C subset of D,True,True,True
+Chemical class excluded from Feature Set A,False,False,True
+Chemical class present in Feature Sets B/C/D,True,True,True

@@ -1,0 +1,13 @@
+Stage,Method,Parameters,Fit_Scope
+Outer split,Stratified compound-wise 80/20 split,test_size=0.20; random_state=42; stratify=Final_Assigned_Group,1 row per unique Compound_ID
+Inner CV,5-fold stratified compound-wise CV,n_splits=5; shuffle=True; random_state=42,DEVELOPMENT compounds only
+Numeric nonfinite handling,+/-inf -> NaN,deterministic,Applied identically inside pipeline
+Numeric imputation,SimpleImputer median,strategy=median,CV training fold only
+Categorical imputation,SimpleImputer most_frequent,strategy=most_frequent,CV training fold only
+Chemical-class encoding,OneHotEncoder,handle_unknown=ignore,CV training fold only
+Constant filtering,TrainOnlyFeatureFilter,unique values <= 1,CV training fold only
+Near-zero-variance filtering,dominant-value prevalence,dominant fraction >= 0.99,CV training fold only
+Correlation pruning,Spearman,|rho| >= 0.95; retain earlier feature in fixed transformed order,CV training fold only
+Scaling branch,StandardScaler,for scale-sensitive models,CV training fold only
+Unscaled branch,No scaler,for tree-style models,same train-only preprocessing/filtering
+Final-test policy,Locked untouched holdout,no preprocessing fit/model selection/tuning,used only after model/configuration selection is complete

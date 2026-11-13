@@ -1,0 +1,9 @@
+Model,Category,Branch
+Ridge,Linear baseline,SCALED
+LASSO,Linear baseline,SCALED
+PLSRegression,Linear latent-variable baseline,SCALED
+SVR-RBF,Nonlinear kernel QSPR,SCALED
+Random Forest,Nonlinear tree QSPR,UNSCALED
+Gradient Boosting,Nonlinear boosting QSPR,UNSCALED
+XGBoost,Nonlinear boosting QSPR,UNSCALED
+LightGBM,Nonlinear boosting QSPR,UNSCALED

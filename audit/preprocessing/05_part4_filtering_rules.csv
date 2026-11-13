@@ -1,0 +1,5 @@
+Step,Rule,Threshold,Fit_Scope,Uses_Target
+1,Constant feature removal,unique values <= 1,CV training fold only,NO
+2,Near-zero-variance prevalence removal,"dominant value fraction >= 0.99, after constants",CV training fold only,NO
+3,Spearman correlation pruning,|rho| >= 0.95,CV training fold only,NO
+4,Correlation tie-breaking,retain earlier feature in fixed transformed-feature order,CV training fold only,NO

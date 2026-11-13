@@ -1,0 +1,16 @@
+Metric,Value
+Total measurement rows,10202
+Total unique compounds,1276
+Development compounds,1020
+Final-test compounds,256
+Development compound percent,79.9373040752351
+Final-test compound percent,20.062695924764892
+Development measurement rows,8037
+Final-test measurement rows,2165
+Development measurement percent,78.77867084885317
+Final-test measurement percent,21.221329151146833
+Compound overlap,0
+Random state,42
+Requested final-test fraction,0.2
+Stratification variable,Final_Assigned_Group
+Rows removed in Part 1,0

@@ -1,0 +1,12 @@
+Check,Observed,Expected,Pass
+Final measurement rows,10202,10202,True
+Final unique Compound_ID,1276,1276,True
+RDKit descriptors retained,217,217,True
+Engineered thermodynamic features retained,4,4,True
+Required chemistry/thermophysical columns retained,5,5,True
+All A/B/C/D predictors available,227,227,True
+Compound_ID row sequence unchanged,True,True,True
+Target log10_Viscosity unchanged,True,True,True
+Temporary merge-helper columns removed,0,0,True
+Chemical class categories retained,3,3,True
+One-hot class columns absent,0,0,True

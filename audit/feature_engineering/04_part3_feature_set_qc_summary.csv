@@ -1,0 +1,5 @@
+Feature_Set,Measurement_Rows,Unique_Compounds,Predictor_Count_Raw,Numeric_Predictors,Categorical_Predictors,Total_Missing_or_Nonfinite_Feature_Cells,Rows_With_Any_Missing_or_Nonfinite_Feature,Complete_Feature_Rows,Rows_Removed_In_Notebook04_Part3,Imputation_Performed,Encoding_Performed,Scaling_Performed
+A,10202,1276,219,219,0,192,24,10178,0,False,False,False
+B,10202,1276,220,219,1,192,24,10178,0,False,False,False
+C,10202,1276,226,225,1,1212,201,10001,0,False,False,False
+D,10202,1276,227,226,1,1407,201,10001,0,False,False,False

@@ -1,0 +1,10 @@
+Parameter,Value
+CV scope,DEVELOPMENT only
+CV unit,Unique Compound_ID
+Number of folds,5
+Splitter,StratifiedKFold on one-row-per-compound DEVELOPMENT table
+Stratification,Final_Assigned_Group
+Shuffle,True
+Random state,42
+Final-Test policy,Excluded completely from CV fold creation
+Preprocessing fitting policy,Fit separately inside each CV training fold

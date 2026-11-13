@@ -1,0 +1,15 @@
+Metric,Value
+Final measurement rows,10202
+Final unique compounds,1276
+RDKit descriptor columns retained,217
+Deterministic thermodynamic features created,4
+Feature Set A raw predictors,219
+Feature Set B raw predictors,220
+Feature Set C raw predictors,226
+Feature Set D raw predictors,227
+Chemical-class encoding performed in Notebook 04,NO
+Imputation performed in Notebook 04,NO
+Scaling performed in Notebook 04,NO
+Feature pruning performed in Notebook 04,NO
+Train/test split performed in Notebook 04,NO
+Rows removed in Notebook 04,0

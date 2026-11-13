@@ -1,0 +1,8 @@
+Model_Family,Preprocessing_Branch,Reason
+Random Forest,UNSCALED,Tree splits are not distance/scale based.
+Gradient Boosting,UNSCALED,Tree-based boosting does not require standardization.
+XGBoost,UNSCALED,Tree booster is scale-insensitive.
+LightGBM,UNSCALED,Tree booster is scale-insensitive.
+SVR-RBF,SCALED,Kernel distances are scale-sensitive.
+Ridge/Lasso/ElasticNet,SCALED,Regularization depends on comparable feature scales.
+PLSRegression,SCALED,PLS is a linear latent-variable baseline suited to correlated descriptor spaces; tune n_components inside Development CV.

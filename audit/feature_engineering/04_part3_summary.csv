@@ -1,0 +1,5 @@
+Feature_Set,Predictor_Count_Raw,Measurement_Rows,Unique_Compounds,Categorical_Predictors,Rows_With_Any_Missing_or_Nonfinite_Feature,Rows_Removed,OneHot_Encoding,Scaling,Imputation
+A,219,10202,1276,0,24,0,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split
+B,220,10202,1276,1,24,0,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split
+C,226,10202,1276,1,201,0,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split
+D,227,10202,1276,1,201,0,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split,NOT YET — Notebook 05 after split

@@ -1,0 +1,7 @@
+Item,Path,Role,Notebook05_Action
+Final feature-engineered master,data/features/04_feature_engineered_measurements.csv,Authoritative measurement-level Notebook-04 master,Use for split/preprocessing orchestration and audits
+Feature Set A raw table,data/features/04_feature_set_A_raw.csv,Structure + temperature experiment,"Compound-wise split, then train-only preprocessing"
+Feature Set B raw table,data/features/04_feature_set_B_raw.csv,A + categorical chemical class,Fit OneHotEncoder only after split
+Feature Set C raw table,data/features/04_feature_set_C_raw.csv,B + critical/boiling thermodynamic information,Fit imputation/filtering/scaling only on training data
+Feature Set D raw table,data/features/04_feature_set_D_raw.csv,C + heat of vaporization,Fit imputation/filtering/scaling only on training data
+Combined feature manifest,audit/feature_engineering/04_feature_manifest.csv,Exact feature names/order/source/formula/type,Use as reproducibility contract

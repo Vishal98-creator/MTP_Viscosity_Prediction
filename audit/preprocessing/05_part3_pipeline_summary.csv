@@ -1,0 +1,5 @@
+Feature_Set,Raw_Predictor_Count,Numeric_Predictor_Count,Categorical_Predictor_Count,Transformed_Feature_Counts_Across_Folds,CV_Folds_Validated,All_CV_Preprocessing_Checks_Pass,Scaling_Performed,Feature_Pruning_Performed,Final_Test_Transformed
+A,219,219,0,219,5,True,NO,NO,NO
+B,220,219,1,222,5,True,NO,NO,NO
+C,226,225,1,228,5,True,NO,NO,NO
+D,227,226,1,229,5,True,NO,NO,NO

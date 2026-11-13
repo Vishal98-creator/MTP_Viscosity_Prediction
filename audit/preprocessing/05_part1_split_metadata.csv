@@ -1,0 +1,9 @@
+Parameter,Value
+Split unit,Unique Compound_ID
+Development fraction,0.8
+Final-test fraction,0.2
+Random state,42
+Stratification,Final_Assigned_Group
+Development label,DEVELOPMENT
+Final-test label,FINAL_TEST
+Final-test policy,"Untouched during CV, preprocessing selection, model selection and tuning"

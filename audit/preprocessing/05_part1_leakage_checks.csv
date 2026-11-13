@@ -1,0 +1,10 @@
+Check,Observed,Expected,Pass
+Total measurement rows preserved,10202,10202,True
+Total unique compounds preserved,1276,1276,True
+Development compound count,1020,1020,True
+Final-test compound count,256,256,True
+Development/final-test Compound_ID overlap,0,0,True
+All source Compound_ID assigned,1276,1276,True
+Development + final-test rows equal total rows,10202,10202,True
+Target log10_Viscosity unchanged after split labeling,True,True,True
+Every measurement row has exactly one split label,10202,10202,True

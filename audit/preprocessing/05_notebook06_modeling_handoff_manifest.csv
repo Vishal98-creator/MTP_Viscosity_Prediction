@@ -1,0 +1,10 @@
+Artifact,Path,Use
+Feature Set A raw,data/features/04_feature_set_A_raw.csv,Raw predictors + target; apply frozen split/CV assignments
+Feature Set B raw,data/features/04_feature_set_B_raw.csv,Raw predictors + categorical class + target
+Feature Set C raw,data/features/04_feature_set_C_raw.csv,Raw predictors + class + thermophysical features + target
+Feature Set D raw,data/features/04_feature_set_D_raw.csv,Raw predictors + class + thermophysical + DeltaHvap + target
+Frozen outer split,data/modeling/05_compound_split_assignments.csv,Map each Compound_ID to DEVELOPMENT or FINAL_TEST
+Frozen Development CV folds,data/modeling/05_cv_fold_assignments.csv,Map each Development Compound_ID to validation fold 1-5
+Preprocessing implementation,src/preprocessing.py,Construct leakage-safe scaled/unscaled pipelines
+Feature-engineering manifest,audit/feature_engineering/04_feature_manifest.csv,Source/formula/type/order documentation for A-D predictors
+Notebook-05 final preprocessing specification,audit/preprocessing/05_preprocessing_final_specification.csv,Frozen split/CV/filtering/scaling rules

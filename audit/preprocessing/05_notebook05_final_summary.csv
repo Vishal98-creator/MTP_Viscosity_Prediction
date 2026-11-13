@@ -1,0 +1,14 @@
+Metric,Value
+Outer split frozen,YES
+Development compounds,1020
+Final-test compounds,256
+Development measurement rows,8037
+Final-test measurement rows,2165
+Development/Test compound overlap,0
+CV folds frozen,5
+Part-3 preprocessing validations passed,20
+Part-4 filtering/scaling validations passed,20
+Raw Feature Sets A-D handoff checks passed,4
+Final Test transformed in Notebook 05,NO
+Final Test used for model selection/tuning,NO
+Notebook 06 modeling handoff ready,YES

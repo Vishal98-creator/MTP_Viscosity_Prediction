@@ -1,0 +1,16 @@
+Check,Observed,Expected,Pass
+Total measurement rows,10202,10202,True
+Total unique compounds,1276,1276,True
+Development compounds,1020,1020,True
+Final-test compounds,256,256,True
+Development measurement rows,8037,8037,True
+Final-test measurement rows,2165,2165,True
+Development/Test Compound_ID overlap,0,0,True
+Development/Test union equals all compounds,1276,1276,True
+Split assignment IDs equal all compounds,1276,1276,True
+CV assignment compounds,1020,1020,True
+Final-test compounds included in CV,0,0,True
+CV fold labels,1 | 2 | 3 | 4 | 5,1 | 2 | 3 | 4 | 5,True
+Development rows with CV fold,8037,8037,True
+Part-3 fold/pipeline validations,20,20,True
+Part-4 filtering/scaling validations,20,20,True

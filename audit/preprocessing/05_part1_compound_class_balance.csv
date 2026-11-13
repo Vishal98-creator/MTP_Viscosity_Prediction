@@ -1,0 +1,10 @@
+Split,Final_Assigned_Group,Compound_Count,Compound_Percent
+ALL_COMPOUNDS,Polar Weak Hydrogen-Bonding Compounds,695,54.46708463949843
+ALL_COMPOUNDS,Polar Strong Hydrogen-Bonding Compounds,322,25.235109717868337
+ALL_COMPOUNDS,Non-Polar Compounds,259,20.29780564263323
+DEVELOPMENT,Polar Weak Hydrogen-Bonding Compounds,556,54.509803921568626
+DEVELOPMENT,Polar Strong Hydrogen-Bonding Compounds,257,25.19607843137255
+DEVELOPMENT,Non-Polar Compounds,207,20.294117647058822
+FINAL_TEST,Polar Weak Hydrogen-Bonding Compounds,139,54.296875
+FINAL_TEST,Polar Strong Hydrogen-Bonding Compounds,65,25.390625
+FINAL_TEST,Non-Polar Compounds,52,20.3125
