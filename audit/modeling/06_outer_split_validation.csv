@@ -1,0 +1,8 @@
+Check,Observed,Expected,Pass
+Split labels,DEVELOPMENT | FINAL_TEST,DEVELOPMENT | FINAL_TEST,True
+Development compounds,1020,1020,True
+Final-test compounds,256,256,True
+Development/Test overlap,0,0,True
+Union equals all compounds,1276,1276,True
+Development rows,8037,8037,True
+Final-test rows,2165,2165,True

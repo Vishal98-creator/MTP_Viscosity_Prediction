@@ -1,0 +1,2 @@
+Check,Observed,Expected,Pass,Note
+Part-5 roster matches Notebook 06,MATCH,MATCH,True,Eight models including PLSRegression on SCALED branch.

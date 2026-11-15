@@ -1,0 +1,9 @@
+Model,Category,Branch,Fixed_Baseline_Parameters,Tuning_In_Notebook06
+Ridge,Linear baseline,SCALED,"{""alpha"": 1.0}",NO
+LASSO,Linear baseline,SCALED,"{""alpha"": 1.0, ""max_iter"": 10000, ""random_state"": 42}",NO
+PLSRegression,Linear latent-variable baseline,SCALED,"{""max_iter"": 500, ""n_components"": 2, ""scale"": false, ""tol"": 1e-06}",NO
+SVR-RBF,Nonlinear kernel QSPR,SCALED,"{""C"": 1.0, ""epsilon"": 0.1, ""gamma"": ""scale"", ""kernel"": ""rbf""}",NO
+Random Forest,Nonlinear tree QSPR,UNSCALED,"{""n_estimators"": 100, ""n_jobs"": -1, ""random_state"": 42}",NO
+Gradient Boosting,Nonlinear boosting QSPR,UNSCALED,"{""learning_rate"": 0.1, ""max_depth"": 3, ""n_estimators"": 100, ""random_state"": 42}",NO
+XGBoost,Nonlinear boosting QSPR,UNSCALED,"{""colsample_bytree"": 1.0, ""learning_rate"": 0.3, ""max_depth"": 6, ""n_estimators"": 100, ""n_jobs"": -1, ""objective"": ""reg:squarederror"", ""random_state"": 42, ""subsample"": 1.0, ""verbosity"": 0}",NO
+LightGBM,Nonlinear boosting QSPR,UNSCALED,"{""learning_rate"": 0.1, ""n_estimators"": 100, ""n_jobs"": -1, ""num_leaves"": 31, ""objective"": ""regression"", ""random_state"": 42, ""verbosity"": -1}",NO

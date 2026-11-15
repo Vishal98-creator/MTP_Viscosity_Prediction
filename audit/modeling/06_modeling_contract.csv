@@ -1,0 +1,8 @@
+Item,Policy
+Prediction target,Directly predict log10_Viscosity
+A/B coefficient prediction,NO — ln(mu)=A+B/T is a later physics-informed experiment
+Separate 3-class models,NO — class-specific experiment is Notebook 08
+Chemical class,Predictor only in Feature Sets B/C/D
+Final Test,"LOCKED — validation of IDs/counts only; no preprocessing fit, prediction, metric, ranking, or tuning"
+Hyperparameter tuning,NO — Notebook 07
+Baseline ranking later in Notebook 06,Development pooled OOF RMSE on log10_Viscosity

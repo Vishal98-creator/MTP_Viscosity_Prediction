@@ -1,0 +1,6 @@
+Check,Observed,Expected,Pass
+Notebook-06 final validation inherited,True,True,True
+Final-Test preprocessing fit in Notebook 07 Part 1,NO,NO,True
+Final-Test predictions in Notebook 07 Part 1,NO,NO,True
+Final-Test metrics in Notebook 07 Part 1,NO,NO,True
+Final-Test used for tuning decisions,NO,NO,True

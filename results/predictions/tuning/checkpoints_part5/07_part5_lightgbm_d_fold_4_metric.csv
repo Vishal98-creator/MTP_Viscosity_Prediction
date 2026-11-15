@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+LightGBM,D,4,816,204,6459,1578,0,0.28785921890788296,0.14050597957325386,0.8058361196560693,11.575105000054464,0.4116246001794934

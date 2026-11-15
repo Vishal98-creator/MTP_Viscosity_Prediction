@@ -1,0 +1,1448 @@
+Record_Id,Compound_ID,Model,Feature_Set,CV_Fold,Actual_log10_Viscosity,Predicted_log10_Viscosity,Compound_Name,Chemical_Class
+ETOH-766-001,CMPD_0683,Ridge,D,1,0.4889594377487129,0.3927616133293046,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-002,CMPD_0683,Ridge,D,1,0.38021124171160603,0.3243676451293369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-003,CMPD_0683,Ridge,D,1,0.2734874096971837,0.255973676929369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-004,CMPD_0683,Ridge,D,1,0.179637952157813,0.18757970872940127,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-005,CMPD_0683,Ridge,D,1,0.08785237516316861,0.1191857405294334,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-006,CMPD_0683,Ridge,D,1,0.0018634626925239726,0.05079177232946571,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-007,CMPD_0683,Ridge,D,1,-0.07820951434181303,-0.017602195870502192,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-008,CMPD_0683,Ridge,D,1,-0.15521228117215355,-0.08599616407046992,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-766-009,CMPD_0683,Ridge,D,1,-0.22767829327708025,-0.15439013227043782,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-001,CMPD_0683,Ridge,D,1,0.8069935136821073,0.5979435179292081,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-002,CMPD_0683,Ridge,D,1,0.6808791744268111,0.5295495497292403,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-003,CMPD_0683,Ridge,D,1,0.5633624094866074,0.4611555815292725,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-004,CMPD_0683,Ridge,D,1,0.44420098886415954,0.3927616133293046,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-005,CMPD_0683,Ridge,D,1,0.34869419026554116,0.3243676451293369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-006,CMPD_0683,Ridge,D,1,0.24870873560091777,0.255973676929369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-007,CMPD_0683,Ridge,D,1,0.16702179579025653,0.18757970872940127,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-008,CMPD_0683,Ridge,D,1,0.08493357493671612,0.1191857405294334,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-009,CMPD_0683,Ridge,D,1,-0.008330992620051497,0.05079177232946571,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-010,CMPD_0683,Ridge,D,1,-0.09205147838772766,-0.017602195870502192,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-011,CMPD_0683,Ridge,D,1,-0.1719849357760231,-0.08599616407046992,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-012,CMPD_0683,Ridge,D,1,-0.2564902352715702,-0.15439013227043782,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-013,CMPD_0683,Ridge,D,1,-0.32513885926218844,-0.22278410047040553,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-1284-014,CMPD_0683,Ridge,D,1,-0.3979400086720376,-0.29117806867037344,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-001,CMPD_0683,Ridge,D,1,0.8069935136821073,0.5979435179292081,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-002,CMPD_0683,Ridge,D,1,0.6808791744268111,0.5295495497292403,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-003,CMPD_0683,Ridge,D,1,0.5633624094866074,0.4611555815292725,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-004,CMPD_0683,Ridge,D,1,0.44420098886415954,0.3927616133293046,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-005,CMPD_0683,Ridge,D,1,0.34869419026554116,0.3243676451293369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-006,CMPD_0683,Ridge,D,1,0.24870873560091777,0.255973676929369,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-007,CMPD_0683,Ridge,D,1,0.16702179579025653,0.18757970872940127,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-008,CMPD_0683,Ridge,D,1,0.08493357493671612,0.1191857405294334,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-009,CMPD_0683,Ridge,D,1,-0.008330992620051497,0.05079177232946571,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-010,CMPD_0683,Ridge,D,1,-0.09205147838772766,-0.017602195870502192,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-011,CMPD_0683,Ridge,D,1,-0.1719849357760231,-0.08599616407046992,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-012,CMPD_0683,Ridge,D,1,-0.2564902352715702,-0.15439013227043782,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-013,CMPD_0683,Ridge,D,1,-0.32513885926218844,-0.22278410047040553,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2239-014,CMPD_0683,Ridge,D,1,-0.3979400086720376,-0.29117806867037344,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-001,CMPD_0683,Ridge,D,1,0.07918124604762482,0.11815983100643418,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-002,CMPD_0683,Ridge,D,1,0.0021660617565076304,0.0497658628064663,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-003,CMPD_0683,Ridge,D,1,-0.07831352451639793,-0.018628105393501425,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-004,CMPD_0683,Ridge,D,1,-0.1549019599857432,-0.08702207359346933,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-005,CMPD_0683,Ridge,D,1,-0.22914798835785583,-0.15541604179343704,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-006,CMPD_0683,Ridge,D,1,-0.36653154442041347,-0.2922039781933726,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-007,CMPD_0683,Ridge,D,1,-0.494850021680094,-0.4289919145933082,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-008,CMPD_0683,Ridge,D,1,-0.6108339156354675,-0.5657798509932438,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-009,CMPD_0683,Ridge,D,1,-0.721246399047171,-0.7025677873931794,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-010,CMPD_0683,Ridge,D,1,-0.8210230527068306,-0.8393557237931151,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-011,CMPD_0683,Ridge,D,1,-0.9208187539523752,-0.9761436601930507,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-012,CMPD_0683,Ridge,D,1,-1.0222763947111522,-1.1129315965929862,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-2241-013,CMPD_0683,Ridge,D,1,-1.136677139879544,-1.249719532992922,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-9510-001,CMPD_0683,Ridge,D,1,0.3577443251803756,0.3233417356063375,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-9510-002,CMPD_0683,Ridge,D,1,0.16592654960909642,0.18655379920640186,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-9510-003,CMPD_0683,Ridge,D,1,0.0375460120858268,0.08396284690645014,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-9510-004,CMPD_0683,Ridge,D,1,-0.08254700807033653,-0.018628105393501425,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-9510-005,CMPD_0683,Ridge,D,1,-0.19131649087103073,-0.12121905769345317,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-12052-001,CMPD_0683,Ridge,D,1,0.08062648692180573,0.08396284690645014,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+ETOH-12052-002,CMPD_0683,Ridge,D,1,-0.14874165128092473,-0.08702207359346933,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-040,CMPD_0804,Ridge,D,1,0.34380233316165504,0.49156718578559744,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-041,CMPD_0804,Ridge,D,1,0.0021660617565076304,0.1750488674376348,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-042,CMPD_0804,Ridge,D,1,-0.348721986001856,-0.36155321619152814,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-043,CMPD_1009,Ridge,D,1,0.4889735247265083,0.4941288610611818,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-044,CMPD_1009,Ridge,D,1,0.39950066131461054,0.43801190721677585,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-045,CMPD_1009,Ridge,D,1,0.15775888604686378,0.26445431800727326,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-046,CMPD_1009,Ridge,D,1,-0.1524273408578878,-0.08266086041173167,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-056,CMPD_0478,Ridge,D,1,0.9185545305502735,1.0788309963496392,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-057,CMPD_0478,Ridge,D,1,0.5130843604651442,0.9371964491761177,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-058,CMPD_0478,Ridge,D,1,0.21879799811173756,0.6539273548290744,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+SR92-T09-073,CMPD_0354,Ridge,D,1,0.5809249756756193,0.49522002755545225,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-074,CMPD_0354,Ridge,D,1,0.5198279937757188,0.4654615177909277,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-075,CMPD_0354,Ridge,D,1,0.17897694729316943,0.2869104592037808,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-076,CMPD_0354,Ridge,D,1,-0.3010299956639812,-0.15946718726408676,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-077,CMPD_0477,Ridge,D,1,0.2013971243204515,0.31601917850001315,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T09-078,CMPD_0477,Ridge,D,1,-0.3545777306509081,-0.31686891363874625,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+SR92-T11-001,CMPD_0867,Ridge,D,1,-1.2518119729937995,-0.9040744739223733,Methane,Non-Polar Compounds
+SR92-T11-002,CMPD_0867,Ridge,D,1,-1.4559319556497243,-1.2295075595226974,Methane,Non-Polar Compounds
+SR92-T11-025,CMPD_1130,Ridge,D,1,-1.0132282657337552,-1.0331728130582298,Propylene,Non-Polar Compounds
+SR92-T11-026,CMPD_1130,Ridge,D,1,-1.2365720064370627,-1.351335446365975,Propylene,Non-Polar Compounds
+SR92-T11-027,CMPD_1130,Ridge,D,1,-1.3665315444204136,-1.5104167630198477,Propylene,Non-Polar Compounds
+SR92-T11-028,CMPD_1130,Ridge,D,1,-1.3979400086720375,-1.550187092183316,Propylene,Non-Polar Compounds
+SR92-T11-032,CMPD_0878,Ridge,D,1,-0.906578314837765,-1.2324972338139477,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+SR92-T11-033,CMPD_0878,Ridge,D,1,-1.1674910872937636,-1.6728748564494904,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+SR92-T11-041,CMPD_0530,Ridge,D,1,-0.7375489102695706,-0.8450063257469527,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+SR92-T11-043,CMPD_0885,Ridge,D,1,-0.8124792791635369,-0.9960869051399576,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+SR92-T11-044,CMPD_0885,Ridge,D,1,-0.8860566476931632,-1.1320338500982285,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-001,CMPD_0445,Ridge,D,1,-0.08039897621588903,-0.12482567733721087,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-002,CMPD_0445,Ridge,D,1,-0.15181088300860132,-0.19068235240069778,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-003,CMPD_0445,Ridge,D,1,-0.22767829327708025,-0.2565390274641848,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-004,CMPD_0445,Ridge,D,1,-0.2907300390241692,-0.32239570252767147,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-005,CMPD_0445,Ridge,D,1,-0.33629907461035186,-0.3882523775911584,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-006,CMPD_0445,Ridge,D,1,-0.37365963262495766,-0.4541090526546452,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-007,CMPD_0445,Ridge,D,1,-0.41005039867429227,-0.5199657277181321,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-008,CMPD_0445,Ridge,D,1,-0.44855000202712486,-0.585822402781619,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-009,CMPD_0445,Ridge,D,1,-0.4907974776688971,-0.651679077845106,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-4676-010,CMPD_0445,Ridge,D,1,-0.5331323796458906,-0.7175357529085928,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-8926-001,CMPD_0445,Ridge,D,1,-0.399789693590672,-0.4541090526546452,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-8926-002,CMPD_0445,Ridge,D,1,-0.4655423536685734,-0.5528940652498756,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-8926-003,CMPD_0445,Ridge,D,1,-0.5280192466290041,-0.651679077845106,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-8926-004,CMPD_0445,Ridge,D,1,-0.5803746391122568,-0.7504640904403362,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-11153-001,CMPD_0445,Ridge,D,1,-0.3777859770337047,-0.42019286499694963,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-11153-002,CMPD_0445,Ridge,D,1,-0.42481215507233894,-0.48604954006043644,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-11153-003,CMPD_0445,Ridge,D,1,-0.4596705252091263,-0.5519062151239235,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-11153-004,CMPD_0445,Ridge,D,1,-0.4975728800155673,-0.6177628901874104,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-11153-005,CMPD_0445,Ridge,D,1,-0.5376020021010439,-0.6836195652508973,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20092-001,CMPD_0445,Ridge,D,1,-0.41116827440579273,-0.4870373901863887,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20092-002,CMPD_0445,Ridge,D,1,-0.46092390120722343,-0.5528940652498756,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20092-003,CMPD_0445,Ridge,D,1,-0.5114492834995558,-0.6187507403133625,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20347-001,CMPD_0445,Ridge,D,1,-0.46344155742846993,-0.5528940652498756,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20347-002,CMPD_0445,Ridge,D,1,-0.4841261562883209,-0.585822402781619,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20347-003,CMPD_0445,Ridge,D,1,-0.5030703519267851,-0.6187507403133625,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20347-004,CMPD_0445,Ridge,D,1,-0.5214335044061567,-0.651679077845106,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20347-005,CMPD_0445,Ridge,D,1,-0.5391021572434522,-0.6846074153768493,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20463-001,CMPD_0445,Ridge,D,1,-0.4672456210075022,-0.5535526320005105,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20463-002,CMPD_0445,Ridge,D,1,-0.5662301660751342,-0.7174040395584661,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20463-003,CMPD_0445,Ridge,D,1,-0.6513058097344588,-0.8822432972423738,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+ACN-20463-004,CMPD_0445,Ridge,D,1,-0.7246886454581883,-1.0470166982512181,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1BRBUT-001,CMPD_0089,Ridge,D,1,-0.1985962899826449,-0.07734526205198437,1-Bromobutane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1BRBUT-002,CMPD_0089,Ridge,D,1,-0.22402566887063094,-0.1096574417863537,1-Bromobutane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLPENT-001,CMPD_0110,Ridge,D,1,-0.23657200643706275,-0.21184013821750305,1-Chloropentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLPENT-002,CMPD_0110,Ridge,D,1,-0.2620126736665692,-0.2441546173312403,1-Chloropentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-001,CMPD_1085,Ridge,D,1,-0.3354520377534533,-0.4672810239509252,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-002,CMPD_1085,Ridge,D,1,-0.3271635458286029,-0.4569288106756384,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-003,CMPD_1085,Ridge,D,1,-0.27794222866853585,-0.39458884022226925,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-004,CMPD_1085,Ridge,D,1,-0.2717274021049829,-0.38574789895797323,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-005,CMPD_1085,Ridge,D,1,-0.22213837582375812,-0.32658159972768486,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-006,CMPD_1085,Ridge,D,1,-0.19777376230893012,-0.2976407407172118,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-007,CMPD_1085,Ridge,D,1,-0.14953756723848344,-0.24331051192209377,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-008,CMPD_1085,Ridge,D,1,-0.052762392129333584,-0.1406951423758208,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-009,CMPD_1085,Ridge,D,1,0.09025805293131633,-0.007476514606984522,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-010,CMPD_1085,Ridge,D,1,0.09516935143175519,-0.0024893169707150414,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-011,CMPD_1085,Ridge,D,1,0.22814360759774177,0.10964706624479979,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-012,CMPD_1085,Ridge,D,1,0.2977605110991339,0.16050136941463902,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-013,CMPD_1085,Ridge,D,1,0.35525990552737846,0.1997188780998493,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-014,CMPD_1085,Ridge,D,1,0.4090873694478351,0.23183340833340318,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-015,CMPD_1085,Ridge,D,1,0.513350798805957,0.29591134159941157,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-016,CMPD_1085,Ridge,D,1,0.5560611590095326,0.31910936696812,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-017,CMPD_1085,Ridge,D,1,0.6349808000512285,0.3602159656670687,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFNPENT-018,CMPD_1085,Ridge,D,1,0.6955692270361856,0.38893013387589315,Perfluoro-n-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-001,CMPD_1081,Ridge,D,1,-0.21417208000413437,-0.3815529645328206,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-002,CMPD_1081,Ridge,D,1,-0.20915209603456816,-0.37649020329600147,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-003,CMPD_1081,Ridge,D,1,-0.15776531365276036,-0.3215554656964873,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-004,CMPD_1081,Ridge,D,1,-0.08417821237960127,-0.2468986283535435,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-005,CMPD_1081,Ridge,D,1,0.019946681678842306,-0.149119329242441,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-006,CMPD_1081,Ridge,D,1,0.11159852488039401,-0.07136438427696608,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-007,CMPD_1081,Ridge,D,1,0.26576091671761054,0.04583476017536785,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-008,CMPD_1081,Ridge,D,1,0.39984671271292244,0.1346219908210754,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-009,CMPD_1081,Ridge,D,1,0.49665293925091786,0.1912946912332291,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-010,CMPD_1081,Ridge,D,1,0.5613399414589012,0.22816972830140367,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-011,CMPD_1081,Ridge,D,1,0.6187800245062147,0.25695946011077775,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-012,CMPD_1081,Ridge,D,1,0.7466341989375788,0.3202817573712907,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-013,CMPD_1081,Ridge,D,1,0.8088184250921242,0.34786247157187244,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-PFIPENT-014,CMPD_1081,Ridge,D,1,0.8892456608929796,0.3816394010175159,Perfluoro-iso-pentane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLHEX-001,CMPD_0107,Ridge,D,1,-0.1290111862394247,-0.11002906051151698,1-Chlorohexane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLHEX-002,CMPD_0107,Ridge,D,1,-0.15739076038943792,-0.14182233304698247,1-Chlorohexane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLHEPT-001,CMPD_0105,Ridge,D,1,-0.019542107723899943,-0.011338692890964674,1-Chloroheptane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1CLHEPT-002,CMPD_0105,Ridge,D,1,-0.05060999335508721,-0.04264525822249024,1-Chloroheptane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1BROCT-001,CMPD_0094,Ridge,D,1,0.21484384804769785,0.25902109535137385,1-Bromooctane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-1BROCT-002,CMPD_0094,Ridge,D,1,0.17609125905568124,0.2279273404972749,1-Bromooctane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-CETYLBR-001,CMPD_0092,Ridge,D,1,0.8926510338773003,0.6897243599657451,1-Bromohexadecane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-CETYLBR-002,CMPD_0092,Ridge,D,1,0.829303772831025,0.660615593040849,1-Bromohexadecane,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-CLBENZ-001,CMPD_0529,Ridge,D,1,-0.09636748391576232,-0.005790856827919383,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+TIM65-HAL-CLBENZ-002,CMPD_0529,Ridge,D,1,-0.12147820449879346,-0.03700035998458574,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-MEAC-001,CMPD_0885,Ridge,D,1,-0.4145392704914993,-0.3162842068761247,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-MEAC-002,CMPD_0885,Ridge,D,1,-0.438898616350944,-0.3502709431156923,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-NBUTPROP-001,CMPD_0509,Ridge,D,1,-0.057991946977686754,0.040860633635576044,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-NBUTPROP-002,CMPD_0509,Ridge,D,1,-0.14752000636314366,-0.054525547578385486,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-NAMYLPROP-001,CMPD_0941,Ridge,D,1,0.04296907339318013,0.13705105101093823,n-Amyl propionate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-OXY-NAMYLPROP-002,CMPD_0941,Ridge,D,1,-0.05551732784983137,0.04278307248333918,n-Amyl propionate,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-001,CMPD_0799,Ridge,D,1,-0.7366006686659977,-1.0010292952130153,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-002,CMPD_0799,Ridge,D,1,-0.7246886454581883,-0.9798029390759093,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-003,CMPD_0799,Ridge,D,1,-0.7088532382681144,-0.9515011308931014,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-004,CMPD_0799,Ridge,D,1,-0.6959405337824008,-0.9302747747559953,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-005,CMPD_0799,Ridge,D,1,-0.6748950170285926,-0.8948975145274853,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-006,CMPD_0799,Ridge,D,1,-0.6520848134983087,-0.8595202542989752,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-007,CMPD_0799,Ridge,D,1,-0.6280090885350851,-0.8241429940704652,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-008,CMPD_0799,Ridge,D,1,-0.603451962012868,-0.7887657338419553,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-009,CMPD_0799,Ridge,D,1,-0.5777385491863973,-0.7533884736134452,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH9-HCN-010,CMPD_0799,Ridge,D,1,-0.5597207867644117,-0.730039481862629,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH11-FORM-001,CMPD_0757,Ridge,D,1,-0.18442225167573273,0.8089223486799251,Formamide,Polar Strong Hydrogen-Bonding Compounds
+TIM65-CH11-FORM-002,CMPD_0757,Ridge,D,1,-0.20901152491118416,0.7973591257057148,Formamide,Polar Strong Hydrogen-Bonding Compounds
+TIM65-CH11-FORM-003,CMPD_0757,Ridge,D,1,-0.4145392704914993,0.7106349533991381,Formamide,Polar Strong Hydrogen-Bonding Compounds
+TIM65-CH11-FORM-004,CMPD_0757,Ridge,D,1,-0.6252516539898961,0.5950027236570359,Formamide,Polar Strong Hydrogen-Bonding Compounds
+TIM65-CH13-DEDS-001,CMPD_0608,Ridge,D,1,-0.06550154875643228,-0.022085523510753505,Diethyl disulfide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH13-DEDS-002,CMPD_0608,Ridge,D,1,-0.09420411963213146,-0.05285795504389541,Diethyl disulfide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-CH13-DEDS-003,CMPD_0608,Ridge,D,1,-0.12090412049992724,-0.08363038657703716,Diethyl disulfide,Polar Weak Hydrogen-Bonding Compounds
+TIM65-ADD-CAPRO-001,CMPD_0521,Ridge,D,1,0.5060989599284405,0.5183734065514307,Caprophenone,Polar Weak Hydrogen-Bonding Compounds
+TIM65-ADD-CAPRO-002,CMPD_0521,Ridge,D,1,0.46329560996200275,0.4893621062925483,Caprophenone,Polar Weak Hydrogen-Bonding Compounds
+DP51-C17-001,CMPD_0769,Ridge,D,1,0.4729026518036641,0.5712457014848853,Heptadecane,Non-Polar Compounds
+DP51-C17-002,CMPD_0769,Ridge,D,1,0.6020599913279624,0.44201532836197044,Heptadecane,Non-Polar Compounds
+DP51-C17-003,CMPD_0769,Ridge,D,1,0.3362595520141933,0.2775403080237152,Heptadecane,Non-Polar Compounds
+DP51-C17-004,CMPD_0769,Ridge,D,1,0.009238370968466431,-0.014461594155380252,Heptadecane,Non-Polar Compounds
+DP51-C17-005,CMPD_0769,Ridge,D,1,-0.2228632874958274,-0.3096942556625484,Heptadecane,Non-Polar Compounds
+DP51-C17-006,CMPD_0769,Ridge,D,1,-0.4089353929735008,-0.6109772482750169,Heptadecane,Non-Polar Compounds
+DP51-C17-007,CMPD_0769,Ridge,D,1,-0.550830267834799,-0.8882351397023615,Heptadecane,Non-Polar Compounds
+DP51-C17-008,CMPD_0769,Ridge,D,1,-0.6940041172291953,-1.1945111240036692,Heptadecane,Non-Polar Compounds
+CRC57-004,CMPD_0878,Ridge,D,1,-0.7366006686659977,-0.9388387557864799,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+CRC57-016,CMPD_1009,Ridge,D,1,0.4638929889859073,0.47885579321074545,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-017,CMPD_1009,Ridge,D,1,0.4329692908744057,0.4630042000629444,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-018,CMPD_1009,Ridge,D,1,0.4329692908744057,0.4615578868195319,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-019,CMPD_1009,Ridge,D,1,0.3944516808262163,0.4385325799844044,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-020,CMPD_1009,Ridge,D,1,0.35024801833416286,0.4094906100566812,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-021,CMPD_1009,Ridge,D,1,0.3074960379132129,0.38021723001001173,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-028,CMPD_0385,Ridge,D,1,0.367355921026019,0.34281812666372247,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-029,CMPD_0385,Ridge,D,1,0.2041199826559248,0.22471767425127795,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-030,CMPD_0385,Ridge,D,1,0.07188200730612536,0.10661722183883339,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+CRC57-097,CMPD_0354,Ridge,D,1,0.5809249756756193,0.4952795445749816,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000030,CMPD_0049,Ridge,D,1,0.31238894937059186,0.28173800541729954,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000031,CMPD_0049,Ridge,D,1,0.22993768590793387,0.21313812049626527,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000032,CMPD_0049,Ridge,D,1,0.15986784709256668,0.14798670375797565,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000033,CMPD_0049,Ridge,D,1,0.10924096858820327,0.09385806924667504,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000034,CMPD_0049,Ridge,D,1,0.09760432887441088,0.08375898385435014,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000035,CMPD_0049,Ridge,D,1,0.04099769242349056,0.021132338464142253,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000036,CMPD_0049,Ridge,D,1,-0.014573525916998339,-0.046974908145071395,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000037,CMPD_0049,Ridge,D,1,-0.06449273417528721,-0.11231106425029364,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000038,CMPD_0049,Ridge,D,1,-0.1180450286603995,-0.18922422068330244,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000039,CMPD_0049,Ridge,D,1,-0.15864052954514513,-0.24981873303725008,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000040,CMPD_0049,Ridge,D,1,-0.1979107421182673,-0.3107827241250637,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000041,CMPD_0049,Ridge,D,1,-0.2388241868442686,-0.38036788566973956,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000042,CMPD_0049,Ridge,D,1,-0.2740883677049518,-0.4401002809780009,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000064,CMPD_0799,Ridge,D,1,-0.5867002359187482,-0.7710771037277002,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000065,CMPD_0799,Ridge,D,1,-0.6345120151091003,-0.8595202542989752,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000066,CMPD_0799,Ridge,D,1,-0.6615435063953952,-0.900557876164047,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000067,CMPD_0799,Ridge,D,1,-0.6757175447023074,-0.9309823199605657,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000068,CMPD_0799,Ridge,D,1,-0.6968039425795111,-0.9670671253936459,Hydrogen cyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000076,CMPD_0602,Ridge,D,1,-0.13312218566250114,0.7034302284537742,Dicyclopentadiene,Non-Polar Compounds
+CHEW24-000107,CMPD_0560,Ridge,D,1,0.25527250510330607,0.11107323396180674,cyclooctene,Non-Polar Compounds
+CHEW24-000114,CMPD_0570,Ridge,D,1,0.25236751445989886,0.4861280984320978,decahydronaphthalene,Non-Polar Compounds
+CHEW24-000115,CMPD_0570,Ridge,D,1,0.19865708695442263,0.3122628684292431,decahydronaphthalene,Non-Polar Compounds
+CHEW24-000116,CMPD_0570,Ridge,D,1,0.03342375548694973,0.16180257329233438,decahydronaphthalene,Non-Polar Compounds
+CHEW24-000155,CMPD_1207,Ridge,D,1,0.8639173769578604,0.7879931417267942,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000156,CMPD_1207,Ridge,D,1,0.7315887651867387,0.7276098336961095,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000157,CMPD_1207,Ridge,D,1,0.6117233080073418,0.6672265256654246,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000158,CMPD_1207,Ridge,D,1,0.5078558716958309,0.6068432176347398,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000159,CMPD_1207,Ridge,D,1,0.4132997640812518,0.5464599096040551,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000160,CMPD_1207,Ridge,D,1,0.32633586092875144,0.4860766015733705,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000161,CMPD_1207,Ridge,D,1,0.292256071356476,0.4558849475580281,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000162,CMPD_1207,Ridge,D,1,0.24797326636180664,0.4256932935426857,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000163,CMPD_1207,Ridge,D,1,0.21748394421390627,0.3955016395273433,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000164,CMPD_1207,Ridge,D,1,0.1903316981702915,0.37799048019844494,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000165,CMPD_1207,Ridge,D,1,0.17318626841227402,0.3653099855120009,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000166,CMPD_1207,Ridge,D,1,0.10720996964786837,0.3049266774813162,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000167,CMPD_1207,Ridge,D,1,0.045322978786657475,0.24454336945063146,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000168,CMPD_1207,Ridge,D,1,-0.00877392430750515,0.18416006141994679,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000169,CMPD_1207,Ridge,D,1,-0.060480747381381476,0.123776753389262,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000170,CMPD_1207,Ridge,D,1,-0.11350927482751812,0.06339344535857722,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000171,CMPD_1207,Ridge,D,1,-0.1549019599857432,0.00904846813096092,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000172,CMPD_1207,Ridge,D,1,-0.16115090926274472,0.0030101373278924523,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000173,CMPD_1207,Ridge,D,1,-0.2006594505464183,-0.057373170702792325,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000174,CMPD_1207,Ridge,D,1,-0.24412514432750865,-0.11775647873347708,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000175,CMPD_1207,Ridge,D,1,-0.28399665636520083,-0.17813978676416187,trans-decahydronaphthalene,Non-Polar Compounds
+CHEW24-000207,CMPD_0081,Ridge,D,1,0.15806079393660522,0.024830209044250193,"1,4-Dioxane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000208,CMPD_0081,Ridge,D,1,0.03622954408629453,-0.07097424949756559,"1,4-Dioxane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000244,CMPD_0466,Ridge,D,1,0.18241465243455401,0.5752901064804959,B-Pinene,Non-Polar Compounds
+CHEW24-000270,CMPD_0450,Ridge,D,1,0.07918124604762482,0.2566573698022848,acrylic acid,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000274,CMPD_0815,Ridge,D,1,-0.08512818245994963,0.09238603608095639,Isobutyl acrylate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000278,CMPD_0846,Ridge,D,1,0.6498214632245652,0.6510139895074445,Linalool,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000376,CMPD_1135,Ridge,D,1,0.38560627359831223,0.41256564436399323,propylene glycol monoallyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000401,CMPD_0318,Ridge,D,1,0.06818586174616162,-0.14575626832410618,2-vinylpyridine,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000418,CMPD_0934,Ridge,D,1,0.10687054447865389,-0.26169241990937797,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000419,CMPD_0934,Ridge,D,1,-0.047691990337874794,-0.4277099019456906,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000473,CMPD_0475,Ridge,D,1,0.146128035678238,0.15687442946074812,benzyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000475,CMPD_1091,Ridge,D,1,0.7958800173440752,0.593753020692302,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000476,CMPD_1091,Ridge,D,1,0.6394864892685861,0.5003012108873791,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000477,CMPD_1091,Ridge,D,1,0.505149978319906,0.4062464861804891,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000478,CMPD_1091,Ridge,D,1,0.3873898263387294,0.31279467637556624,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000479,CMPD_1091,Ridge,D,1,0.28330122870354957,0.21873995166867596,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000480,CMPD_1091,Ridge,D,1,0.25527250510330607,0.19100586617818258,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000481,CMPD_1091,Ridge,D,1,0.1931245983544616,0.12528814186375314,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000482,CMPD_1091,Ridge,D,1,0.11058971029924898,0.03183633205883023,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000483,CMPD_1091,Ridge,D,1,0.03342375548694973,-0.06221839264806006,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000484,CMPD_1091,Ridge,D,1,-0.03151705144606486,-0.15567020245298294,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000485,CMPD_1091,Ridge,D,1,-0.09691001300805639,-0.24912201225790584,phenyl acetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000486,CMPD_0409,Ridge,D,1,0.9527924430440922,0.42222481951898483,4-hydroxyacetophenone,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000487,CMPD_0409,Ridge,D,1,0.8830933585756899,0.3968773324520064,4-hydroxyacetophenone,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000488,CMPD_0409,Ridge,D,1,0.7543483357110189,0.33754116954521574,4-hydroxyacetophenone,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000493,CMPD_0841,Ridge,D,1,0.35888620440586905,0.43475074430946303,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000494,CMPD_0841,Ridge,D,1,0.25911584418506634,0.35699254266712166,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000495,CMPD_0841,Ridge,D,1,0.21031851982623187,0.3130638056436795,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000496,CMPD_0841,Ridge,D,1,0.17435059747937998,0.28041155682653673,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000497,CMPD_0841,Ridge,D,1,0.09586645347854265,0.20141418065603053,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000498,CMPD_0841,Ridge,D,1,0.03019478535675124,0.1266919566076929,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000499,CMPD_0841,Ridge,D,1,-0.03715731879875755,0.0454640662864904,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000500,CMPD_0841,Ridge,D,1,-0.09854167860388763,-0.036755163657244655,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000501,CMPD_0841,Ridge,D,1,-0.1524273408578878,-0.11525687001648457,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000502,CMPD_0841,Ridge,D,1,-0.20204035626280387,-0.18991713533841395,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000503,CMPD_0841,Ridge,D,1,-0.2479515521805615,-0.26755141952793915,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000504,CMPD_0841,Ridge,D,1,-0.30016227413275426,-0.35590456338608956,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000505,CMPD_0051,Ridge,D,1,0.5171958979499743,0.5059708974701536,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000506,CMPD_0051,Ridge,D,1,0.39022836246913006,0.4241154331196807,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000507,CMPD_0051,Ridge,D,1,0.2823955047425256,0.3423216069200742,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000508,CMPD_0051,Ridge,D,1,0.18412335423967113,0.2568911298193546,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000509,CMPD_0051,Ridge,D,1,0.10516942799933163,0.18058309904685046,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000510,CMPD_0051,Ridge,D,1,0.027349607774756507,0.09601555605825912,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000511,CMPD_0051,Ridge,D,1,-0.04431224968649419,0.011571289371400853,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000512,CMPD_0051,Ridge,D,1,-0.10734896612269966,-0.06874322120741388,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000513,CMPD_0051,Ridge,D,1,-0.16749108729376366,-0.1520780011786789,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000514,CMPD_0051,Ridge,D,1,-0.22694530663573742,-0.2420080632926396,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000517,CMPD_1008,Ridge,D,1,0.3979400086720376,0.5222516235791187,Neopentyl alcohol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000547,CMPD_0167,Ridge,D,1,-0.11407366019856895,-0.20242880649993736,"2,2-Dichloropropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000548,CMPD_0167,Ridge,D,1,-0.208309350979882,-0.30167243086861584,"2,2-Dichloropropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000635,CMPD_0186,Ridge,D,1,-0.3098039199714863,-0.29112947632180997,"2,4-dimethylpentane",Non-Polar Compounds
+CHEW24-000636,CMPD_0186,Ridge,D,1,-0.4424927980943421,-0.29146555581639366,"2,4-dimethylpentane",Non-Polar Compounds
+CHEW24-000637,CMPD_0186,Ridge,D,1,-0.443000000026067,-0.486391662675147,"2,4-dimethylpentane",Non-Polar Compounds
+CHEW24-000638,CMPD_0824,Ridge,D,1,-0.3010299956639812,-0.012601519940807167,Isobutylcyclopentane,Non-Polar Compounds
+CHEW24-000642,CMPD_0810,Ridge,D,1,-0.00877392430750515,0.1303898098352298,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000643,CMPD_0810,Ridge,D,1,-0.07417242537525769,0.0677092067452557,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000644,CMPD_0191,Ridge,D,1,-0.431798275933005,-0.05966188368754374,"2,5-dimethylhexane",Non-Polar Compounds
+CHEW24-000645,CMPD_0191,Ridge,D,1,-0.5228787452803376,-0.19092537735674453,"2,5-dimethylhexane",Non-Polar Compounds
+CHEW24-000646,CMPD_0191,Ridge,D,1,-0.6020599913279624,-0.32218887102594507,"2,5-dimethylhexane",Non-Polar Compounds
+CHEW24-000658,CMPD_0640,Ridge,D,1,1.2787536009528289,1.6848993065161295,diisodecyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000659,CMPD_0640,Ridge,D,1,0.9532763366673044,1.5833842569740366,diisodecyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000668,CMPD_0809,Ridge,D,1,0.2355284469075489,0.48841392838377884,isoamylaniline,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000685,CMPD_0807,Ridge,D,1,-0.10017949757290372,0.007883214671208158,isoamyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000686,CMPD_0807,Ridge,D,1,-0.3098039199714863,-0.024272229340476265,isoamyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000687,CMPD_0806,Ridge,D,1,0.146128035678238,-0.005035119473693894,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000688,CMPD_0806,Ridge,D,1,0.005180512503780314,-0.06153482255988603,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000820,CMPD_0845,Ridge,D,1,0.30319605742048883,0.5206702373756779,Lactonitrile,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000823,CMPD_1137,Ridge,D,1,1.3560258571931227,0.9730546515204731,Propylene glycol phenyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000832,CMPD_0537,Ridge,D,1,-0.16749108729376366,0.009714181086228395,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-000855,CMPD_1033,Ridge,D,1,0.24551266781414982,0.1088795088175367,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000856,CMPD_1033,Ridge,D,1,-0.16115090926274472,-0.32026013554944266,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000880,CMPD_0438,Ridge,D,1,-0.5533075336284727,-0.36457957732428303,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000881,CMPD_0438,Ridge,D,1,-0.5968794788241821,-0.4315989443702474,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000882,CMPD_0438,Ridge,D,1,-0.5922692719736645,-0.4351262794779297,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000996,CMPD_0364,Ridge,D,1,0.029383777685209667,0.3346588477941399,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000997,CMPD_0364,Ridge,D,1,-0.07572071393811836,0.27078920876626267,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000998,CMPD_0364,Ridge,D,1,-0.16749108729376366,0.20691956973838568,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-000999,CMPD_0364,Ridge,D,1,-0.25181197299379954,0.1430499307105085,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001000,CMPD_0364,Ridge,D,1,-0.3279021420642826,0.07918029168263133,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001001,CMPD_0364,Ridge,D,1,-0.3979400086720376,0.015310652654754127,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001002,CMPD_0364,Ridge,D,1,-0.4559319556497244,-0.04855898637312306,3-methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001024,CMPD_0386,Ridge,D,1,0.865518519074774,0.5497907594090845,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001025,CMPD_0386,Ridge,D,1,0.5193028492354287,0.4520447737467914,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001113,CMPD_0720,Ridge,D,1,0.3548764225162338,0.32270375028521703,ethyl propylacetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001116,CMPD_0304,Ridge,D,1,-0.1935486767527379,-0.08638173894138557,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001117,CMPD_0304,Ridge,D,1,-0.24473510858775324,-0.14509503805738003,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001118,CMPD_0304,Ridge,D,1,-0.2924298239020636,-0.20107445850056713,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001119,CMPD_0304,Ridge,D,1,-0.2916640973177365,-0.2030272289811436,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001120,CMPD_0304,Ridge,D,1,-0.3379981206100829,-0.2646696838180024,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001121,CMPD_0304,Ridge,D,1,-0.37324914631660683,-0.3145304234220505,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001122,CMPD_0304,Ridge,D,1,-0.41668784801692227,-0.3787114798836583,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001123,CMPD_0304,Ridge,D,1,-0.4528408786725825,-0.4350163620736083,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001124,CMPD_0304,Ridge,D,1,-0.486516043295743,-0.48904301203621925,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001125,CMPD_0304,Ridge,D,1,-0.5257837359237448,-0.55738997885639,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001126,CMPD_0304,Ridge,D,1,-0.5548630312866958,-0.6088129348448994,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001127,CMPD_0304,Ridge,D,1,-0.5893914574316321,-0.670129927934995,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001128,CMPD_0304,Ridge,D,1,-0.619788758288394,-0.7268253642210606,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001150,CMPD_0303,Ridge,D,1,0.7101173651118162,0.4701403159814145,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001151,CMPD_0303,Ridge,D,1,0.4440447959180762,0.3724445506841414,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001236,CMPD_0347,Ridge,D,1,1.353723937588949,0.7123776649621789,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001237,CMPD_0347,Ridge,D,1,0.9623693356700211,0.6170413767942339,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001238,CMPD_0347,Ridge,D,1,0.8555191556678001,0.5955749278027762,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001239,CMPD_0347,Ridge,D,1,0.7307822756663892,0.5539047621134757,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001240,CMPD_0347,Ridge,D,1,0.6454222693490919,0.5337010454156331,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001241,CMPD_0347,Ridge,D,1,0.5428254269591799,0.49076814743271746,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001242,CMPD_0347,Ridge,D,1,0.4756711883244297,0.4693016984412598,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001243,CMPD_0347,Ridge,D,1,0.22788670461367352,0.3714399456860846,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001244,CMPD_0347,Ridge,D,1,0.00860017176191757,0.24769218091179834,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001245,CMPD_0347,Ridge,D,1,-0.010550182333308195,0.2379060056362812,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001246,CMPD_0347,Ridge,D,1,-0.11918640771920865,0.1656145818268127,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001247,CMPD_0347,Ridge,D,1,-0.2218487496163564,0.09048201035671061,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001248,CMPD_0347,Ridge,D,1,-0.23358715288760054,0.0800644689343856,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001249,CMPD_0347,Ridge,D,1,-0.3565473235138126,-0.02821482524311491,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001355,CMPD_0178,Ridge,D,1,0.36172783601759284,0.18041078627775445,"2,4,6-trimethyl-dodecane",Non-Polar Compounds
+CHEW24-001356,CMPD_0793,Ridge,D,1,0.13353890837021754,0.2021938822762573,Hexyl cyclo pentane,Non-Polar Compounds
+CHEW24-001390,CMPD_1042,Ridge,D,1,0.2648178230095365,0.2529186538781756,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001391,CMPD_1042,Ridge,D,1,0.11394335230683679,0.13290791883436515,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001395,CMPD_1216,Ridge,D,1,1.294466226161593,0.9340548017820719,tricaprylin,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001399,CMPD_0702,Ridge,D,1,0.9122220565324155,0.8021942165518191,ethyl elaidate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001402,CMPD_0961,Ridge,D,1,0.39269695325966575,0.4145271355812996,n-Heptyl cyclo hexane,Non-Polar Compounds
+CHEW24-001403,CMPD_0094,Ridge,D,1,0.21218760440395779,0.25902109535137385,1-Bromooctane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001411,CMPD_0916,Ridge,D,1,1.0043213737826426,0.7778040529927729,methyl-n-octyl carbinol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001436,CMPD_0882,Ridge,D,1,0.2787536009528289,0.31817141697957985,Methyl decanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001439,CMPD_0288,Ridge,D,1,0.2528530309798932,0.09701998636056908,2-methylundecane,Non-Polar Compounds
+CHEW24-001440,CMPD_0288,Ridge,D,1,0.09342168516223506,-0.025804237646925486,2-methylundecane,Non-Polar Compounds
+CHEW24-001441,CMPD_0288,Ridge,D,1,-0.036212172654444715,-0.14862846165442017,2-methylundecane,Non-Polar Compounds
+CHEW24-001442,CMPD_0288,Ridge,D,1,-0.14874165128092473,-0.2714526856619146,2-methylundecane,Non-Polar Compounds
+CHEW24-001450,CMPD_0984,Ridge,D,1,0.5797835966168101,0.5355936540162022,n-Nonyl cyclo hexane,Non-Polar Compounds
+CHEW24-001460,CMPD_0580,Ridge,D,1,0.505149978319906,0.46087001729347876,Decyl cyclo pentane,Non-Polar Compounds
+CHEW24-001513,CMPD_0179,Ridge,D,1,0.7558748556724915,0.44029305654493245,"2,4,6-trimethyl-heptadecane",Non-Polar Compounds
+CHEW24-001527,CMPD_0679,Ridge,D,1,0.658964842664435,0.5662488715083933,Dodecyl cyclo pentane,Non-Polar Compounds
+CHEW24-001565,CMPD_1002,Ridge,D,1,0.884795363948981,0.7409746106418429,n-Tri decyl cyclo hexane,Non-Polar Compounds
+CHEW24-001571,CMPD_1170,Ridge,D,1,0.9542425094393249,0.7391291391992055,Tetra decyl cyclo hexane,Non-Polar Compounds
+CHEW24-001583,CMPD_0715,Ridge,D,1,0.7604224834232121,0.7174830378385257,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001584,CMPD_0715,Ridge,D,1,0.49692964807321494,0.5725728936125738,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001586,CMPD_0769,Ridge,D,1,0.6020599913279624,0.4423090337554314,Heptadecane,Non-Polar Compounds
+CHEW24-001587,CMPD_0769,Ridge,D,1,0.5477747053878226,0.4129384944093143,Heptadecane,Non-Polar Compounds
+CHEW24-001588,CMPD_0769,Ridge,D,1,0.437750562820388,0.3489107186347793,Heptadecane,Non-Polar Compounds
+CHEW24-001589,CMPD_0769,Ridge,D,1,0.3364597338485295,0.27783401341717606,Heptadecane,Non-Polar Compounds
+CHEW24-001590,CMPD_0769,Ridge,D,1,0.25527250510330607,0.21909293472494207,Heptadecane,Non-Polar Compounds
+CHEW24-001591,CMPD_0769,Ridge,D,1,0.00860017176191757,-0.009409861387848141,Heptadecane,Non-Polar Compounds
+CHEW24-001592,CMPD_0769,Ridge,D,1,0.00860017176191757,-0.015871380043994028,Heptadecane,Non-Polar Compounds
+CHEW24-001593,CMPD_0768,Ridge,D,1,0.926342446625655,0.7526332214780309,Hedecyl cyclo pentane,Non-Polar Compounds
+CHEW24-001600,CMPD_0506,Ridge,D,1,0.8450980400142568,0.8277140559081799,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001601,CMPD_0506,Ridge,D,1,0.8234742291703011,0.7987168920102996,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001602,CMPD_0506,Ridge,D,1,0.7126497016272114,0.740722564214539,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001603,CMPD_0506,Ridge,D,1,0.6117233080073418,0.6827282364187781,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001604,CMPD_0506,Ridge,D,1,0.5198279937757188,0.6247339086230174,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001605,CMPD_0506,Ridge,D,1,0.436162647040756,0.5667395808272567,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001606,CMPD_0506,Ridge,D,1,0.359835482339888,0.5087452530314961,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001607,CMPD_0506,Ridge,D,1,0.2966651902615311,0.45075092523573523,butyl octadecanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001608,CMPD_1012,Ridge,D,1,0.6020599913279624,0.4550123525048444,Nonadecane,Non-Polar Compounds
+CHEW24-001630,CMPD_1003,Ridge,D,1,0.7810369386211319,0.7089918054561698,n-triacontane,Non-Polar Compounds
+CHEW24-001631,CMPD_1003,Ridge,D,1,0.6875289612146344,0.6528369575843432,n-triacontane,Non-Polar Compounds
+CHEW24-001632,CMPD_1003,Ridge,D,1,0.6063813651106049,0.5966821097125168,n-triacontane,Non-Polar Compounds
+CHEW24-001646,CMPD_0678,Ridge,D,1,0.6794278966121189,0.8230574124729487,Dodecyl benzene,Non-Polar Compounds
+CHEW24-001659,CMPD_0948,Ridge,D,1,1.185457157401926,0.995940325410908,n-decylbenzene,Non-Polar Compounds
+CHEW24-001660,CMPD_0948,Ridge,D,1,0.41161970596323016,0.7046940901061955,n-decylbenzene,Non-Polar Compounds
+CHEW24-001661,CMPD_0948,Ridge,D,1,0.32633586092875144,0.6463865354906375,n-decylbenzene,Non-Polar Compounds
+CHEW24-001662,CMPD_0948,Ridge,D,1,0.18184358794477254,0.5297714262595214,n-decylbenzene,Non-Polar Compounds
+CHEW24-001663,CMPD_0948,Ridge,D,1,0.05690485133647256,0.4131563170284054,n-decylbenzene,Non-Polar Compounds
+CHEW24-001664,CMPD_0948,Ridge,D,1,-0.03151705144606486,0.2965412077972893,n-decylbenzene,Non-Polar Compounds
+CHEW24-001669,CMPD_0985,Ridge,D,1,1.0863598306747482,0.946792263024733,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001670,CMPD_0985,Ridge,D,1,0.9777236052888477,0.9174904673749846,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001671,CMPD_0985,Ridge,D,1,0.884228769632604,0.8881886717252365,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001672,CMPD_0985,Ridge,D,1,0.8027737252919757,0.8588868760754886,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001673,CMPD_0985,Ridge,D,1,0.7291647896927701,0.8295850804257406,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001674,CMPD_0985,Ridge,D,1,0.6637009253896482,0.8002832847759926,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001675,CMPD_0985,Ridge,D,1,0.60422605308447,0.7709814891262445,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001676,CMPD_0985,Ridge,D,1,0.5477747053878226,0.7416796934764965,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001677,CMPD_0985,Ridge,D,1,0.5024271199844327,0.7123778978267485,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001678,CMPD_0985,Ridge,D,1,0.4471580313422192,0.6830761021770007,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001679,CMPD_0985,Ridge,D,1,0.4471580313422192,0.6827830842205034,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001680,CMPD_0985,Ridge,D,1,0.40312052117581787,0.6537743065272527,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001681,CMPD_0985,Ridge,D,1,0.359835482339888,0.6244725108775047,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001682,CMPD_0985,Ridge,D,1,0.3159703454569177,0.608063505313646,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001683,CMPD_0985,Ridge,D,1,0.31806333496276157,0.5951707152277566,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001684,CMPD_0985,Ridge,D,1,0.2787536009528289,0.5658689195780086,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001685,CMPD_0985,Ridge,D,1,0.24303804868629444,0.5365671239282606,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001686,CMPD_0985,Ridge,D,1,0.2041199826559248,0.5072653282785126,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001687,CMPD_0985,Ridge,D,1,0.15836249209524964,0.47796353262876445,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001688,CMPD_0985,Ridge,D,1,0.1367205671564068,0.44866173697901657,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001689,CMPD_0985,Ridge,D,1,0.11058971029924898,0.41935994132926857,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001690,CMPD_0985,Ridge,D,1,0.07554696139253074,0.3900581456795206,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001691,CMPD_0985,Ridge,D,1,0.045322978786657475,0.36075635002977247,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001692,CMPD_0985,Ridge,D,1,0.01703333929878037,0.33145455438002447,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001693,CMPD_0985,Ridge,D,1,-0.00877392430750515,0.30215275873027647,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001694,CMPD_0985,Ridge,D,1,-0.036212172654444715,0.2728509630805285,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001695,CMPD_0985,Ridge,D,1,-0.05551732784983137,0.24999556247372523,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001696,CMPD_0985,Ridge,D,1,-0.06550154875643228,0.24354916743078048,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001697,CMPD_0985,Ridge,D,1,-0.08618614761628333,0.2142473717810324,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001698,CMPD_0985,Ridge,D,1,-0.11350927482751812,0.18494557613128446,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001699,CMPD_0985,Ridge,D,1,-0.1366771398795441,0.15564378048153654,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001700,CMPD_0985,Ridge,D,1,-0.16115090926274472,0.12634198483178843,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001701,CMPD_0985,Ridge,D,1,-0.18708664335714442,0.09704018918204046,n-nonylbenzene,Non-Polar Compounds
+CHEW24-001712,CMPD_1048,Ridge,D,1,0.6434526764861874,0.5848880372160713,octyl octanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001720,CMPD_1047,Ridge,D,1,0.24303804868629444,0.2898291424940179,octyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001721,CMPD_1047,Ridge,D,1,0.16136800223497488,0.22790528338766733,octyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001722,CMPD_1047,Ridge,D,1,0.12057393120584989,0.19740547218603152,octyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001724,CMPD_0122,Ridge,D,1,0.0,0.22430917580288554,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001748,CMPD_0636,Ridge,D,1,0.9609461957338314,0.9562667185563338,dihexyl adipate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001749,CMPD_0636,Ridge,D,1,0.7315887651867387,0.8983491660436524,dihexyl adipate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001750,CMPD_0636,Ridge,D,1,0.4440447959180762,0.7825140610182899,dihexyl adipate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001768,CMPD_0626,Ridge,D,1,0.9344984512435677,0.8917293135175695,Diethylene glycol hexyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001769,CMPD_0626,Ridge,D,1,0.7993405494535817,0.8615842618590284,Diethylene glycol hexyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001770,CMPD_0136,Ridge,D,1,1.3789426986134374,1.0963652237229446,1-n-hexylnaphthalene,Non-Polar Compounds
+CHEW24-001771,CMPD_0136,Ridge,D,1,0.9464522650130731,0.9827426570727703,1-n-hexylnaphthalene,Non-Polar Compounds
+CHEW24-001772,CMPD_0136,Ridge,D,1,0.5158738437116791,0.8123088070975089,1-n-hexylnaphthalene,Non-Polar Compounds
+CHEW24-001773,CMPD_0136,Ridge,D,1,0.2380461031287954,0.6418749571222473,1-n-hexylnaphthalene,Non-Polar Compounds
+CHEW24-001774,CMPD_0136,Ridge,D,1,0.10037054511756291,0.5282523904720731,1-n-hexylnaphthalene,Non-Polar Compounds
+CHEW24-001777,CMPD_0660,Ridge,D,1,0.6683859166900001,0.09298191471850487,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001778,CMPD_0660,Ridge,D,1,0.01703333929878037,-0.37077378422402274,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001812,CMPD_1076,Ridge,D,1,-0.07058107428570728,0.041062651503471645,pentyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001813,CMPD_1076,Ridge,D,1,-0.10790539730951958,-0.02366032973827604,pentyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001814,CMPD_1076,Ridge,D,1,-0.16115090926274472,-0.05553881303645071,pentyl methanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001853,CMPD_0505,Ridge,D,1,-0.494850021680094,-0.42345647621314275,Butyl methyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001859,CMPD_0509,Ridge,D,1,-0.05551732784983137,0.04117858757295566,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001860,CMPD_0509,Ridge,D,1,-0.11918640771920865,-0.022412199903018716,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001861,CMPD_0509,Ridge,D,1,-0.14874165128092473,-0.054207593641006024,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001918,CMPD_0503,Ridge,D,1,-0.38721614328026455,-0.38934612045718364,Butyl ethyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001929,CMPD_1213,Ridge,D,1,0.2787536009528289,0.2699938933318182,Tributyl phosphite,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-001932,CMPD_0944,Ridge,D,1,0.014940349792936524,0.3769558652023425,n-Butylbenzene,Non-Polar Compounds
+CHEW24-001947,CMPD_1128,Ridge,D,1,0.40312052117581787,0.5241426143627578,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001993,CMPD_1108,Ridge,D,1,1.2201080880400552,1.0636656509965943,"propane-1,2,3-tricarboxylic acid tripropyl ester",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002089,CMPD_0629,Ridge,D,1,0.8325089127062363,0.6222082639057662,diethylene glycol monopropyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002115,CMPD_0620,Ridge,D,1,-0.08428366205400624,0.07112755832715217,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002116,CMPD_0620,Ridge,D,1,-0.5543957967264024,-0.39725066776408546,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002122,CMPD_0683,Ridge,D,1,0.10720996964786837,0.15269878494741743,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002123,CMPD_0683,Ridge,D,1,0.031004281363536827,0.11815983100643418,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002124,CMPD_0683,Ridge,D,1,0.02530586526477026,0.08430481674744975,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002125,CMPD_0683,Ridge,D,1,-0.004364805402450088,0.0501078326474659,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002126,CMPD_0683,Ridge,D,1,-0.05551732784983137,0.015910848547481836,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002127,CMPD_0683,Ridge,D,1,-0.12493873660829995,-0.052483119652485866,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002128,CMPD_0683,Ridge,D,1,-0.2006594505464183,-0.12087708785245377,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002135,CMPD_0616,Ridge,D,1,0.5132176000679389,0.6921807738686809,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002136,CMPD_0616,Ridge,D,1,0.40312052117581787,0.6295492024106782,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002137,CMPD_0616,Ridge,D,1,0.36361197989214433,0.5982334166816768,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002138,CMPD_0616,Ridge,D,1,0.3637999454791093,0.5979202588243872,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002139,CMPD_0616,Ridge,D,1,0.3053513694466238,0.5669176309526757,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002140,CMPD_0616,Ridge,D,1,0.24551266781414982,0.5352886873663845,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002141,CMPD_0616,Ridge,D,1,0.21218760440395779,0.504286059494673,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002142,CMPD_0616,Ridge,D,1,0.20897851727625352,0.5039729016373833,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002143,CMPD_0616,Ridge,D,1,0.13987908640123647,0.4416544880366703,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002144,CMPD_0616,Ridge,D,1,0.00860017176191757,0.3163913451206649,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002145,CMPD_0616,Ridge,D,1,-0.11350927482751812,0.19112820220465962,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002146,CMPD_0616,Ridge,D,1,-0.21467016498923297,0.06586505928865423,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002147,CMPD_0616,Ridge,D,1,-0.3010299956639812,-0.059398083627351037,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002150,CMPD_0709,Ridge,D,1,-0.23062267392386154,-0.09258167739288553,ethyl isobutyrate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002151,CMPD_0684,Ridge,D,1,-0.17069622716897506,0.023303715112922174,ethyl a-methylbutyrate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002156,CMPD_0730,Ridge,D,1,-0.3630000003882294,0.6939647634257815,ethyl trichloroacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002181,CMPD_0686,Ridge,D,1,0.2787536009528289,0.10234326091977687,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002182,CMPD_0686,Ridge,D,1,0.19865708695442263,0.0406515346893392,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002183,CMPD_0686,Ridge,D,1,0.12710479836480765,-0.02104019154109847,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002184,CMPD_0686,Ridge,D,1,0.05690485133647256,-0.08273191777153614,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002185,CMPD_0686,Ridge,D,1,-0.00877392430750515,-0.14442364400197374,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002186,CMPD_0686,Ridge,D,1,-0.07058107428570728,-0.20611537023241147,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002187,CMPD_0686,Ridge,D,1,-0.13076828026902382,-0.26780709646284906,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002188,CMPD_0686,Ridge,D,1,-0.1938200260161128,-0.3294988226932867,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002195,CMPD_0615,Ridge,D,1,0.5171958979499743,0.594300348132665,diethyl n-pimelate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002196,CMPD_0618,Ridge,D,1,0.6074550232146685,0.6114304538880982,diethyl suberate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002198,CMPD_0732,Ridge,D,1,0.48713837547718647,0.660691487166568,ethyl Å’â‰¤-phenylpropionate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002199,CMPD_0694,Ridge,D,1,0.4668676203541095,0.3379654416540422,Ethyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002200,CMPD_0694,Ridge,D,1,0.044999999897257566,0.018544427218228812,Ethyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002223,CMPD_0617,Ridge,D,1,1.413299764081252,1.5350811781991525,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002224,CMPD_0617,Ridge,D,1,1.1058506743851435,1.4427759167537444,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002225,CMPD_0617,Ridge,D,1,1.0090257420869102,1.4139305225520546,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002226,CMPD_0617,Ridge,D,1,0.9547247909790629,1.3850851283503645,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002227,CMPD_0617,Ridge,D,1,0.8825245379548805,1.3562397341486747,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002228,CMPD_0617,Ridge,D,1,0.8639173769578604,1.3447015764679986,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002229,CMPD_0617,Ridge,D,1,0.8082109729242221,1.327394339946985,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002230,CMPD_0617,Ridge,D,1,0.7458551951737289,1.298548945745295,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002231,CMPD_0617,Ridge,D,1,0.6739419986340878,1.269703551543605,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002232,CMPD_0617,Ridge,D,1,0.6213840284816531,1.2405697033998986,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002233,CMPD_0617,Ridge,D,1,0.5774917998372253,1.212012763140225,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002234,CMPD_0617,Ridge,D,1,0.4756711883244297,1.1543219747368452,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002235,CMPD_0617,Ridge,D,1,0.38560627359831223,1.0966311863334655,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002236,CMPD_0617,Ridge,D,1,0.31175386105575426,1.0389403979300857,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002237,CMPD_0617,Ridge,D,1,0.2304489213782739,0.981249609526706,diethyl phthalate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002253,CMPD_0030,Ridge,D,1,-0.3565473235138126,-0.44627341741931503,"1,1-Diethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002294,CMPD_1234,Ridge,D,1,0.8920946026904804,0.7779563907772085,Triethylene glycol monoethyl ether,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002301,CMPD_1065,Ridge,D,1,1.1846914308175989,0.8971298154713262,Parathion,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002304,CMPD_1225,Ridge,D,1,-0.2924298239020636,0.22823808958474667,triethoxysilane,Non-Polar Compounds
+CHEW24-002336,CMPD_0320,Ridge,D,1,0.11394335230683679,0.11093564792183085,"3,3-diethyl-1,1,1,5,5,5-hexamethyl-trisiloxane",Non-Polar Compounds
+CHEW24-002389,CMPD_0978,Ridge,D,1,0.29885307640970665,0.6092780088767514,N-methylformamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002474,CMPD_0885,Ridge,D,1,-0.32221060893113895,-0.1826483599821447,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002475,CMPD_0885,Ridge,D,1,-0.3187587626244128,-0.18271633345462382,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002476,CMPD_0885,Ridge,D,1,-0.35300846252287754,-0.2232285230521884,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002477,CMPD_0885,Ridge,D,1,-0.3565473235138126,-0.223500416942105,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002478,CMPD_0885,Ridge,D,1,-0.3782007759973323,-0.2578949940165476,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002479,CMPD_0885,Ridge,D,1,-0.37675070960209955,-0.25816688790646414,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002480,CMPD_0885,Ridge,D,1,-0.4036228560024009,-0.2938529609580103,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002481,CMPD_0885,Ridge,D,1,-0.4089353929735008,-0.2941928283204056,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002482,CMPD_0885,Ridge,D,1,-0.4089353929735008,-0.3125456658897724,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002483,CMPD_0885,Ridge,D,1,-0.42021640338318983,-0.31594433951372924,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002484,CMPD_0885,Ridge,D,1,-0.42021640338318983,-0.31866327841289455,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002485,CMPD_0885,Ridge,D,1,-0.4310945850171213,-0.3349089383354078,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002486,CMPD_0885,Ridge,D,1,-0.431798275933005,-0.3349769118078869,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002487,CMPD_0885,Ridge,D,1,-0.44369749923271273,-0.34993107575329696,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002488,CMPD_0885,Ridge,D,1,-0.4559319556497244,-0.3730420563962028,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002489,CMPD_0885,Ridge,D,1,-0.45692576496646786,-0.37324597681364013,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002490,CMPD_0885,Ridge,D,1,-0.46852108295774486,-0.3839178119928647,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002491,CMPD_0885,Ridge,D,1,-0.4814860601221125,-0.41450587460847554,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002492,CMPD_0885,Ridge,D,1,-0.5086383061657274,-0.4518912844719999,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002493,CMPD_0885,Ridge,D,1,-0.5376020021010439,-0.4933551026842723,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002494,CMPD_0885,Ridge,D,1,-0.5313573316084886,-0.4934230761567514,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002495,CMPD_0885,Ridge,D,1,-0.5376020021010439,-0.49403483740906395,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002496,CMPD_0885,Ridge,D,1,-0.5485205948751382,-0.5225157223778216,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002497,CMPD_0885,Ridge,D,1,-0.5643148620583701,-0.5496371378969966,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002500,CMPD_0634,Ridge,D,1,-0.004999999849285217,-0.07428697905193278,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002505,CMPD_0888,Ridge,D,1,-0.3702846673528678,-0.14964054556711395,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002506,CMPD_0888,Ridge,D,1,-0.3980485958664784,-0.18981458560440703,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002507,CMPD_0888,Ridge,D,1,-0.4191890273390538,-0.22086130501360582,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002508,CMPD_0888,Ridge,D,1,-0.44369749923271273,-0.2493496087922026,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002509,CMPD_0888,Ridge,D,1,-0.4405722002405102,-0.2537058300010656,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002510,CMPD_0888,Ridge,D,1,-0.4559319556497244,-0.28392279298952905,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002511,CMPD_0888,Ridge,D,1,-0.4600461583436033,-0.284959988515449,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002512,CMPD_0888,Ridge,D,1,-0.48174934869150005,-0.32209158834337737,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002513,CMPD_0888,Ridge,D,1,-0.4962093169428189,-0.3478831837545826,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002514,CMPD_0892,Ridge,D,1,-0.4205594028602028,-0.23422892539397075,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002515,CMPD_0892,Ridge,D,1,-0.45271769203669676,-0.2791907853407556,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002516,CMPD_0892,Ridge,D,1,-0.4886514845097869,-0.33121220561455134,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002517,CMPD_0892,Ridge,D,1,-0.5228787452803376,-0.37569428961678186,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002518,CMPD_0892,Ridge,D,1,-0.5197055399969934,-0.3780931693395526,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002519,CMPD_0892,Ridge,D,1,-0.5528419686577808,-0.4297718925100952,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002520,CMPD_0892,Ridge,D,1,-0.5816987086802545,-0.47836634175136106,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002521,CMPD_0892,Ridge,D,1,-0.6094181214495648,-0.5233967411187965,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002522,CMPD_0892,Ridge,D,1,-0.637329070274333,-0.5727451239872191,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002523,CMPD_0892,Ridge,D,1,-0.6591594501876684,-0.6102361870830904,methyl isobutyl ether,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002525,CMPD_0134,Ridge,D,1,0.2576785748691845,0.3298772671129311,1-methoxy-2-hydroxypropane,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002526,CMPD_0134,Ridge,D,1,0.22530928172586284,0.2977620971558197,1-methoxy-2-hydroxypropane,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002528,CMPD_0099,Ridge,D,1,-0.2280000001288241,-0.38529770671465735,1-chloro-2-methoxyethane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002530,CMPD_0059,Ridge,D,1,-0.17392519729917355,-0.22834099933129123,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002531,CMPD_0059,Ridge,D,1,-0.3780000001222829,-0.5788653943816087,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002535,CMPD_0634,Ridge,D,1,0.03702787975577494,-0.042951528716473175,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002536,CMPD_0634,Ridge,D,1,-0.00877392430750515,-0.07428697905193278,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002609,CMPD_0537,Ridge,D,1,0.07918124604762482,0.16974023940890026,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-002610,CMPD_0537,Ridge,D,1,-0.05060999335508721,0.0739162523893361,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-002611,CMPD_0537,Ridge,D,1,-0.060480747381381476,0.04197492338281477,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-002612,CMPD_0537,Ridge,D,1,-0.14266750356873156,-0.021907734630228083,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-002613,CMPD_0537,Ridge,D,1,-0.18708664335714442,-0.08579039264327082,"cis-1,3-Dimethylcyclohexane",Non-Polar Compounds
+CHEW24-002663,CMPD_0193,Ridge,D,1,0.74345488650729,0.5819264181609034,"2,5-dinitrotoluene",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002678,CMPD_0406,Ridge,D,1,-0.2062096153091813,-0.04309663023434229,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002679,CMPD_0406,Ridge,D,1,-0.28232949699773785,-0.10670627123781593,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002704,CMPD_0188,Ridge,D,1,0.5384857601583751,0.5569858538158986,"2,4-dinitrotoluene",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002717,CMPD_0042,Ridge,D,1,-0.06550154875643228,0.016667154690596105,"1,2,3-trimethylbenzene",Non-Polar Compounds
+CHEW24-002721,CMPD_0354,Ridge,D,1,0.6452257115354162,0.5250380543395061,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002722,CMPD_0354,Ridge,D,1,0.5198279937757188,0.4952795445749816,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002723,CMPD_0354,Ridge,D,1,0.4379090355394984,0.4357625250459326,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002743,CMPD_0385,Ridge,D,1,0.2041199826559248,0.22471767425127795,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002802,CMPD_0783,Ridge,D,1,0.35410843914740087,0.48842184420039314,hexachloroethane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002818,CMPD_1172,Ridge,D,1,-0.0061230850587887945,0.21650215581313645,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002819,CMPD_1172,Ridge,D,1,-0.05551732784983137,0.1488114483469911,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002820,CMPD_1172,Ridge,D,1,-0.060980223551333534,0.14692416096410596,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002821,CMPD_1172,Ridge,D,1,-0.09799710864927055,0.09848378480338861,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002822,CMPD_1172,Ridge,D,1,-0.10568393731556154,0.08376294321688472,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002823,CMPD_1172,Ridge,D,1,-0.1505805862031006,0.018085342292483472,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002824,CMPD_1172,Ridge,D,1,-0.19044028536473223,-0.044195141342724495,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002825,CMPD_1172,Ridge,D,1,-0.18442225167573273,-0.04620824788446856,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002826,CMPD_1172,Ridge,D,1,-0.23284413391781958,-0.11628951936893542,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002827,CMPD_1172,Ridge,D,1,-0.27083521030722996,-0.18253330650820196,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002828,CMPD_1172,Ridge,D,1,-0.3089185078770315,-0.2522371205160914,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002829,CMPD_1172,Ridge,D,1,-0.34198860334288755,-0.314203056254152,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002830,CMPD_1172,Ridge,D,1,-0.37468754903832613,-0.3798177475991238,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002831,CMPD_1172,Ridge,D,1,-0.4089353929735008,-0.4493957424481543,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002835,CMPD_0018,Ridge,D,1,0.26576091671761054,0.2646023891492544,"1,1,2,2-Tetrachloroethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002836,CMPD_0018,Ridge,D,1,0.16316137497701838,0.17244699191569332,"1,1,2,2-Tetrachloroethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002868,CMPD_0529,Ridge,D,1,-0.005243055412371883,0.08971022283147924,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002869,CMPD_0529,Ridge,D,1,-0.03763066432997889,0.05850071967481289,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002870,CMPD_0529,Ridge,D,1,-0.07160414774328619,0.01980093576054673,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002871,CMPD_0529,Ridge,D,1,-0.08249449044745336,0.009189704687280267,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002872,CMPD_0529,Ridge,D,1,-0.1243600629958316,-0.03762455004771918,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002873,CMPD_0529,Ridge,D,1,-0.1524273408578878,-0.06945824326751904,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002874,CMPD_0529,Ridge,D,1,-0.19997064075586568,-0.1306288694545847,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002875,CMPD_0529,Ridge,D,1,-0.20134935455473107,-0.13187724958085176,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002876,CMPD_0529,Ridge,D,1,-0.24412514432750865,-0.19242368570478433,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002877,CMPD_0529,Ridge,D,1,-0.3372421683184259,-0.33099387972038263,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002878,CMPD_0529,Ridge,D,1,-0.368556230986828,-0.3828016549604488,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002879,CMPD_0529,Ridge,D,1,-0.4056074496245733,-0.430864289821715,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002880,CMPD_0529,Ridge,D,1,-0.4329736338409396,-0.48142368493551446,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002881,CMPD_0529,Ridge,D,1,-0.46344155742846993,-0.5538297322589801,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002882,CMPD_0529,Ridge,D,1,-0.5128616245228135,-0.6274841597087129,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002885,CMPD_0218,Ridge,D,1,-0.8601209135987634,-0.7186580663942235,"2-chloro-1,1,1,2-tetrafluoroethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002886,CMPD_0052,Ridge,D,1,-0.14266750356873156,-0.05374995898424671,"1,2-dibromotetrafluoroethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002893,CMPD_0593,Ridge,D,1,-0.14266750356873156,0.09994057420880935,Dibromotetrafluoroethane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002918,CMPD_0637,Ridge,D,1,0.4139999999801092,0.18181787664793167,diiodomethane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002923,CMPD_0804,Ridge,D,1,0.250420002308894,0.418265092994359,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002924,CMPD_0804,Ridge,D,1,0.250420002308894,0.415898600894561,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002925,CMPD_0804,Ridge,D,1,0.17724783625562343,0.35614467537466543,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002926,CMPD_0804,Ridge,D,1,0.1192558892779367,0.3011237340543653,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002927,CMPD_0804,Ridge,D,1,0.05499586152914153,0.23427033223507596,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002929,CMPD_0804,Ridge,D,1,-0.04479346245805826,0.11535410422023377,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002930,CMPD_0804,Ridge,D,1,-0.10127481841050648,0.04199284912650053,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002931,CMPD_0804,Ridge,D,1,-0.1719849357760231,-0.06094955721470588,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002932,CMPD_0804,Ridge,D,1,-0.2055119533408304,-0.11715374458490493,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002933,CMPD_0804,Ridge,D,1,-0.26042765554990804,-0.17749929312975046,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002934,CMPD_0804,Ridge,D,1,-0.2765443279648142,-0.231928611425101,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002943,CMPD_0307,Ridge,D,1,0.25503116334555137,0.959123487197399,2-Phenylacetamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002944,CMPD_0800,Ridge,D,1,1.2041199826559248,1.0727900941696373,Hydroxyethyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002947,CMPD_0757,Ridge,D,1,0.6354837468149122,0.7395430108346637,Formamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002948,CMPD_0757,Ridge,D,1,0.36097188372593586,0.6528188385280869,Formamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002957,CMPD_1054,Ridge,D,1,1.24551266781415,1.188547904952114,P-aminodiphenylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002989,CMPD_0480,Ridge,D,1,0.4099331233312945,0.38505728548925144,Benzyl chloroformate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002995,CMPD_0788,Ridge,D,1,0.9232440186302765,0.5585751371518998,hexahydrobenzoic acid,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003002,CMPD_0762,Ridge,D,1,0.9637878273455552,1.8352607118327247,Gadobenate dimeglumine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003003,CMPD_0762,Ridge,D,1,0.724275869600789,1.7572860043510348,Gadobenate dimeglumine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003010,CMPD_0478,Ridge,D,1,1.2851070295668119,1.1924785570016732,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003011,CMPD_0478,Ridge,D,1,1.2851070295668119,1.1921952879073263,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003012,CMPD_0478,Ridge,D,1,1.0835026198302673,1.1358247381322644,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003013,CMPD_0478,Ridge,D,1,1.0835026198302673,1.1355414690379175,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003014,CMPD_0478,Ridge,D,1,0.9253120914996495,1.0791709192628556,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003015,CMPD_0478,Ridge,D,1,0.7193312869837266,0.9941901909587427,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003016,CMPD_0478,Ridge,D,1,0.7195798577137233,0.9939069218643961,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003017,CMPD_0478,Ridge,D,1,0.5132176000679389,0.8808825532199254,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003018,CMPD_0478,Ridge,D,1,0.5130843604651442,0.8805992841255788,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003019,CMPD_0478,Ridge,D,1,0.3521825181113625,0.7675749154811081,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003020,CMPD_0478,Ridge,D,1,0.351216345339342,0.7672916463867613,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003021,CMPD_0478,Ridge,D,1,0.28103336724772754,0.7109210966116994,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003022,CMPD_0478,Ridge,D,1,0.2814878879400812,0.7106378275173527,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003023,CMPD_0478,Ridge,D,1,0.22010808804005508,0.6542672777422909,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003043,CMPD_0741,Ridge,D,1,0.26717172840301384,0.32107823136265623,Ethylene carbonate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003044,CMPD_0490,Ridge,D,1,0.725094521081469,0.7498901083670555,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003045,CMPD_0490,Ridge,D,1,0.5711262770843116,0.6592198102398387,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003046,CMPD_0490,Ridge,D,1,0.4808689236871679,0.598772944821694,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003047,CMPD_0490,Ridge,D,1,0.3981136917305025,0.5383260794035494,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003048,CMPD_0490,Ridge,D,1,0.31827208021162695,0.47787921398540456,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003049,CMPD_0490,Ridge,D,1,0.20601587676334454,0.3872089158581876,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003050,CMPD_0490,Ridge,D,1,0.10174707394636621,0.2965386177309707,bromal,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003055,CMPD_0533,Ridge,D,1,0.7319999999878226,0.27387529267361765,cinnamaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003056,CMPD_0991,Ridge,D,1,0.21748394421390627,1.2601530235400218,N-phenylformamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003070,CMPD_0408,Ridge,D,1,0.36361197989214433,-0.15976777814452545,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003111,CMPD_1189,Ridge,D,1,0.24551266781414982,3.362584512036331,Tetranitromethane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003126,CMPD_1009,Ridge,D,1,0.33545790068938425,0.4091434948782622,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003127,CMPD_1009,Ridge,D,1,0.3038437748886545,0.38021723001001173,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003128,CMPD_1009,Ridge,D,1,0.22582599146189336,0.32236470027351094,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003130,CMPD_1009,Ridge,D,1,0.039017321997412,0.14880711106400848,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003131,CMPD_1009,Ridge,D,1,-0.01322826573375516,0.0909545813275076,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003132,CMPD_1009,Ridge,D,1,-0.10846254232743553,-0.024750478145494095,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003133,CMPD_1009,Ridge,D,1,-0.1524273408578878,-0.08549563436881992,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003143,CMPD_0564,Ridge,D,1,0.6875289612146344,0.5144601141357975,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003144,CMPD_0564,Ridge,D,1,0.6201360549737575,0.4830139148753937,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003145,CMPD_0564,Ridge,D,1,0.4885507165004443,0.4201215163545864,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003146,CMPD_0564,Ridge,D,1,0.4602963267574754,0.38873820949270366,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003147,CMPD_0564,Ridge,D,1,0.42813479402878885,0.38867531709418257,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003148,CMPD_0564,Ridge,D,1,0.40312052117581787,0.35729201023229984,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003149,CMPD_0564,Ridge,D,1,0.37106786227173627,0.35722911783377886,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003150,CMPD_0564,Ridge,D,1,0.3159703454569177,0.32578291857337505,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003151,CMPD_0564,Ridge,D,1,0.2600713879850748,0.29433671931297145,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003152,CMPD_0564,Ridge,D,1,0.20682587603184974,0.26289052005256763,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003153,CMPD_0564,Ridge,D,1,0.1553360374650618,0.23144432079216387,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003154,CMPD_0564,Ridge,D,1,0.10720996964786837,0.1999352291332394,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003155,CMPD_0564,Ridge,D,1,0.07188200730612536,0.16861481466987754,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003260,CMPD_1211,Ridge,D,1,0.32014628611105395,0.12631498020974297,tribenzylamine,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003265,CMPD_0664,Ridge,D,1,0.6211762817750351,0.5077889427624726,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003266,CMPD_0664,Ridge,D,1,0.40312052117581787,0.39457694182136016,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003267,CMPD_0664,Ridge,D,1,0.01703333929878037,0.11720753951563473,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003278,CMPD_0040,Ridge,D,1,0.7201593034059569,0.874568441757435,"1,2,3,4-tetrahydroquinoline",Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003316,CMPD_0049,Ridge,D,1,0.23299611039215382,0.21701764720185332,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003319,CMPD_1052,Ridge,D,1,-0.11699999975988742,0.04705490070038379,Oxane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003332,CMPD_0445,Ridge,D,1,-0.4559319556497244,-0.5199657277181321,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003342,CMPD_0841,Ridge,D,1,0.17318626841227402,0.28208444243955944,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003343,CMPD_0051,Ridge,D,1,0.28330122870354957,0.3419517780148762,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003369,CMPD_1033,Ridge,D,1,0.2600713879850748,0.12543203795740582,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003370,CMPD_1033,Ridge,D,1,0.08278537031645007,-0.008214308431167786,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003371,CMPD_1033,Ridge,D,1,-0.08092190762392612,-0.17251348656023982,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003374,CMPD_0438,Ridge,D,1,-0.6575773191777937,-0.5056729816315763,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003388,CMPD_0089,Ridge,D,1,-0.18708664335714442,-0.07734526205198437,1-Bromobutane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003400,CMPD_1042,Ridge,D,1,0.7596678446896304,0.5529454914877019,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003423,CMPD_0709,Ridge,D,1,-0.25181197299379954,-0.12529911651507333,ethyl isobutyrate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003425,CMPD_0686,Ridge,D,1,0.17609125905568124,0.04034307605818728,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003448,CMPD_0885,Ridge,D,1,-0.42021640338318983,-0.3162842068761247,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003449,CMPD_0885,Ridge,D,1,-0.4814860601221125,-0.41042746625972715,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003450,CMPD_0885,Ridge,D,1,-0.5086383061657274,-0.45528995809595674,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003451,CMPD_0059,Ridge,D,1,-0.36653154442041347,-0.32754601679836226,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003453,CMPD_0869,Ridge,D,1,0.6253124509616739,0.5175005222237491,methoxybenzaldehyde,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003463,CMPD_0385,Ridge,D,1,0.367355921026019,0.34281812666372247,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003474,CMPD_0529,Ridge,D,1,-0.11350927482751812,-0.005790856827919383,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003475,CMPD_0529,Ridge,D,1,-0.2898826348881837,-0.2554668820812501,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003483,CMPD_0991,Ridge,D,1,0.21748394421390627,0.6639967479427551,N-phenylformamide,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003494,CMPD_0664,Ridge,D,1,0.6683859166900001,0.5417525430448062,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003518,CMPD_0769,Ridge,D,1,0.557507201905658,0.4243930047543003,Heptadecane,Non-Polar Compounds
+CHEW24-003521,CMPD_0948,Ridge,D,1,0.5314789170422551,0.7335563296408969,n-decylbenzene,Non-Polar Compounds
+CHEW24-003524,CMPD_0122,Ridge,D,1,0.8456560599835443,0.658809850510063,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003534,CMPD_0686,Ridge,D,1,0.2335037603411344,0.07118893917340607,ethyl acetoacetate,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003539,CMPD_0878,Ridge,D,1,-0.744727494896694,-0.9388387557864799,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003540,CMPD_0657,Ridge,D,1,0.5118833609788743,0.6558507261868188,dimethyl-Å’Â±-naphthylamine,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003541,CMPD_0657,Ridge,D,1,-0.060480747381381476,0.22356456831116736,dimethyl-Å’Â±-naphthylamine,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003550,CMPD_0018,Ridge,D,1,0.21484384804769785,0.20316545766021363,"1,1,2,2-Tetrachloroethane",Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003566,CMPD_0564,Ridge,D,1,1.0749260971239554,0.6717540028363373,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003567,CMPD_0564,Ridge,D,1,0.9877556167385233,0.6403078035759335,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003568,CMPD_0564,Ridge,D,1,0.9138138523837167,0.6088616043155298,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003569,CMPD_0564,Ridge,D,1,0.8356905714924255,0.5774154050551261,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003570,CMPD_0564,Ridge,D,1,0.7604224834232121,0.5459692057947224,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003571,CMPD_0564,Ridge,D,1,0.7151673578484579,0.5145230065343186,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003572,CMPD_0564,Ridge,D,1,0.6474807731736759,0.4830768072739149,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003573,CMPD_0564,Ridge,D,1,0.5538830266438743,0.4516306080135112,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003574,CMPD_0564,Ridge,D,1,0.5200903281128425,0.4201844087531075,Cyclopentanol,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-001776,CMPD_0110,Ridge,D,1,-0.23657200643706275,-0.21184013821750305,1-Chloropentane,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002922,CMPD_0804,Ridge,D,1,0.34380233316165504,0.49162634808809225,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002928,CMPD_0804,Ridge,D,1,0.0021660617565076304,0.17510802974012965,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003125,CMPD_1009,Ridge,D,1,0.39950066131461054,0.4380697597465125,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-003129,CMPD_1009,Ridge,D,1,0.15775888604686378,0.26451217053701004,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000404,CMPD_0445,Ridge,D,1,-0.40120949323688493,-0.4541090526546452,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-000405,CMPD_0445,Ridge,D,1,-0.48280410205002566,-0.585822402781619,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+CHEW24-002724,CMPD_0354,Ridge,D,1,0.17897694729316943,0.2869699762233101,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002725,CMPD_0354,Ridge,D,1,-0.3010299956639812,-0.15940767024455751,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-002954,CMPD_0477,Ridge,D,1,-0.3545777306509081,-0.31680863858235186,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+CHEW24-003024,CMPD_0478,Ridge,D,1,0.21879799811173756,0.653984008647944,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-001,CMPD_0085,Ridge,D,1,0.5924987489987793,0.4734068589909678,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-002,CMPD_0085,Ridge,D,1,0.45531699376962076,0.38623163029436447,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-003,CMPD_0085,Ridge,D,1,0.22706359234282586,0.2118811729011579,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-004,CMPD_0085,Ridge,D,1,0.5447747486319577,0.4443484494254333,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-005,CMPD_0085,Ridge,D,1,0.3730775921748973,0.32811481116329566,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-006,CMPD_0085,Ridge,D,1,0.16193670524578055,0.15376435377008899,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-007,CMPD_0085,Ridge,D,1,0.4990819473883258,0.415290039859899,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0002-008,CMPD_0085,Ridge,D,1,0.2972131959896414,0.26999799203222674,1-(Isocyanato-1-methylethyl)-4-(1-ethylethenyl) benzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0013-001,CMPD_0022,Ridge,D,1,2.5354207180561734,1.0657279225313607,"1,1-Di-o-tolyl ethane",Non-Polar Compounds
+VIS-VIS06-0013-002,CMPD_0022,Ridge,D,1,-0.09044397075882467,0.2313869997744238,"1,1-Di-o-tolyl ethane",Non-Polar Compounds
+VIS-VIS06-0013-003,CMPD_0022,Ridge,D,1,-0.30016227413275426,-0.04821189423357494,"1,1-Di-o-tolyl ethane",Non-Polar Compounds
+VIS-VIS06-0013-004,CMPD_0022,Ridge,D,1,0.8943160626844384,0.7872429683401269,"1,1-Di-o-tolyl ethane",Non-Polar Compounds
+VIS-VIS06-0016-001,CMPD_0841,Ridge,D,1,0.35888620440586905,0.43475074430946303,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-002,CMPD_0841,Ridge,D,1,0.03019478535675124,0.1266919566076929,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-003,CMPD_0841,Ridge,D,1,-0.20204035626280387,-0.18991713533841395,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-004,CMPD_0841,Ridge,D,1,0.25911584418506634,0.35699254266712166,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-005,CMPD_0841,Ridge,D,1,-0.03715731879875755,0.0454640662864904,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-006,CMPD_0841,Ridge,D,1,-0.2479515521805615,-0.26755141952793915,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-007,CMPD_0841,Ridge,D,1,0.17435059747937998,0.28041155682653673,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-008,CMPD_0841,Ridge,D,1,-0.09854167860388763,-0.036755163657244655,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-009,CMPD_0841,Ridge,D,1,-0.30016227413275426,-0.35590456338608956,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-010,CMPD_0841,Ridge,D,1,-0.1524273408578878,-0.11525687001648457,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0016-011,CMPD_0841,Ridge,D,1,-0.32975414692587596,-0.4098086553612583,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0018-001,CMPD_0037,Ridge,D,1,1.5360531551592047,0.8513728300545818,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",Non-Polar Compounds
+VIS-VIS06-0018-002,CMPD_0037,Ridge,D,1,0.8261396179359147,0.6319845457050582,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",Non-Polar Compounds
+VIS-VIS06-0018-003,CMPD_0037,Ridge,D,1,0.30578115125498223,0.3303256547244634,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",Non-Polar Compounds
+VIS-VIS06-0018-004,CMPD_0037,Ridge,D,1,1.1667260555800518,0.7537450435190438,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",Non-Polar Compounds
+VIS-VIS06-0018-005,CMPD_0037,Ridge,D,1,0.42942926438178763,0.4186294391751464,"1,2,3,4-Tetrahydro-5,8-dimethyl-1-octyl naphthalene",Non-Polar Compounds
+VIS-VIS06-0021-009,CMPD_0051,Ridge,D,1,-0.27392512978462996,-0.31609712063395645,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0021-010,CMPD_0051,Ridge,D,1,0.184066505691661,0.31852928068567465,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0021-012,CMPD_0051,Ridge,D,1,-0.30618514611058323,-0.3695990355859219,"1,2-dibromo-2-methylpropane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-001,CMPD_0049,Ridge,D,1,-0.06449273417528721,-0.11231106425029364,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-002,CMPD_0049,Ridge,D,1,0.22993768590793387,0.21313812049626527,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-003,CMPD_0049,Ridge,D,1,-0.1180450286603995,-0.18922422068330244,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-004,CMPD_0049,Ridge,D,1,0.17318626841227402,0.15543785822426412,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-005,CMPD_0049,Ridge,D,1,0.15986784709256668,0.14798670375797565,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-006,CMPD_0049,Ridge,D,1,-0.15864052954514513,-0.24981873303725008,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-007,CMPD_0049,Ridge,D,1,-0.03526907894637064,-0.07425475466214343,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-008,CMPD_0049,Ridge,D,1,0.09760432887441088,0.08375898385435014,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-009,CMPD_0049,Ridge,D,1,-0.1979107421182673,-0.3107827241250637,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-010,CMPD_0049,Ridge,D,1,-0.12493873660829995,-0.1660086402387516,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-011,CMPD_0049,Ridge,D,1,0.04099769242349056,0.021132338464142253,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-012,CMPD_0049,Ridge,D,1,-0.2388241868442686,-0.38036788566973956,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-013,CMPD_0049,Ridge,D,1,-0.014573525916998339,-0.046974908145071395,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0022-014,CMPD_0049,Ridge,D,1,-0.2740883677049518,-0.4401002809780009,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0027-001,CMPD_0063,Ridge,D,1,1.4313637641589874,0.22226219599364755,"1,2-Phenylene diamine",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0027-002,CMPD_0063,Ridge,D,1,0.3074960379132129,0.19347866267964936,"1,2-Phenylene diamine",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0031-001,CMPD_0067,Ridge,D,1,0.21031851982623187,0.39890246559431797,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-002,CMPD_0067,Ridge,D,1,-0.26153656053804764,-0.08475256624826409,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-003,CMPD_0067,Ridge,D,1,-0.48531945587501835,-0.44977523178983536,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-004,CMPD_0067,Ridge,D,1,0.05918461763137114,0.27783661485636324,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-005,CMPD_0067,Ridge,D,1,-0.341035157335565,-0.20460167476774702,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-006,CMPD_0067,Ridge,D,1,-0.5172692999200571,-0.5112207138226669,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-007,CMPD_0067,Ridge,D,1,-0.06168045665784433,0.15859587744611683,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-008,CMPD_0067,Ridge,D,1,-0.4171415377755007,-0.3281010099426451,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-009,CMPD_0067,Ridge,D,1,-0.5500590112266623,-0.5775331647293854,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-010,CMPD_0067,Ridge,D,1,-0.17192040944325407,0.03509654227121841,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-011,CMPD_0067,Ridge,D,1,-0.45333397492981575,-0.3901548630847125,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0031-012,CMPD_0067,Ridge,D,1,-0.5813673126459346,-0.6444539867453402,"1,3-Dimethoxy benzene",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0042-001,CMPD_0004,Ridge,D,1,-0.21367456560992992,-0.03616150542040566,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-002,CMPD_0004,Ridge,D,1,-0.38426031138084504,-0.2542312693265848,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-003,CMPD_0004,Ridge,D,1,-0.5076587467450255,-0.4445941125570908,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-004,CMPD_0004,Ridge,D,1,-0.2767906895948886,-0.11145913690370526,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-005,CMPD_0004,Ridge,D,1,-0.4346244972859264,-0.32789908194660944,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-006,CMPD_0004,Ridge,D,1,-0.32753268693191795,-0.1759999638893905,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0042-007,CMPD_0004,Ridge,D,1,-0.4899914870597653,-0.4146054454728333,"1, 3-Cyclohexadiene",Non-Polar Compounds
+VIS-VIS06-0066-001,CMPD_0132,Ridge,D,1,1.2392994791268925,1.0591136540843418,1-m-Tolyl-1-p-tolyl ethane,Non-Polar Compounds
+VIS-VIS06-0066-002,CMPD_0132,Ridge,D,1,-0.2196826878598487,0.2012140848499957,1-m-Tolyl-1-p-tolyl ethane,Non-Polar Compounds
+VIS-VIS06-0066-003,CMPD_0132,Ridge,D,1,-0.4122890349810886,-0.0862796292725953,1-m-Tolyl-1-p-tolyl ethane,Non-Polar Compounds
+VIS-VIS06-0066-004,CMPD_0132,Ridge,D,1,0.48000694295715063,0.7727653332451074,1-m-Tolyl-1-p-tolyl ethane,Non-Polar Compounds
+VIS-VIS06-0080-001,CMPD_0185,Ridge,D,1,-0.19928292171761497,-0.06667649279448004,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-002,CMPD_0185,Ridge,D,1,-0.348721986001856,-0.25907419931953657,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-003,CMPD_0185,Ridge,D,1,-0.5543957967264024,-0.5797370435279643,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-004,CMPD_0185,Ridge,D,1,-0.25258819211357664,-0.13080906163616554,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-005,CMPD_0185,Ridge,D,1,-0.393618634889395,-0.3232067681612222,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-006,CMPD_0185,Ridge,D,1,-0.3010299956639812,-0.19494163047785115,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0080-007,CMPD_0185,Ridge,D,1,-0.4775557664936801,-0.4514719058445933,"2,4-Dimethyl-3-pentanone",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0095-001,CMPD_0211,Ridge,D,1,-0.24412514432750865,-0.03981688688791839,2-Butanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0095-002,CMPD_0211,Ridge,D,1,-0.34008379993014975,-0.17098141032210576,2-Butanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0095-003,CMPD_0211,Ridge,D,1,-0.29328221766324125,-0.10539914860501208,2-Butanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0099-001,CMPD_0214,Ridge,D,1,1.6074786138791302,1.157127333026097,2-Butyl dodecanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0099-002,CMPD_0214,Ridge,D,1,0.8474060653896857,1.0387029356629225,2-Butyl dodecanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0099-003,CMPD_0214,Ridge,D,1,0.3419881690481885,0.6834297435733999,2-Butyl dodecanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0099-004,CMPD_0214,Ridge,D,1,1.3872153615494935,1.0979151343445097,2-Butyl dodecanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0099-005,CMPD_0214,Ridge,D,1,0.5689640044577606,0.8018541409365741,2-Butyl dodecanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0107-001,CMPD_0229,Ridge,D,1,0.25911584418506634,0.41606758479148687,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0107-002,CMPD_0229,Ridge,D,1,0.11594317693905513,0.2987289213816531,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0107-003,CMPD_0229,Ridge,D,1,-0.14146280243036088,0.0053822628570686926,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0107-004,CMPD_0229,Ridge,D,1,0.18412335423967113,0.3573982530865699,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0107-005,CMPD_0229,Ridge,D,1,-0.02410886359820726,0.1520555921193608,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0107-006,CMPD_0229,Ridge,D,1,-0.2410881076020265,-0.14129106640522346,2-Cyanopyridine,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0111-001,CMPD_0236,Ridge,D,1,-0.32605800136591223,-0.23386339656720265,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-002,CMPD_0236,Ridge,D,1,-0.4621809049267259,-0.42802721512806896,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-003,CMPD_0236,Ridge,D,1,-0.5800442515102421,-0.6221910336889351,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-004,CMPD_0236,Ridge,D,1,-0.37365963262495766,-0.29858466942082473,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-005,CMPD_0236,Ridge,D,1,-0.5044556624535516,-0.492748487981691,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-006,CMPD_0236,Ridge,D,1,-0.6478174818886375,-0.7516335793961795,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0111-007,CMPD_0236,Ridge,D,1,-0.4190750243243807,-0.3633059422744469,2-Ethyl-l-hexene,Non-Polar Compounds
+VIS-VIS06-0115-001,CMPD_0242,Ridge,D,1,0.18184358794477254,0.22115540826568184,2-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0115-002,CMPD_0242,Ridge,D,1,0.024074987307426243,0.09124710776738786,2-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0115-003,CMPD_0242,Ridge,D,1,-0.03763066432997889,0.029548416122613094,2-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0115-004,CMPD_0242,Ridge,D,1,0.09691001300805642,0.1532558430887693,2-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-001,CMPD_0248,Ridge,D,1,1.2193958893378,0.8403245588345658,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-002,CMPD_0248,Ridge,D,1,0.7237675296103754,0.6714532289119951,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-004,CMPD_0248,Ridge,D,1,1.0281196444894436,0.7840341155270422,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-005,CMPD_0248,Ridge,D,1,0.6010164317984487,0.6151627856044717,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-006,CMPD_0248,Ridge,D,1,0.09978419660357772,0.2774201257593305,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-007,CMPD_0248,Ridge,D,1,0.8648669143285261,0.7277436722195187,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0122-008,CMPD_0248,Ridge,D,1,0.3979400086720376,0.5025818989894246,2-Heptyl nonyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-001,CMPD_0250,Ridge,D,1,1.2147405584195161,0.7838695047863626,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-002,CMPD_0250,Ridge,D,1,0.7178285507760817,0.608756323006716,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-003,CMPD_0250,Ridge,D,1,0.2284003587030047,0.31690102004063836,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-004,CMPD_0250,Ridge,D,1,1.0229642065179927,0.7254984441931471,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-005,CMPD_0250,Ridge,D,1,0.5946576874300006,0.5503852624135004,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-006,CMPD_0250,Ridge,D,1,0.09335163201555471,0.20015889885420732,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-007,CMPD_0250,Ridge,D,1,0.8588618947481899,0.6671273835999316,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0124-008,CMPD_0250,Ridge,D,1,0.391587823509949,0.4336431412270695,2-Hexadecyl acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-001,CMPD_0251,Ridge,D,1,-0.20985563495709944,0.047541679485617064,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-002,CMPD_0251,Ridge,D,1,-0.4308602745275405,-0.2708871469572174,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-003,CMPD_0251,Ridge,D,1,-0.0969643032115027,0.1749132100627507,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-004,CMPD_0251,Ridge,D,1,-0.2601113449154569,-0.016144085802949848,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-005,CMPD_0251,Ridge,D,1,-0.5045944368538067,-0.3982586775343512,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-006,CMPD_0251,Ridge,D,1,-0.15552282425431863,0.11122744477418388,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0125-007,CMPD_0251,Ridge,D,1,-0.3498868355564286,-0.14351561638008367,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0132-001,CMPD_0265,Ridge,D,1,-0.18502031623924323,0.21285082126595092,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0132-002,CMPD_0265,Ridge,D,1,0.5931198511039408,0.7048938418586418,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0152-005,CMPD_1033,Ridge,D,1,0.2659963704950792,0.4460606579630202,o-methylcyclohexanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0166-001,CMPD_0300,Ridge,D,1,-0.005814871797682864,0.1773933373459686,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0166-002,CMPD_0300,Ridge,D,1,0.1356096360286795,0.3013862187603332,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0166-003,CMPD_0300,Ridge,D,1,0.06107532362979181,0.23938977805315095,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0168-001,CMPD_0303,Ridge,D,1,0.5301996982030822,0.4024045853753049,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0168-003,CMPD_0303,Ridge,D,1,0.395501124305626,0.34899756701279583,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0168-005,CMPD_0303,Ridge,D,1,-0.4268962168360089,-0.17009259926671444,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0168-006,CMPD_0303,Ridge,D,1,-0.24412514432750865,-0.01052284928116861,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0169-001,CMPD_0304,Ridge,D,1,-0.1935486767527379,-0.08640777588112672,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-002,CMPD_0304,Ridge,D,1,-0.4528408786725825,-0.4350163620736083,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-003,CMPD_0304,Ridge,D,1,-0.24473510858775324,-0.14509503805738003,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-004,CMPD_0304,Ridge,D,1,-0.486516043295743,-0.48904301203621925,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-005,CMPD_0304,Ridge,D,1,-0.3585258894959005,-0.27918527772361923,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-006,CMPD_0304,Ridge,D,1,-0.2916640973177365,-0.2030272289811436,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-007,CMPD_0304,Ridge,D,1,-0.5257837359237448,-0.55738997885639,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-008,CMPD_0304,Ridge,D,1,-0.40450377817442584,-0.3442776270761626,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-009,CMPD_0304,Ridge,D,1,-0.3379981206100829,-0.2646696838180024,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-010,CMPD_0304,Ridge,D,1,-0.5548630312866958,-0.6088129348448994,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-011,CMPD_0304,Ridge,D,1,-0.4473317838878068,-0.4093699764287061,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-012,CMPD_0304,Ridge,D,1,-0.37324914631660683,-0.3145304234220505,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-013,CMPD_0304,Ridge,D,1,-0.5893914574316321,-0.670129927934995,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-014,CMPD_0304,Ridge,D,1,-0.48945498979338786,-0.47446232578124947,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-015,CMPD_0304,Ridge,D,1,-0.41680122603137726,-0.3787114798836583,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-016,CMPD_0304,Ridge,D,1,-0.619788758288394,-0.7268253642210606,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0169-017,CMPD_0304,Ridge,D,1,-0.5670307091255943,-0.6046470244863364,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0170-001,CMPD_0305,Ridge,D,1,-0.6695862266508091,-0.542799434588644,2-Pentene,Non-Polar Compounds
+VIS-VIS06-0170-002,CMPD_0305,Ridge,D,1,-0.7235381958267558,-0.6126713837578154,2-Pentene,Non-Polar Compounds
+VIS-VIS06-0170-003,CMPD_0305,Ridge,D,1,-0.744727494896694,-0.6476073583424011,2-Pentene,Non-Polar Compounds
+VIS-VIS06-0170-004,CMPD_0305,Ridge,D,1,-0.6968039425795111,-0.5773860494273843,2-Pentene,Non-Polar Compounds
+VIS-VIS06-0174-001,CMPD_0301,Ridge,D,1,0.9712758487381052,1.0786523479301675,2-p-Propyl phenyl-2-p-tolylbutane,Non-Polar Compounds
+VIS-VIS06-0174-002,CMPD_0301,Ridge,D,1,-0.039529222465701036,0.5373445015892176,2-p-Propyl phenyl-2-p-tolylbutane,Non-Polar Compounds
+VIS-VIS06-0174-003,CMPD_0301,Ridge,D,1,-0.2549252084179425,0.2650634005239304,2-p-Propyl phenyl-2-p-tolylbutane,Non-Polar Compounds
+VIS-VIS06-0181-001,CMPD_0319,Ridge,D,1,0.2999429000227671,0.19314694348111616,"3,3,3-Trifluoroethanol",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0181-002,CMPD_0319,Ridge,D,1,0.08493357493671612,0.05368339668435968,"3,3,3-Trifluoroethanol",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0181-003,CMPD_0319,Ridge,D,1,-0.09908693226233094,-0.08578015011239673,"3,3,3-Trifluoroethanol",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0181-004,CMPD_0319,Ridge,D,1,0.18836592606314825,0.123415170082738,"3,3,3-Trifluoroethanol",Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0190-001,CMPD_0340,Ridge,D,1,2.8512583487190755,0.35061320265911844,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-002,CMPD_0340,Ridge,D,1,-0.3105135516357521,-0.08510207237316857,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-003,CMPD_0340,Ridge,D,1,-0.5008630054626173,-0.3887639749445527,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-005,CMPD_0340,Ridge,D,1,-0.3520305416370282,-0.1459561610648288,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-006,CMPD_0340,Ridge,D,1,-0.5329841815615645,-0.45144368629696296,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-007,CMPD_0340,Ridge,D,1,-0.3937261468300118,-0.20802733153032207,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-008,CMPD_0340,Ridge,D,1,-0.5617741923954706,-0.49951841636337435,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-010,CMPD_0340,Ridge,D,1,-0.4309774139704364,-0.2682728793350656,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-011,CMPD_0340,Ridge,D,1,-0.5840255886234341,-0.5542870961858686,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-012,CMPD_0340,Ridge,D,1,-0.2655202105744227,-0.02363944279459164,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-013,CMPD_0340,Ridge,D,1,-0.4667364832212852,-0.3303440498005593,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0190-014,CMPD_0340,Ridge,D,1,-0.6090648928966209,-0.6060130715737797,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0195-002,CMPD_0347,Ridge,D,1,-0.4435768786287147,-0.1175531350163877,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0195-004,CMPD_0347,Ridge,D,1,-0.5191310763128322,-0.20468166327583404,3-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-001,CMPD_0350,Ridge,D,1,0.764475027434409,0.49276148549724674,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-002,CMPD_0350,Ridge,D,1,0.09829753649469763,0.05407469963353357,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-003,CMPD_0350,Ridge,D,1,-0.1549019599857432,-0.23932901096354223,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-004,CMPD_0350,Ridge,D,1,0.464787519645937,0.335560657962643,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-005,CMPD_0350,Ridge,D,1,-0.009527946474380608,-0.058860190905766635,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-006,CMPD_0350,Ridge,D,1,-0.21077194273266486,-0.31991571677550545,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-007,CMPD_0350,Ridge,D,1,0.3010299956639812,0.22035571937230203,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-008,CMPD_0350,Ridge,D,1,-0.08650404038287648,-0.14852708892189398,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-009,CMPD_0350,Ridge,D,1,-0.3885953622884065,-0.6082118192577384,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0196-010,CMPD_0350,Ridge,D,1,0.22245633667924672,0.16360451809627183,3-Hydroxy acetophenone,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-001,CMPD_0354,Ridge,D,1,-0.4084901910053458,-0.3611703664480338,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-002,CMPD_0354,Ridge,D,1,-0.5294425147827259,-0.5682895944091244,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-003,CMPD_0354,Ridge,D,1,-0.25336580106242124,-0.13857671340939032,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-004,CMPD_0354,Ridge,D,1,-0.4512421714262957,-0.4314004494923117,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-005,CMPD_0354,Ridge,D,1,-0.3098039199714863,-0.21416332821128276,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-006,CMPD_0354,Ridge,D,1,-0.4905286478974515,-0.4986546815601368,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-008,CMPD_0354,Ridge,D,1,-0.35991626862687964,-0.2861789218414318,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-009,CMPD_0354,Ridge,D,1,-0.5103227083363014,-0.5331745528869853,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0213-010,CMPD_0354,Ridge,D,1,0.0017769670774395734,0.13817742740068756,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0228-001,CMPD_0385,Ridge,D,1,0.36784027128981445,0.34281812666372247,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0228-002,CMPD_0385,Ridge,D,1,0.28025958868613654,0.2837679004575002,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0230-001,CMPD_0386,Ridge,D,1,0.727703883685354,0.5165571242839047,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-002,CMPD_0386,Ridge,D,1,0.21058602490515654,0.3399627101873619,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-003,CMPD_0386,Ridge,D,1,-0.18508681872492605,0.1294830210612246,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-005,CMPD_0386,Ridge,D,1,-0.266000713461613,0.071487069568264,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-006,CMPD_0386,Ridge,D,1,0.38524868240321997,0.40708162034213646,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-007,CMPD_0386,Ridge,D,1,-0.09745322068600859,0.1842207730321086,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0230-008,CMPD_0386,Ridge,D,1,-0.42596873227228116,-0.06275075074128492,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0239-001,CMPD_0397,Ridge,D,1,-0.1938200260161128,-0.05919951403731598,4-Chloroiodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0239-002,CMPD_0397,Ridge,D,1,-0.21041928783557454,-0.08819307121115989,4-Chloroiodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0247-001,CMPD_0405,Ridge,D,1,0.12710479836480765,0.40612860650780347,4-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0247-002,CMPD_0405,Ridge,D,1,-0.022276394711152253,0.28304126689486153,4-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0247-003,CMPD_0405,Ridge,D,1,-0.1456939581989194,0.1590237962520986,4-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0247-004,CMPD_0405,Ridge,D,1,0.04649516433470831,0.34505000221624293,4-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0247-005,CMPD_0405,Ridge,D,1,-0.08618614761628333,0.22103253157348005,4-Fluorophenetole,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0248-001,CMPD_0406,Ridge,D,1,-0.2065588670223364,-0.04309663023434229,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0248-002,CMPD_0406,Ridge,D,1,-0.3053948010664313,-0.17031591224128936,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0248-003,CMPD_0406,Ridge,D,1,-0.2576677176428517,-0.10670627123781593,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0248-004,CMPD_0406,Ridge,D,1,-0.3925449767853314,-0.2975351942482366,4-Fluorotoluene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0250-001,CMPD_0408,Ridge,D,1,0.6580113966571124,-0.1572417584773016,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0250-002,CMPD_0408,Ridge,D,1,0.49094120535678676,-0.2650185976121754,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0250-003,CMPD_0408,Ridge,D,1,0.4181354984252322,-0.32283638110640434,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0250-004,CMPD_0408,Ridge,D,1,0.5658478186735176,-0.2111301780447385,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0250-005,CMPD_0408,Ridge,D,1,0.4885507165004443,-0.26670261072365764,4-Hydroxy benzaldehyde,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0254-001,CMPD_0413,Ridge,D,1,0.6291036501771364,0.40670260594798047,4-Methyl cyclohexanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0254-002,CMPD_0413,Ridge,D,1,0.26221370547641687,0.2565416534688033,4-Methyl cyclohexanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0261-001,CMPD_0423,Ridge,D,1,0.27230584440208644,0.29692699718219717,4-Nitro-4-nonene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0261-002,CMPD_0423,Ridge,D,1,0.1931245983544616,0.2390123465585934,4-Nitro-4-nonene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0268-001,CMPD_0433,Ridge,D,1,1.0507663112330423,1.133213140316196,7-Butyl-1-hexyl decahydro naphthalene,Non-Polar Compounds
+VIS-VIS06-0268-002,CMPD_0433,Ridge,D,1,0.35850591149023525,0.7935801150750124,7-Butyl-1-hexyl decahydro naphthalene,Non-Polar Compounds
+VIS-VIS06-0268-003,CMPD_0433,Ridge,D,1,1.3807537708039002,1.2321569676368682,7-Butyl-1-hexyl decahydro naphthalene,Non-Polar Compounds
+VIS-VIS06-0268-004,CMPD_0433,Ridge,D,1,0.7396514437093767,1.0098112882645713,7-Butyl-1-hexyl decahydro naphthalene,Non-Polar Compounds
+VIS-VIS06-0271-001,CMPD_0438,Ridge,D,1,-0.5668704824195144,-0.36465012402643704,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-002,CMPD_0438,Ridge,D,1,-0.6333902896075704,-0.4788652348131909,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-003,CMPD_0438,Ridge,D,1,-0.595508382241314,-0.4023220629764842,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-004,CMPD_0438,Ridge,D,1,-0.6503340159033703,-0.5070839156746496,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-005,CMPD_0438,Ridge,D,1,-0.6004993386853894,-0.4224278730902735,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-006,CMPD_0438,Ridge,D,1,-0.6550185860727421,-0.5169604539761599,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-007,CMPD_0438,Ridge,D,1,-0.629857152948898,-0.46278058672215916,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0271-008,CMPD_0438,Ridge,D,1,-0.6172627342386696,-0.45064655395173225,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0276-001,CMPD_0445,Ridge,D,1,0.0,-0.4975744581965468,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0276-002,CMPD_0445,Ridge,D,1,-0.5114492834995558,-0.6608990123539943,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0276-003,CMPD_0445,Ridge,D,1,-0.611721136540361,-0.8406877352773137,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0276-004,CMPD_0445,Ridge,D,1,-0.5503673495299254,-0.7280728209187509,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0288-001,CMPD_0462,Ridge,D,1,-0.038578905933551705,0.10573286016014524,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0288-002,CMPD_0462,Ridge,D,1,-0.2062096153091813,-0.0906001443990827,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0288-003,CMPD_0462,Ridge,D,1,-0.4329736338409396,-0.31965531638484856,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0288-004,CMPD_0462,Ridge,D,1,-0.08460016478773018,0.04028852530706925,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0288-006,CMPD_0462,Ridge,D,1,-0.14387555575769967,-0.025155809546006734,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0288-007,CMPD_0462,Ridge,D,1,-0.33629907461035186,-0.2214888141052347,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-001,CMPD_0477,Ridge,D,1,0.250420002308894,0.33898397498619093,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-002,CMPD_0477,Ridge,D,1,-0.32084475871664614,-0.25050607654876755,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-003,CMPD_0477,Ridge,D,1,-0.5304725208129861,-0.6073344104022398,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-004,CMPD_0477,Ridge,D,1,-0.04000516167158381,0.09969200110134585,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-005,CMPD_0477,Ridge,D,1,-0.40505526330491665,-0.38250845005199474,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-006,CMPD_0477,Ridge,D,1,-0.5482135644757098,-0.6422939431108566,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-007,CMPD_0477,Ridge,D,1,-0.14630178822382564,-0.019652610559106075,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-008,CMPD_0477,Ridge,D,1,-0.45867042233330635,-0.47472928633507117,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-010,CMPD_0477,Ridge,D,1,-0.2425280522343319,-0.14201097503926594,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0299-011,CMPD_0477,Ridge,D,1,-0.5055671012736014,-0.5579088641590221,Benzyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0300-001,CMPD_0478,Ridge,D,1,0.5130843604651442,0.8805992841255788,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0300-002,CMPD_0478,Ridge,D,1,1.0835026198302673,1.1355414690379175,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0300-003,CMPD_0478,Ridge,D,1,0.351216345339342,0.7672916463867613,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0300-004,CMPD_0478,Ridge,D,1,0.9270519690757033,1.078887650168509,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0300-006,CMPD_0478,Ridge,D,1,0.2814878879400812,0.7106378275173527,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0300-007,CMPD_0478,Ridge,D,1,0.7195798577137233,0.9939069218643961,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-001,CMPD_0509,Ridge,D,1,0.06258198422816312,0.13624681484953766,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-002,CMPD_0509,Ridge,D,1,-0.1389437554231265,-0.054525547578385486,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-003,CMPD_0509,Ridge,D,1,-0.3839448050234139,-0.37247948495825756,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-004,CMPD_0509,Ridge,D,1,-0.01112903393535476,0.07265602737356325,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-005,CMPD_0509,Ridge,D,1,-0.19422736806433086,-0.11811633505435995,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-006,CMPD_0509,Ridge,D,1,-0.4640732586044307,-0.49966105991020626,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-007,CMPD_0509,Ridge,D,1,-0.07810552907089767,0.009065239897588805,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0321-008,CMPD_0509,Ridge,D,1,-0.2929410593724037,-0.24529791000630866,Butyl propionate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0325-001,CMPD_0944,Ridge,D,1,0.08062648692180573,0.4380260282035616,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-002,CMPD_0944,Ridge,D,1,-0.11520463605101904,0.2548155391999039,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-003,CMPD_0944,Ridge,D,1,-0.26440110030182007,0.07160505019624615,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-004,CMPD_0944,Ridge,D,1,0.008642747565285151,0.3769558652023425,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-005,CMPD_0944,Ridge,D,1,-0.16685288808721482,0.19374537619868468,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-006,CMPD_0944,Ridge,D,1,-0.30803489723263966,0.010534887195026932,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-007,CMPD_0944,Ridge,D,1,-0.05551732784983137,0.3158857022011231,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0325-008,CMPD_0944,Ridge,D,1,-0.21609642072726507,0.1326752131974654,n-Butylbenzene,Non-Polar Compounds
+VIS-VIS06-0341-001,CMPD_0525,Ridge,D,1,0.0550341236746139,-0.0010095911064037441,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-002,CMPD_0525,Ridge,D,1,-0.19599694527038736,-0.2913674944608111,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-003,CMPD_0525,Ridge,D,1,0.37291200297010657,0.2597909208885727,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-004,CMPD_0525,Ridge,D,1,-0.0020023635919956925,-0.058965260438620826,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-005,CMPD_0525,Ridge,D,1,-0.23702150913225697,-0.35222094725963893,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-006,CMPD_0525,Ridge,D,1,0.33845649360460484,0.23081308622246433,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-007,CMPD_0525,Ridge,D,1,-0.04905128560059965,-0.11286403291758262,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-008,CMPD_0525,Ridge,D,1,-0.2880241456482443,-0.4182904102983662,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-009,CMPD_0525,Ridge,D,1,-0.10248287059947464,-0.17487659910305484,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-010,CMPD_0525,Ridge,D,1,-0.341606973720876,-1.0731894737524184,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-011,CMPD_0525,Ridge,D,1,0.17638069224327035,0.11084485070477479,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0341-012,CMPD_0525,Ridge,D,1,-0.15341549710195385,-0.23688916528852713,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0344-001,CMPD_0530,Ridge,D,1,-0.29005198348923894,-0.0673566464685403,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-002,CMPD_0530,Ridge,D,1,-0.5276824536831581,-0.4167343433434969,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-003,CMPD_0530,Ridge,D,1,-0.6865546295735858,-0.7376816670550302,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-004,CMPD_0530,Ridge,D,1,-0.3808022842070527,-0.18384220317978825,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-005,CMPD_0530,Ridge,D,1,-0.5760990814715833,-0.518136007626373,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-007,CMPD_0530,Ridge,D,1,-0.45879530931674156,-0.2994590540443761,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0344-008,CMPD_0530,Ridge,D,1,-0.6328305114653193,-0.6234073615898261,Chlorodifluoromethane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0359-001,CMPD_0570,Ridge,D,1,0.3828991515068371,0.46272316356615206,decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0371-001,CMPD_0620,Ridge,D,1,0.0,-0.2276772370040464,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0371-002,CMPD_0620,Ridge,D,1,-0.41341269532824504,-0.22630970933662642,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0371-003,CMPD_0620,Ridge,D,1,-0.47108329972234525,-0.29468609270761004,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0371-004,CMPD_0620,Ridge,D,1,-0.6276404174756762,-0.5114392279936284,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-001,CMPD_0660,Ridge,D,1,0.0025979807199085947,0.154816007910842,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-002,CMPD_0660,Ridge,D,1,0.2489536154957076,0.340318287487853,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-003,CMPD_0660,Ridge,D,1,-0.06803388527182737,0.09298191471850487,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-004,CMPD_0660,Ridge,D,1,-0.41680122603137726,-0.3398567376278542,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-005,CMPD_0660,Ridge,D,1,0.15775888604686378,0.2784841942955161,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-006,CMPD_0660,Ridge,D,1,-0.12667939818460122,0.03114782152616785,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-007,CMPD_0660,Ridge,D,1,-0.5086383061657274,-0.49444197060869677,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-008,CMPD_0660,Ridge,D,1,0.0751818546186916,0.216650101103179,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0382-009,CMPD_0660,Ridge,D,1,-0.18842499412940666,-0.030686271666169183,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0383-001,CMPD_0664,Ridge,D,1,1.1325222366119467,0.6832675442211967,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0383-004,CMPD_0664,Ridge,D,1,1.7160033436347992,0.39457694182136016,diphenylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-003,CMPD_0683,Ridge,D,1,0.03310193666384781,0.08232139166965094,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-006,CMPD_0683,Ridge,D,1,-0.019542107723899943,0.03683940281667216,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-007,CMPD_0683,Ridge,D,1,-0.040958607678906384,0.015568878706482443,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-009,CMPD_0683,Ridge,D,1,-0.0632852417887963,-0.0015980073117098578,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-012,CMPD_0683,Ridge,D,1,-0.1037494375383619,-0.03805199236229253,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-014,CMPD_0683,Ridge,D,1,-0.15199572850273174,-0.08271325359687134,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-016,CMPD_0683,Ridge,D,1,0.8350561017201162,0.5969176084062084,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-018,CMPD_0683,Ridge,D,1,0.6901960800285137,0.5285236402062407,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-019,CMPD_0683,Ridge,D,1,-0.23545028093553277,-0.16273419639083397,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-020,CMPD_0683,Ridge,D,1,-0.26042765554990804,-0.18961302589342105,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-021,CMPD_0683,Ridge,D,1,0.5538830266438743,0.46012967200627286,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-022,CMPD_0683,Ridge,D,1,-0.2812492652603348,-0.2070534877844128,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-023,CMPD_0683,Ridge,D,1,-0.29413628771608075,-0.2238100099934049,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-025,CMPD_0683,Ridge,D,1,-0.3220282471892601,-0.24822665664079377,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-026,CMPD_0683,Ridge,D,1,-0.3279021420642826,-0.2580069940933888,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-027,CMPD_0683,Ridge,D,1,0.33845649360460484,0.3233417356063375,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-029,CMPD_0683,Ridge,D,1,0.20709554041921804,0.22075078330638573,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-031,CMPD_0683,Ridge,D,1,0.16136800223497488,0.18655379920640186,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0392-037,CMPD_0683,Ridge,D,1,0.1326758490929622,0.16446254747781217,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0408-001,CMPD_0715,Ridge,D,1,0.6492374723496073,0.6595189801481449,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0408-002,CMPD_0715,Ridge,D,1,0.18069920129603473,0.3117346340058601,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0408-003,CMPD_0715,Ridge,D,1,0.5062343596121259,0.5725728936125738,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0419-001,CMPD_0734,Ridge,D,1,0.490800952010855,0.6222924856146387,Ethyl-N-methyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0419-002,CMPD_0734,Ridge,D,1,0.17753649992986212,0.4372693958618008,Ethyl-N-methyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0419-003,CMPD_0734,Ridge,D,1,-0.0510982390297863,0.25224630610896287,Ethyl-N-methyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0419-004,CMPD_0734,Ridge,D,1,0.32159843046534387,0.5297809407382197,Ethyl-N-methyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0419-005,CMPD_0734,Ridge,D,1,-0.14691047014813446,0.1597347612325438,Ethyl-N-methyl carbamate,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0420-001,CMPD_0751,Ridge,D,1,-0.3623101808815988,0.03592228027157722,Ethyltrifluoro acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0420-002,CMPD_0751,Ridge,D,1,-0.4623068056326093,-0.06768221685808161,Ethyltrifluoro acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0420-003,CMPD_0751,Ridge,D,1,-0.549750891680639,-0.20685759133559026,Ethyltrifluoro acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0420-004,CMPD_0751,Ridge,D,1,-0.4147649366342247,0.0013874478950242491,Ethyltrifluoro acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0420-005,CMPD_0751,Ridge,D,1,-0.5058454059815573,-0.13675188161118765,Ethyltrifluoro acetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0425-001,CMPD_0757,Ridge,D,1,0.7805909106888365,0.7973591257057148,Formamide,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0425-002,CMPD_0757,Ridge,D,1,0.6439656305516116,0.7395430108346637,Formamide,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0425-003,CMPD_0757,Ridge,D,1,0.41383601293086614,0.6239107810925614,Formamide,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0429-001,CMPD_0769,Ridge,D,1,0.5173278822943735,0.3950224654081832,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-002,CMPD_0769,Ridge,D,1,0.06483221973857385,0.042575993254779086,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-003,CMPD_0769,Ridge,D,1,-0.4067139329795427,-0.603575872359795,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-004,CMPD_0769,Ridge,D,1,0.42357351973273555,0.3362813867159492,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-005,CMPD_0769,Ridge,D,1,-0.4698003017969178,-0.7210580297442633,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-006,CMPD_0769,Ridge,D,1,0.3362595520141933,0.2775403080237152,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-007,CMPD_0769,Ridge,D,1,-0.18375870000821692,-0.25112940020639096,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-008,CMPD_0769,Ridge,D,1,0.19228861256812027,0.16005815063924714,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-009,CMPD_0769,Ridge,D,1,-0.2628073572952627,-0.36861155759085895,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0429-010,CMPD_0769,Ridge,D,1,-0.3372421683184259,-0.48609371497532705,Heptadecane,Non-Polar Compounds
+VIS-VIS06-0436-001,CMPD_0780,Ridge,D,1,0.1994809148623559,0.2503641650278894,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-002,CMPD_0780,Ridge,D,1,-0.03198428600635821,0.06127627090281023,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-003,CMPD_0780,Ridge,D,1,-0.09528445472131904,-0.0017530271388828886,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-004,CMPD_0780,Ridge,D,1,-0.3595185630295782,-0.285384868326502,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-005,CMPD_0780,Ridge,D,1,0.04218159451576628,0.12430556894450318,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-006,CMPD_0780,Ridge,D,1,-0.15989390554324223,-0.06478232518057603,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0436-007,CMPD_0780,Ridge,D,1,-0.4881166390211256,-0.44295811343073477,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0443-001,CMPD_0796,Ridge,D,1,0.12319807503199871,0.1308730276961924,Hexyl thiohexanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0443-002,CMPD_0796,Ridge,D,1,0.2041199826559248,0.21713876240108013,Hexyl thiohexanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0443-003,CMPD_0796,Ridge,D,1,0.045322978786657475,0.044607292991304684,Hexyl thiohexanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-001,CMPD_0804,Ridge,D,1,-0.03663723389626381,0.11535410422023377,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-002,CMPD_0804,Ridge,D,1,-0.24872089601665776,-0.23547834957479744,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-003,CMPD_0804,Ridge,D,1,-0.08953568400438638,0.04199284912650053,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-004,CMPD_0804,Ridge,D,1,-0.28058584029740663,-0.2952322750946934,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-006,CMPD_0804,Ridge,D,1,-0.12482294018529605,-0.008886731019153521,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-007,CMPD_0804,Ridge,D,1,-0.31131327571587647,-0.3614940538890332,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-010,CMPD_0804,Ridge,D,1,-0.18555262147751236,-0.11715374458490493,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-011,CMPD_0804,Ridge,D,1,0.1513698502474604,0.3413540997509289,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-012,CMPD_0804,Ridge,D,1,0.008515007631454796,0.17510802974012965,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0456-013,CMPD_0804,Ridge,D,1,-0.2209087961545009,-0.17749929312975046,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-001,CMPD_0806,Ridge,D,1,0.16494737262184164,0.06402007318720766,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-002,CMPD_0806,Ridge,D,1,-0.06258241852286216,-0.1243122704334329,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-003,CMPD_0806,Ridge,D,1,-0.33040421897568667,-0.43819950980116706,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-004,CMPD_0806,Ridge,D,1,0.08004896757885172,0.0012426253136608029,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-005,CMPD_0806,Ridge,D,1,-0.12418661116024242,-0.18708971830697976,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-006,CMPD_0806,Ridge,D,1,-0.416121401501374,-0.5637544055482608,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-007,CMPD_0806,Ridge,D,1,0.005266332972768842,-0.06153482255988603,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0459-008,CMPD_0806,Ridge,D,1,-0.23425695857895562,-0.3126446140540735,Isoamyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-001,CMPD_0810,Ridge,D,1,-0.00877392430750515,0.1303898098352298,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-002,CMPD_0810,Ridge,D,1,-0.1897674820049159,-0.05765199943469254,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-003,CMPD_0810,Ridge,D,1,-0.07417242537525769,0.0677092067452557,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-004,CMPD_0810,Ridge,D,1,-0.24184537803261005,-0.12033260252466663,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-005,CMPD_0810,Ridge,D,1,-0.4962093169428189,-0.4964162210645112,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-006,CMPD_0810,Ridge,D,1,-0.13430394008392949,0.005028603655281537,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0462-007,CMPD_0810,Ridge,D,1,-0.3372421683184259,-0.24569380870461474,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-002,CMPD_0885,Ridge,D,1,-0.35300846252287754,-0.223432443469626,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-003,CMPD_0885,Ridge,D,1,-0.48095996135165536,-0.41049543973220637,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-004,CMPD_0885,Ridge,D,1,-0.6635402661514705,-0.7268439806501025,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-005,CMPD_0885,Ridge,D,1,-0.3782007759973323,-0.2578949940165476,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-006,CMPD_0885,Ridge,D,1,-0.5086383061657274,-0.45528995809595674,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-007,CMPD_0885,Ridge,D,1,-0.7772835288524167,-0.929404928637926,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-008,CMPD_0885,Ridge,D,1,-0.4036228560024009,-0.2963000059672588,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-009,CMPD_0885,Ridge,D,1,-0.5312097379003891,-0.4931511822668351,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-010,CMPD_0885,Ridge,D,1,-0.8794260687941501,-1.1251685293778353,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-011,CMPD_0885,Ridge,D,1,-0.4310945850171213,-0.3349089383354078,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0474-012,CMPD_0885,Ridge,D,1,-0.5485205948751382,-0.5225157223778216,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0477-001,CMPD_0878,Ridge,D,1,-0.5767541260631921,-0.9381047930820875,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0477-002,CMPD_0878,Ridge,D,1,-0.5214335044061567,-0.7186499444687087,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0477-003,CMPD_0878,Ridge,D,1,-0.5590909179347823,-0.8654424853472227,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0477-004,CMPD_0878,Ridge,D,1,-0.6020599913279624,-1.012235026225737,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0479-008,CMPD_0888,Ridge,D,1,-0.4841261562883209,-0.3184959771868553,methyl formate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0492-001,CMPD_0925,Ridge,D,1,0.724275869600789,0.6691356544981761,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-002,CMPD_0925,Ridge,D,1,0.3010299956639812,0.16898092382429042,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-003,CMPD_0925,Ridge,D,1,0.5954962218255742,0.6178377334034189,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-004,CMPD_0925,Ridge,D,1,0.292256071356476,0.3934093286138546,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-005,CMPD_0925,Ridge,D,1,0.00860017176191757,0.07279732177162018,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-006,CMPD_0925,Ridge,D,1,0.49968708261840383,0.5537153320349719,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0492-007,CMPD_0925,Ridge,D,1,0.1846914308175988,0.2972257265611844,Monodimethyl aminophosphoryl chloride,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0497-001,CMPD_0934,Ridge,D,1,0.33061666729443834,-0.06512772117838389,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-002,CMPD_0934,Ridge,D,1,-0.14002155835797916,-0.5419299295866741,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-003,CMPD_0934,Ridge,D,1,-0.39447947656253113,-0.9304108375516459,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-004,CMPD_0934,Ridge,D,1,0.0881360887005513,-0.27763009818486417,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-005,CMPD_0934,Ridge,D,1,-0.23040115161255348,-0.6674391460061264,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-006,CMPD_0934,Ridge,D,1,-0.42899032769069495,-0.9921693408691538,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-007,CMPD_0934,Ridge,D,1,-0.035881856848514984,-0.41310036352649526,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-008,CMPD_0934,Ridge,D,1,-0.3232149695807945,-0.8102141805573553,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0497-009,CMPD_0934,Ridge,D,1,-0.4559319556497244,-1.0472871449052097,"N,N-Dimethylacetamide",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0507-001,CMPD_0970,Ridge,D,1,0.09342168516223506,0.20985763283184145,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-002,CMPD_0970,Ridge,D,1,-0.16052195262580163,-0.04669791666208864,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-003,CMPD_0970,Ridge,D,1,-0.341035157335565,-0.23911457878253614,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-004,CMPD_0970,Ridge,D,1,0.023663918197793475,0.14571874545835892,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-005,CMPD_0970,Ridge,D,1,-0.2218487496163564,-0.11083680403557106,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-006,CMPD_0970,Ridge,D,1,-0.42021640338318983,-0.30325346615601856,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-007,CMPD_0970,Ridge,D,1,-0.043351420794796675,0.08157985808487639,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-008,CMPD_0970,Ridge,D,1,-0.28483264215154214,-0.1749756914090535,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0507-009,CMPD_0970,Ridge,D,1,-0.09420411963213146,0.017440970711393965,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0509-002,CMPD_1009,Ridge,D,1,-0.29379445811802946,-0.3111205003411732,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-004,CMPD_1009,Ridge,D,1,0.3178544893314692,0.38021723001001173,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-005,CMPD_1009,Ridge,D,1,-0.36141091670728304,-0.43492491397728517,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-006,CMPD_1009,Ridge,D,1,0.2726073331208261,0.3512909651417613,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-007,CMPD_1009,Ridge,D,1,-0.41600820080168366,-0.5454232457740016,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-008,CMPD_1009,Ridge,D,1,0.09725730969341992,0.20665964080050928,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-009,CMPD_1009,Ridge,D,1,0.07677511596306417,0.32236470027351094,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-010,CMPD_1009,Ridge,D,1,-0.46928816201834306,-0.6582356787601782,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-012,CMPD_1009,Ridge,D,1,-0.48945498979338786,-0.7050962278467439,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-015,CMPD_1009,Ridge,D,1,0.16354896490180992,0.2934384354052605,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0509-017,CMPD_1009,Ridge,D,1,0.042654253167793324,0.23558590566875962,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0514-001,CMPD_1012,Ridge,D,1,0.5921767573958668,0.4550123525048444,Nonadecane,Non-Polar Compounds
+VIS-VIS06-0514-002,CMPD_1012,Ridge,D,1,0.31175386105575426,0.28035107733090725,Nonadecane,Non-Polar Compounds
+VIS-VIS06-0514-003,CMPD_1012,Ridge,D,1,0.3010299956639812,0.33857150238888634,Nonadecane,Non-Polar Compounds
+VIS-VIS06-0514-004,CMPD_1012,Ridge,D,1,0.26951294421791633,0.25124086480191765,Nonadecane,Non-Polar Compounds
+VIS-VIS06-0514-005,CMPD_1012,Ridge,D,1,0.4927603890268375,0.3967919274468653,Nonadecane,Non-Polar Compounds
+VIS-VIS06-0519-001,CMPD_1024,Ridge,D,1,0.22659990520735745,-0.003274071922681792,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-002,CMPD_1024,Ridge,D,1,-0.24184537803261005,-0.3382044250049605,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-003,CMPD_1024,Ridge,D,1,-0.40329297031855377,-0.5158364450245424,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-004,CMPD_1024,Ridge,D,1,0.03019478535675124,-0.116835795304531,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-005,CMPD_1024,Ridge,D,1,-0.266000713461613,-0.3623746566706918,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-006,CMPD_1024,Ridge,D,1,-0.4713403547650101,-0.6040769733280064,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-007,CMPD_1024,Ridge,D,1,-0.12033079436794646,-0.22732828291930343,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-008,CMPD_1024,Ridge,D,1,-0.2987775157434428,-0.3972872135211929,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-009,CMPD_1024,Ridge,D,1,-0.544850478820172,-0.7076636804668555,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-010,CMPD_1024,Ridge,D,1,-0.1824346304402192,-0.28142356331403584,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0519-011,CMPD_1024,Ridge,D,1,-0.35556141053216145,-0.45905558333361784,o-Anisaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0525-001,CMPD_1042,Ridge,D,1,0.11394335230683679,0.13290791883436515,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0525-002,CMPD_1042,Ridge,D,1,0.2659963704950792,0.2529186538781756,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0545-001,CMPD_1096,Ridge,D,1,0.4085791254086675,0.37134963925343256,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-002,CMPD_1096,Ridge,D,1,-0.31857784427899144,-0.30785537791402817,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-003,CMPD_1096,Ridge,D,1,0.03502928220236815,0.10749656835203898,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-004,CMPD_1096,Ridge,D,1,-0.3534002482796267,-0.3604467034844079,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-005,CMPD_1096,Ridge,D,1,-0.5539290642989949,-0.693325889196925,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-006,CMPD_1096,Ridge,D,1,-0.3939412505896856,-0.4261858604473825,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-007,CMPD_1096,Ridge,D,1,-0.6020599913279624,-0.782970194146436,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-008,CMPD_1096,Ridge,D,1,-0.23202827861838118,-0.18235335098471286,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-010,CMPD_1096,Ridge,D,1,-0.6595558851598816,-0.8995077905808,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0545-011,CMPD_1096,Ridge,D,1,-0.27229611631464595,-0.24092096355172668,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0563-001,CMPD_1123,Ridge,D,1,0.7678976160180907,0.8653061537497748,Propyl oleate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0568-001,CMPD_1128,Ridge,D,1,-0.18990195931885714,0.039379993110898764,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-002,CMPD_1128,Ridge,D,1,-0.43203309317684574,-0.3127420581542555,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-003,CMPD_1128,Ridge,D,1,-0.5739769843101239,-0.5792127996522097,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-004,CMPD_1128,Ridge,D,1,-0.3207538545861409,-0.13608623175940604,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-005,CMPD_1128,Ridge,D,1,-0.4788619162959637,-0.3960141648723662,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-006,CMPD_1128,Ridge,D,1,-0.6055483191737837,-0.647614887313515,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-007,CMPD_1128,Ridge,D,1,-0.37851213541936973,-0.224711545337967,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0568-008,CMPD_1128,Ridge,D,1,-0.5260753065838426,-0.48404467768865456,Propylbenzenamine,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0587-001,CMPD_1157,Ridge,D,1,0.47842218774008055,0.5747063131442671,"Spiro(5,6)dodecane",Non-Polar Compounds
+VIS-VIS06-0587-002,CMPD_1157,Ridge,D,1,0.05614226205905233,0.2190325062437335,"Spiro(5,6)dodecane",Non-Polar Compounds
+VIS-VIS06-0592-005,CMPD_1207,Ridge,D,1,0.10788802518279862,0.31670142254729994,trans-decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0592-012,CMPD_1207,Ridge,D,1,-0.3585258894959005,-0.2992083193656845,trans-decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0592-015,CMPD_1207,Ridge,D,1,-0.39147396642280585,-0.3595916273963693,trans-decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0592-018,CMPD_1207,Ridge,D,1,-0.42596873227228116,-0.419974935427054,trans-decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0592-021,CMPD_1207,Ridge,D,1,-0.4559319556497244,-0.4803582434577386,trans-decahydronaphthalene,Non-Polar Compounds
+VIS-VIS06-0606-001,CMPD_1196,Ridge,D,1,0.2410481506716444,0.0790791033008874,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-002,CMPD_1196,Ridge,D,1,0.0,-0.31301576594320046,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-003,CMPD_1196,Ridge,D,1,0.12775251583297328,-0.42197363567443413,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-004,CMPD_1196,Ridge,D,1,0.07335170238690095,-0.786445383014829,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-005,CMPD_1196,Ridge,D,1,0.21590181320403157,-0.027193185134154044,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-006,CMPD_1196,Ridge,D,1,0.11058971029924898,-0.5240257249297449,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-007,CMPD_1196,Ridge,D,1,0.05994188806195468,-0.8973215251004867,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-008,CMPD_1196,Ridge,D,1,0.19700472802304578,-0.09855291671869461,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0606-009,CMPD_1196,Ridge,D,1,0.0948203803547999,-0.6172537613547093,Tin,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0612-001,CMPD_1224,Ridge,D,1,0.8353100008690627,0.878784314212764,Tridecyl thiopalmitate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0612-002,CMPD_1224,Ridge,D,1,0.714916247993585,0.8027698208323722,Tridecyl thiopalmitate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0638-001,CMPD_0204,Ridge,D,1,1.9977130746444254,0.4894878155943967,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0638-002,CMPD_0204,Ridge,D,1,1.3840091401168788,0.47791401233742026,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0638-003,CMPD_0204,Ridge,D,1,0.9366042110724718,0.23924342084896344,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0638-004,CMPD_0204,Ridge,D,1,1.6714116852917629,0.4269267169080384,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0638-005,CMPD_0204,Ridge,D,1,1.1460566814376665,0.3018045195353217,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0638-006,CMPD_0204,Ridge,D,1,0.7519331330915221,0.17668232216260507,2-Amino-2-methyl-1-propanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0644-001,CMPD_0529,Ridge,D,1,-0.0694584701355656,-0.005790856827919383,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0644-002,CMPD_0529,Ridge,D,1,1.8920946026904804,-0.06820986314125209,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0652-001,CMPD_0616,Ridge,D,1,0.2203696324513945,0.5039729016373833,diethyl oxalate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0655-002,CMPD_0634,Ridge,D,1,-0.031703884953744495,-0.1369578797228521,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0655-003,CMPD_0634,Ridge,D,1,-0.004364805402450088,-0.0743308486824025,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0655-004,CMPD_0634,Ridge,D,1,-0.036542739883292416,-0.19962878039377127,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0658-001,CMPD_0634,Ridge,D,1,-0.0039263455147246756,-0.07428697905193278,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0658-002,CMPD_0634,Ridge,D,1,-0.039053804266168564,-0.10562242938739247,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0658-003,CMPD_0634,Ridge,D,1,-0.07468790850035051,-0.1369578797228521,Diglyme,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0660-001,CMPD_0059,Ridge,D,1,-0.3829996588791011,-0.32754601679836226,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0670-001,CMPD_0694,Ridge,D,1,0.03941411917613713,0.018544427218228812,Ethyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0670-002,CMPD_0694,Ridge,D,1,0.005609445360280386,-0.012771358510772532,Ethyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0670-003,CMPD_0694,Ridge,D,1,-0.03151705144606486,-0.04408714423977389,Ethyl chloroacetate,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0673-001,CMPD_0059,Ridge,D,1,-0.3802807343882729,-0.32754601679836226,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0673-002,CMPD_0059,Ridge,D,1,-0.37675070960209955,-0.32754601679836226,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0673-003,CMPD_0059,Ridge,D,1,-0.4287571494397762,-0.39368269510974285,"1,2-dimethoxyethane",Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0675-001,CMPD_0122,Ridge,D,1,0.8485585721237633,0.658809850510063,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0675-002,CMPD_0122,Ridge,D,1,0.5537131575961789,0.5346668005937266,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0675-003,CMPD_0122,Ridge,D,1,0.6985354925620011,0.5967383255518948,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0675-004,CMPD_0122,Ridge,D,1,0.7739326474676452,0.6277740880309788,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0675-005,CMPD_0122,Ridge,D,1,0.6206564798196209,0.5657025630728106,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0680-001,CMPD_0846,Ridge,D,1,0.6415732531781754,0.6510139895074445,Linalool,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0684-001,CMPD_0266,Ridge,D,1,0.7245953272636854,0.5681690072866388,2-Methyl-1-pentanol,Polar Strong Hydrogen-Bonding Compounds
+VIS-VIS06-0692-001,CMPD_1052,Ridge,D,1,-0.08407278830288423,0.05351320500020486,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0692-002,CMPD_1052,Ridge,D,1,-0.09636748391576232,0.04059659640056271,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0692-003,CMPD_1052,Ridge,D,1,-0.13253251214094852,0.0018467706016365715,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0692-004,CMPD_1052,Ridge,D,1,-0.08990945440593186,0.04705490070038379,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0692-005,CMPD_1052,Ridge,D,1,-0.10846254232743553,0.027679987800920715,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0692-006,CMPD_1052,Ridge,D,1,-0.1444808443321999,-0.011069837998005604,Oxane,Polar Weak Hydrogen-Bonding Compounds
+VIS-VIS06-0714-002,CMPD_1172,Ridge,D,1,1.1760912590556813,0.09942742849483098,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0016-001,CMPD_0841,Ridge,D,1,0.09586645347854265,0.20141418065603053,"l,2-dibromopropane",Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0022-001,CMPD_0049,Ridge,D,1,0.31238894937059186,0.28173800541729954,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0022-002,CMPD_0049,Ridge,D,1,0.2741578492636798,0.24780754169064798,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0022-003,CMPD_0049,Ridge,D,1,-0.18842499412940666,-0.269462685721101,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0027-001,CMPD_0063,Ridge,D,1,0.27184160653649897,0.16469512936565123,"1,2-Phenylene diamine",Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0095-001,CMPD_0211,Ridge,D,1,-0.3777859770337047,-0.2365636720391995,2-Butanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0095-002,CMPD_0211,Ridge,D,1,-0.42481215507233894,-0.3021459337562932,2-Butanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0125-001,CMPD_0251,Ridge,D,1,-0.03109696969617186,0.2385989753513176,2-Hexanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-001,CMPD_0265,Ridge,D,1,0.9196062499197167,0.8277965167650625,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-002,CMPD_0265,Ridge,D,1,0.7458162082818401,0.7666539800025718,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-003,CMPD_0265,Ridge,D,1,0.45860763618471023,0.6431337037147118,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-004,CMPD_0265,Ridge,D,1,0.3385560910094452,0.5813735655707817,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-005,CMPD_0265,Ridge,D,1,0.13296372613072666,0.45785328928292157,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0132-006,CMPD_0265,Ridge,D,1,-0.040720049869061185,0.33433301299506146,2-Methyl-1-heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0166-001,CMPD_0300,Ridge,D,1,0.21903410614480412,0.3633826594675157,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0166-002,CMPD_0300,Ridge,D,1,-0.06666458992234871,0.053400455931603835,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0166-003,CMPD_0300,Ridge,D,1,-0.17496355877864628,-0.008595984775578491,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0166-004,CMPD_0300,Ridge,D,1,-0.2692177243336108,-0.1325888661899433,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0166-005,CMPD_0300,Ridge,D,1,-0.3495953301319682,-0.2565817476043082,2-Octanethiol,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0168-001,CMPD_0303,Ridge,D,1,0.03862016194970278,0.1770530200895956,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0168-002,CMPD_0303,Ridge,D,1,-0.3372421683184259,-0.08021249519322321,2-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0169-001,CMPD_0304,Ridge,D,1,-0.3106911408763798,-0.21409292837107582,2-Pentanone,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0190-001,CMPD_0340,Ridge,D,1,0.10414555055400815,0.35061320265911844,3-Ethoxytoluene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0213-001,CMPD_0354,Ridge,D,1,0.9374175814771378,0.6143135836330795,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0213-002,CMPD_0354,Ridge,D,1,-0.1290111862394247,0.014977196975555947,3-Methyl benzenamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0218-001,CMPD_0376,Ridge,D,1,0.13193929521042452,0.2297386276707518,3-Nitro-2-heptene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0218-002,CMPD_0376,Ridge,D,1,0.06220580881971259,0.17077157438210475,3-Nitro-2-heptene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0218-003,CMPD_0376,Ridge,D,1,-0.05700040663395948,0.05283746780481073,3-Nitro-2-heptene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0228-001,CMPD_0385,Ridge,D,1,-0.12714475529518973,0.46091857907616696,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0228-002,CMPD_0385,Ridge,D,1,0.20335930152229995,0.22471767425127795,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0228-003,CMPD_0385,Ridge,D,1,0.07254398564364765,0.10661722183883339,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0228-004,CMPD_0385,Ridge,D,1,-0.035646070707806475,-0.011483230573611183,3-Nitrotoluene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0230-001,CMPD_0386,Ridge,D,1,0.09412159584056139,0.2884831577385544,3-Pentanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0239-001,CMPD_0397,Ridge,D,1,-0.22841251911874466,-0.11718662838500402,4-Chloroiodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0254-001,CMPD_0413,Ridge,D,1,1.1571544399062814,0.5736865697007586,4-Methyl cyclohexanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0261-001,CMPD_0423,Ridge,D,1,0.05918461763137114,0.123183045311386,4-Nitro-4-nonene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0268-001,CMPD_0433,Ridge,D,1,1.8724476477890133,1.3433298073230164,7-Butyl-1-hexyl decahydro naphthalene,Non-Polar Compounds
+VISREC-VIS06-0271-001,CMPD_0438,Ridge,D,1,-0.5746288335610588,-0.3669076184953536,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0271-002,CMPD_0438,Ridge,D,1,-0.585026652029182,-0.3956201262718877,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0271-003,CMPD_0438,Ridge,D,1,-0.6122543403911364,-0.4320222245831692,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0271-004,CMPD_0438,Ridge,D,1,-0.6509168312204098,-0.4998176053528236,Acetaldehyde,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0276-001,CMPD_0445,Ridge,D,1,-0.5878755938266829,-0.7952466294835074,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0276-002,CMPD_0445,Ridge,D,1,-0.6542343068855118,-0.9249842793585767,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0276-003,CMPD_0445,Ridge,D,1,-0.6392173101267199,-0.9598883171422248,Acetonitrile,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0288-001,CMPD_0462,Ridge,D,1,-0.4775557664936801,-0.38509965123792467,Amyl amine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0300-001,CMPD_0478,Ridge,D,1,1.2851070295668119,1.1921952879073263,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0300-002,CMPD_0478,Ridge,D,1,0.9301489484073849,1.078887650168509,benzyl benzoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0341-001,CMPD_0525,Ridge,D,1,0.41161970596323016,0.8683254488768513,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0341-002,CMPD_0525,Ridge,D,1,0.33665982345442,0.22501751928924246,Catechol 3,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-001,CMPD_0620,Ridge,D,1,-0.5243288116755703,-0.36306247607859365,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-002,CMPD_0620,Ridge,D,1,-0.5635193049905051,-0.4150285274405413,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-003,CMPD_0620,Ridge,D,1,-0.5718652059712112,-0.4314388594495774,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-004,CMPD_0620,Ridge,D,1,-0.595166283380062,-0.46152446813281045,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-005,CMPD_0620,Ridge,D,1,-0.6270879970298935,-0.4998152428205611,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0371-006,CMPD_0620,Ridge,D,1,-0.6478174818886375,-0.5404991909262965,diethylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0382-001,CMPD_0660,Ridge,D,1,0.35333909531130464,0.4021523806801901,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0382-002,CMPD_0660,Ridge,D,1,-0.3124710387853657,-0.18527150464701164,Dipentyl amine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0392-001,CMPD_0683,Ridge,D,1,0.12090281761452719,0.15235681510641802,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0392-002,CMPD_0683,Ridge,D,1,0.03822263836871846,0.14551741828642123,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0392-003,CMPD_0683,Ridge,D,1,0.08256996426992291,0.12349456052603139,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0392-004,CMPD_0683,Ridge,D,1,0.0433622780211295,0.08396284690645014,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0392-005,CMPD_0683,Ridge,D,1,-0.19695278950887138,-0.12511751388085174,Ethanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0408-001,CMPD_0715,Ridge,D,1,0.38291713508753095,0.48562680707700256,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0408-002,CMPD_0715,Ridge,D,1,0.27692113206577396,0.39868072054143133,ethyl palmitate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0425-001,CMPD_0757,Ridge,D,1,0.525187387787583,0.6817268959636125,Formamide,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0425-002,CMPD_0757,Ridge,D,1,0.3103108799193401,0.5660946662215103,Formamide,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0429-001,CMPD_0769,Ridge,D,1,0.006037954997317177,-0.016165085437454853,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-002,CMPD_0769,Ridge,D,1,-0.10017949757290372,-0.1336472428219229,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-003,CMPD_0769,Ridge,D,1,-0.5287082889410615,-0.8385401871287312,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-004,CMPD_0769,Ridge,D,1,0.26221370547641687,0.21879922933148116,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-005,CMPD_0769,Ridge,D,1,-0.585026652029182,-0.9560223445131992,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-006,CMPD_0769,Ridge,D,1,-0.640164517660112,-1.0735045018976672,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-007,CMPD_0769,Ridge,D,1,0.12710479836480765,0.10131707194701312,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0429-008,CMPD_0769,Ridge,D,1,-0.6925039620867871,-1.1909866592821352,Heptadecane,Non-Polar Compounds
+VISREC-VIS06-0436-001,CMPD_0780,Ridge,D,1,-0.25258819211357664,-0.15932627224311569,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0436-002,CMPD_0780,Ridge,D,1,3.119585774961784,0.1873348669861964,Heptylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0443-001,CMPD_0796,Ridge,D,1,0.3001605369513523,0.30340449710596784,Hexyl thiohexanoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0456-001,CMPD_0804,Ridge,D,1,-0.15471587365200848,-0.06094955721470588,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0456-002,CMPD_0804,Ridge,D,1,0.24054924828259971,0.43009755349334833,Iodobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0462-001,CMPD_0810,Ridge,D,1,-0.4190750243243807,-0.37105501488456283,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0462-002,CMPD_0810,Ridge,D,1,-0.5686362358410126,-0.6217774272444594,Isoamylcyanide,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0474-001,CMPD_0885,Ridge,D,1,-0.45705015118582115,-0.37324597681364013,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0474-002,CMPD_0885,Ridge,D,1,-0.5635193049905051,-0.5496371378969966,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0474-003,CMPD_0885,Ridge,D,1,-0.42021640338318983,-0.3502709431156923,methyl ethanoate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0477-001,CMPD_0878,Ridge,D,1,-0.5100415205751654,-0.6452536740294517,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0477-002,CMPD_0878,Ridge,D,1,-0.5391021572434522,-0.7920462149079656,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0507-001,CMPD_0970,Ridge,D,1,-0.48678239993206096,-0.3994617972162423,N-Hexylamine,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0509-001,CMPD_1009,Ridge,D,1,-0.12801864615663064,-0.0617760971768548,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0509-002,CMPD_1009,Ridge,D,1,0.07323064060045599,0.26451217053701004,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0509-003,CMPD_1009,Ridge,D,1,0.2579664095081774,0.3512909651417613,Nitrobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0514-001,CMPD_1012,Ridge,D,1,0.4727564493172124,0.3676817149178757,Nonadecane,Non-Polar Compounds
+VISREC-VIS06-0514-002,CMPD_1012,Ridge,D,1,0.5428254269591799,0.4259021399758548,Nonadecane,Non-Polar Compounds
+VISREC-VIS06-0514-003,CMPD_1012,Ridge,D,1,0.35410843914740087,0.30946128985989674,Nonadecane,Non-Polar Compounds
+VISREC-VIS06-0525-001,CMPD_1042,Ridge,D,1,0.41830129131974547,0.3729293889219861,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0525-002,CMPD_1042,Ridge,D,1,0.7678976160180907,0.5529454914877019,Octanoic acid,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0545-001,CMPD_1096,Ridge,D,1,-0.5069604116823487,-0.6108531286433753,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0545-002,CMPD_1096,Ridge,D,1,-0.18681946741398825,-0.12438336711736256,Phenyl-N-amyl ether,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0563-001,CMPD_1123,Ridge,D,1,0.48572142648158,0.7010840640252789,Propyl oleate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0563-002,CMPD_1123,Ridge,D,1,0.2576785748691845,0.5368619743007832,Propyl oleate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0587-001,CMPD_1157,Ridge,D,1,0.9031442704095385,0.7947467370532715,"Spiro(5,6)dodecane",Non-Polar Compounds
+VISREC-VIS06-0587-002,CMPD_1157,Ridge,D,1,0.6538875580709775,0.6783232323395125,"Spiro(5,6)dodecane",Non-Polar Compounds
+VISREC-VIS06-0587-003,CMPD_1157,Ridge,D,1,0.29928933408767994,0.44547622291199473,"Spiro(5,6)dodecane",Non-Polar Compounds
+VISREC-VIS06-0606-001,CMPD_1196,Ridge,D,1,0.14983469671578492,-0.31301576594320046,Tin,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0606-002,CMPD_1196,Ridge,D,1,0.08564728829685654,-0.7012740904784422,Tin,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0606-003,CMPD_1196,Ridge,D,1,0.2263420871636307,0.018078042430231686,Tin,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0606-004,CMPD_1196,Ridge,D,1,0.07335170238690095,-0.7634261147617516,Tin,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0612-001,CMPD_1224,Ridge,D,1,0.9754318085092629,0.9547988075931558,Tridecyl thiopalmitate,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0644-001,CMPD_0529,Ridge,D,1,-0.03943409718180234,0.02541864632874695,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0644-002,CMPD_0529,Ridge,D,1,-0.0898560389354871,-0.03700035998458574,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0644-003,CMPD_0529,Ridge,D,1,-0.19449914184159983,-0.1306288694545847,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0644-004,CMPD_0529,Ridge,D,1,-0.14630178822382564,-0.06820986314125209,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0675-001,CMPD_0122,Ridge,D,1,0.7735670489260588,0.6277740880309788,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0675-002,CMPD_0122,Ridge,D,1,0.6799091697535035,0.5967383255518948,1-Heptanol,Polar Strong Hydrogen-Bonding Compounds
+VISREC-VIS06-0696-001,CMPD_0466,Ridge,D,1,0.20221577580113148,0.5752901064804959,B-Pinene,Non-Polar Compounds
+VISREC-VIS06-0714-001,CMPD_1172,Ridge,D,1,-0.09908693226233094,0.12993857451814017,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+VISREC-VIS06-0714-002,CMPD_1172,Ridge,D,1,-0.13608262304213956,0.03557420537388555,tetrachloroethylene,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L001,CMPD_0878,Ridge,D,1,-0.730954290342377,-0.9388387557864799,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L002,CMPD_0878,Ridge,D,1,-0.7318902701915218,-0.9388387557864799,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L003,CMPD_0878,Ridge,D,1,-0.8068754016455384,-1.085631296664994,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L004,CMPD_0878,Ridge,D,1,-0.8088285442714415,-1.085631296664994,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L005,CMPD_0878,Ridge,D,1,-0.8877302315827293,-1.2324238375435081,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L006,CMPD_0878,Ridge,D,1,-0.889410289700751,-1.2324238375435081,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L007,CMPD_0878,Ridge,D,1,-1.0083309926200514,-1.4526126488612794,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L008,CMPD_0878,Ridge,D,1,-1.009217308196862,-1.4526126488612794,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L009,CMPD_0878,Ridge,D,1,-0.9796387173522921,-1.4526126488612794,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L010,CMPD_0878,Ridge,D,1,-0.9783972839717577,-1.4526126488612794,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L011,CMPD_0878,Ridge,D,1,-1.1214782044987934,-1.6728014601790506,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L012,CMPD_0878,Ridge,D,1,-1.1209041204999273,-1.6728014601790506,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L013,CMPD_0878,Ridge,D,1,-1.0746879085003505,-1.6728014601790506,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+RUTH84-MECL-L014,CMPD_0878,Ridge,D,1,-1.078313524516398,-1.6728014601790506,Methyl chloride,Polar Weak Hydrogen-Bonding Compounds
+BLM66-069,CMPD_0944,Ridge,D,1,-0.047207556955907906,0.31558035138611695,n-Butylbenzene,Non-Polar Compounds
+BLM66-070,CMPD_0944,Ridge,D,1,0.08990511143939793,0.43894208064857987,n-Butylbenzene,Non-Polar Compounds
+BLM66-071,CMPD_0944,Ridge,D,1,0.2600713879850748,0.5616931082810306,n-Butylbenzene,Non-Polar Compounds
+BLM66-072,CMPD_0944,Ridge,D,1,0.4941545940184428,0.6850548375434934,n-Butylbenzene,Non-Polar Compounds
+BLM66-073,CMPD_0944,Ridge,D,1,0.8055008581584001,0.8084165668059562,n-Butylbenzene,Non-Polar Compounds
+BLM66-074,CMPD_0944,Ridge,D,1,1.2380461031287955,0.9238391748782606,n-Butylbenzene,Non-Polar Compounds
+BLM66-075,CMPD_0944,Ridge,D,1,1.6211762817750353,0.9904056525495897,n-Butylbenzene,Non-Polar Compounds
+BLM66-076,CMPD_0944,Ridge,D,1,1.8356905714924256,1.0178872259001384,n-Butylbenzene,Non-Polar Compounds
+BLM66-077,CMPD_0944,Ridge,D,1,2.113943352306837,1.0539186220708574,n-Butylbenzene,Non-Polar Compounds
+BLM66-078,CMPD_0944,Ridge,D,1,2.401400540781544,1.083232300311443,n-Butylbenzene,Non-Polar Compounds
+BLM66-079,CMPD_0944,Ridge,D,1,2.7450747915820575,1.1076603655119306,n-Butylbenzene,Non-Polar Compounds
+BLM66-080,CMPD_0944,Ridge,D,1,3.0170333392987803,1.1278135193023329,n-Butylbenzene,Non-Polar Compounds
+BLM66-081,CMPD_0944,Ridge,D,1,3.294466226161593,1.1455238665726863,n-Butylbenzene,Non-Polar Compounds
+BLM66-082,CMPD_0944,Ridge,D,1,3.6646419755561257,1.1668984236231132,n-Butylbenzene,Non-Polar Compounds
+BLM66-083,CMPD_0944,Ridge,D,1,3.8506462351830666,1.1766696497033082,n-Butylbenzene,Non-Polar Compounds
+BLM66-084,CMPD_0944,Ridge,D,1,4.08278537031645,1.188883682303552,n-Butylbenzene,Non-Polar Compounds
+BLM66-085,CMPD_0944,Ridge,D,1,4.350248018334163,1.2004870132737837,n-Butylbenzene,Non-Polar Compounds
+BLM66-086,CMPD_0944,Ridge,D,1,4.631443769013172,1.2133117475040398,n-Butylbenzene,Non-Polar Compounds
+BLM66-087,CMPD_0944,Ridge,D,1,4.93801909747621,1.2255257801042838,n-Butylbenzene,Non-Polar Compounds
+RPS77-0035,CMPD_0529,Ridge,D,1,0.022840610876527823,0.11904715579874588,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+RPS77-0037,CMPD_0529,Ridge,D,1,-0.35556141053216145,-0.3803048947079155,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+RPS77-0038,CMPD_0529,Ridge,D,1,-0.48678239993206096,-0.629980919961246,Chlorobenzene,Polar Weak Hydrogen-Bonding Compounds
+RPS77-0056,CMPD_0049,Ridge,D,1,-0.002176919254274547,-0.029301508708503232,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+RPS77-0057,CMPD_0049,Ridge,D,1,-0.2502636844309389,-0.3987802425740383,"1,2-Dibromo ethane",Polar Weak Hydrogen-Bonding Compounds
+RPS77-0063,CMPD_0683,Ridge,D,1,-0.33254704711004607,-0.2580069940933887,Ethanol,Polar Strong Hydrogen-Bonding Compounds

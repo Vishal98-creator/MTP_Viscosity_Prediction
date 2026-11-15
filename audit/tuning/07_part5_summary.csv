@@ -1,0 +1,17 @@
+Metric,Value
+Selected tuned global algorithms evaluated,8
+Reconstructed fold fits,40
+Development OOF rows,64296
+Compound-level metric rows,8160
+Best tuned Development OOF model,XGBoost
+Best tuned Development OOF Feature Set,D
+Best tuned pooled OOF RMSE,0.24012457051070774
+Best tuned pooled OOF MAE,0.12041594722753435
+Best tuned pooled OOF R2,0.8392445831985272
+Algorithms with lower pooled OOF RMSE after tuning,8
+Compound-balanced diagnostics,COMPLETED
+Baseline-vs-tuned pooled OOF comparison,COMPLETED
+Hyperparameter search executed in Part 5,NO
+Final-Test predictions,NO
+Final-Test metrics,NO
+Final-Test status,LOCKED / UNTOUCHED

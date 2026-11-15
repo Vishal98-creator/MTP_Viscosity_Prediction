@@ -1,0 +1,9 @@
+Model,Estimator_Class,Branch,Pass
+Ridge,Ridge,SCALED,True
+LASSO,Lasso,SCALED,True
+PLSRegression,PLSRegression,SCALED,True
+SVR-RBF,SVR,SCALED,True
+Random Forest,RandomForestRegressor,UNSCALED,True
+Gradient Boosting,GradientBoostingRegressor,UNSCALED,True
+XGBoost,XGBRegressor,UNSCALED,True
+LightGBM,LGBMRegressor,UNSCALED,True

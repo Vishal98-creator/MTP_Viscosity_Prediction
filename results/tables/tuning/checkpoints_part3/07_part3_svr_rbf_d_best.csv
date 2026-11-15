@@ -1,0 +1,2 @@
+Model,Feature_Set,Search_Type,Candidates_Evaluated,CV_Folds,Best_Mean_CV_RMSE,Best_SD_CV_RMSE,Best_Mean_CV_MAE,Best_SD_CV_MAE,Best_Mean_CV_R2,Best_SD_CV_R2,Best_Params_JSON,Best_SearchCV_Score_Neg_RMSE,SearchCV_Refit_Time_Seconds,Selection_Metric,Refit_Data,Final_Test_Used
+SVR-RBF,D,RANDOMIZED,30,5,0.26578565884090677,0.028957649920426848,0.13082784876292938,0.012218870693414928,0.8003403326881907,0.010913366648531712,"{""model__C"": 10.0, ""model__epsilon"": 0.03, ""model__gamma"": ""scale""}",-0.26578565884090677,7.074404001235962,RMSE,Full Development only,NO

@@ -1,0 +1,34 @@
+Model,Search_Type,Parameter,Number_of_Values,Candidate_Values,Frozen_Before_Search
+Ridge,GRID,model__alpha,9,"[0.0001, 0.001, 0.01, 0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0]",True
+LASSO,GRID,model__alpha,11,"[1e-05, 3e-05, 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3, 1.0]",True
+PLSRegression,GRID,model__n_components,9,"[2, 3, 5, 8, 10, 15, 20, 25, 30]",True
+SVR-RBF,RANDOMIZED,model__C,9,"[0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0, 300.0, 1000.0]",True
+SVR-RBF,RANDOMIZED,model__gamma,9,"[""scale"", 0.0001, 0.0003, 0.001, 0.003, 0.01, 0.03, 0.1, 0.3]",True
+SVR-RBF,RANDOMIZED,model__epsilon,6,"[0.01, 0.03, 0.05, 0.1, 0.2, 0.3]",True
+Random Forest,RANDOMIZED,model__n_estimators,5,"[200, 300, 500, 800, 1000]",True
+Random Forest,RANDOMIZED,model__max_depth,5,"[null, 10, 20, 30, 40]",True
+Random Forest,RANDOMIZED,model__max_features,6,"[""sqrt"", ""log2"", 0.3, 0.5, 0.7, 1.0]",True
+Random Forest,RANDOMIZED,model__min_samples_split,4,"[2, 5, 10, 20]",True
+Random Forest,RANDOMIZED,model__min_samples_leaf,4,"[1, 2, 4, 8]",True
+Gradient Boosting,RANDOMIZED,model__n_estimators,5,"[100, 200, 300, 500, 800]",True
+Gradient Boosting,RANDOMIZED,model__learning_rate,5,"[0.01, 0.03, 0.05, 0.1, 0.2]",True
+Gradient Boosting,RANDOMIZED,model__max_depth,4,"[2, 3, 4, 5]",True
+Gradient Boosting,RANDOMIZED,model__subsample,3,"[0.6, 0.8, 1.0]",True
+Gradient Boosting,RANDOMIZED,model__min_samples_leaf,4,"[1, 2, 4, 8]",True
+XGBoost,RANDOMIZED,model__n_estimators,5,"[200, 400, 600, 800, 1200]",True
+XGBoost,RANDOMIZED,model__learning_rate,5,"[0.01, 0.03, 0.05, 0.1, 0.2]",True
+XGBoost,RANDOMIZED,model__max_depth,6,"[2, 3, 4, 6, 8, 10]",True
+XGBoost,RANDOMIZED,model__min_child_weight,4,"[1, 2, 5, 10]",True
+XGBoost,RANDOMIZED,model__subsample,3,"[0.6, 0.8, 1.0]",True
+XGBoost,RANDOMIZED,model__colsample_bytree,3,"[0.6, 0.8, 1.0]",True
+XGBoost,RANDOMIZED,model__reg_alpha,5,"[0.0, 0.001, 0.01, 0.1, 1.0]",True
+XGBoost,RANDOMIZED,model__reg_lambda,4,"[0.1, 1.0, 10.0, 50.0]",True
+LightGBM,RANDOMIZED,model__n_estimators,5,"[200, 400, 600, 800, 1200]",True
+LightGBM,RANDOMIZED,model__learning_rate,5,"[0.01, 0.03, 0.05, 0.1, 0.2]",True
+LightGBM,RANDOMIZED,model__num_leaves,4,"[15, 31, 63, 127]",True
+LightGBM,RANDOMIZED,model__max_depth,5,"[-1, 4, 6, 8, 10]",True
+LightGBM,RANDOMIZED,model__min_child_samples,5,"[5, 10, 20, 30, 50]",True
+LightGBM,RANDOMIZED,model__subsample,3,"[0.6, 0.8, 1.0]",True
+LightGBM,RANDOMIZED,model__colsample_bytree,3,"[0.6, 0.8, 1.0]",True
+LightGBM,RANDOMIZED,model__reg_alpha,5,"[0.0, 0.001, 0.01, 0.1, 1.0]",True
+LightGBM,RANDOMIZED,model__reg_lambda,4,"[0.1, 1.0, 10.0, 50.0]",True

@@ -1,0 +1,6 @@
+Check,Observed,Expected,Pass
+Unique CV Compound_ID,0,0,True
+CV compounds equal Development,1020,1020,True
+Final-test in CV,0,0,True
+Fold labels,1 | 2 | 3 | 4 | 5,1 | 2 | 3 | 4 | 5,True
+Validation compounds/fold,204 | 204 | 204 | 204 | 204,204 | 204 | 204 | 204 | 204,True

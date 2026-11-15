@@ -1,0 +1,14 @@
+Check,Observed,Expected,Pass
+Fold-level metric rows,160,160,True
+OOF prediction rows,257184,257184,True
+Pooled OOF combinations,32,32,True
+Compound-balanced combinations,32,32,True
+Baseline ranking combinations,32,32,True
+Algorithm best-feature rows,8,8,True
+Feature-set ablation rows,8,8,True
+All 8 model families present,8,8,True
+All four Feature Sets present,A | B | C | D,A | B | C | D,True
+Final-Test compounds in Development CV,0,0,True
+Finite pooled OOF metrics,True,True,True
+Final Test used for baseline scoring,NO,NO,True
+Hyperparameter tuning performed,NO,NO,True

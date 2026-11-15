@@ -1,0 +1,4 @@
+Metric,SearchCV_Scorer,Role,Selection_Use
+RMSE,neg_root_mean_squared_error,PRIMARY,YES — lowest positive RMSE / highest neg-RMSE
+MAE,neg_mean_absolute_error,SECONDARY,NO — report/support only
+R2,r2,SECONDARY,NO — report/support only

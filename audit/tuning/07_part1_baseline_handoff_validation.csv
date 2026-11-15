@@ -1,0 +1,11 @@
+Check,Observed,Expected,Pass
+Notebook-06 ranking combinations,32,32,True
+All 8 models in baseline ranking,8,8,True
+All A/B/C/D sets in baseline ranking,A | B | C | D,A | B | C | D,True
+Best-feature table models,8,8,True
+Baseline config models,8,8,True
+Notebook-07 handoff models,8,8,True
+PLSRegression present in tuning handoff,True,True,True
+Finite baseline ranking metrics,True,True,True
+Notebook-06 final validation passed,True,True,True
+Baseline-best reference combination,LightGBM-D,LightGBM-D,True

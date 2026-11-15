@@ -1,0 +1,11 @@
+Metric,Value
+Baseline algorithms,8
+Feature Sets,4
+CV folds,5
+Completed model fits,160
+Expected model fits,160
+OOF prediction rows,257184
+Expected OOF prediction rows,257184
+Execution audit PASS rows,160
+Final-Test predictions,0
+Hyperparameter tuning,NOT DONE

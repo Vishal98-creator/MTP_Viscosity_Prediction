@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+XGBoost,D,4,816,204,6459,1578,0,0.28713486506763347,0.14258647228632118,0.8068120578186212,9.399050999898463,0.057475100038573146

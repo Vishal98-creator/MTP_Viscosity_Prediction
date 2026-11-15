@@ -1,0 +1,34 @@
+Model,Pipeline_Parameter,Estimator_Parameter,Valid,Reason
+Ridge,model__alpha,alpha,True,Estimator parameter exists
+LASSO,model__alpha,alpha,True,Estimator parameter exists
+PLSRegression,model__n_components,n_components,True,Estimator parameter exists
+SVR-RBF,model__C,C,True,Estimator parameter exists
+SVR-RBF,model__gamma,gamma,True,Estimator parameter exists
+SVR-RBF,model__epsilon,epsilon,True,Estimator parameter exists
+Random Forest,model__n_estimators,n_estimators,True,Estimator parameter exists
+Random Forest,model__max_depth,max_depth,True,Estimator parameter exists
+Random Forest,model__max_features,max_features,True,Estimator parameter exists
+Random Forest,model__min_samples_split,min_samples_split,True,Estimator parameter exists
+Random Forest,model__min_samples_leaf,min_samples_leaf,True,Estimator parameter exists
+Gradient Boosting,model__n_estimators,n_estimators,True,Estimator parameter exists
+Gradient Boosting,model__learning_rate,learning_rate,True,Estimator parameter exists
+Gradient Boosting,model__max_depth,max_depth,True,Estimator parameter exists
+Gradient Boosting,model__subsample,subsample,True,Estimator parameter exists
+Gradient Boosting,model__min_samples_leaf,min_samples_leaf,True,Estimator parameter exists
+XGBoost,model__n_estimators,n_estimators,True,Estimator parameter exists
+XGBoost,model__learning_rate,learning_rate,True,Estimator parameter exists
+XGBoost,model__max_depth,max_depth,True,Estimator parameter exists
+XGBoost,model__min_child_weight,min_child_weight,True,Estimator parameter exists
+XGBoost,model__subsample,subsample,True,Estimator parameter exists
+XGBoost,model__colsample_bytree,colsample_bytree,True,Estimator parameter exists
+XGBoost,model__reg_alpha,reg_alpha,True,Estimator parameter exists
+XGBoost,model__reg_lambda,reg_lambda,True,Estimator parameter exists
+LightGBM,model__n_estimators,n_estimators,True,Estimator parameter exists
+LightGBM,model__learning_rate,learning_rate,True,Estimator parameter exists
+LightGBM,model__num_leaves,num_leaves,True,Estimator parameter exists
+LightGBM,model__max_depth,max_depth,True,Estimator parameter exists
+LightGBM,model__min_child_samples,min_child_samples,True,Estimator parameter exists
+LightGBM,model__subsample,subsample,True,Estimator parameter exists
+LightGBM,model__colsample_bytree,colsample_bytree,True,Estimator parameter exists
+LightGBM,model__reg_alpha,reg_alpha,True,Estimator parameter exists
+LightGBM,model__reg_lambda,reg_lambda,True,Estimator parameter exists

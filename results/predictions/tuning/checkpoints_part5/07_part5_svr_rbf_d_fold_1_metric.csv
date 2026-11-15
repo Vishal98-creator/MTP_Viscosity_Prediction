@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+SVR-RBF,D,1,816,204,6590,1447,0,0.25834442249702605,0.12369827503285478,0.811040472646405,4.909792099846527,0.7958488999865949

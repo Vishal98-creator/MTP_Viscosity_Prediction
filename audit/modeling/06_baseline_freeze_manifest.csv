@@ -1,0 +1,11 @@
+Artifact,Canonical_Path,Purpose
+Fold-level baseline metrics,results/tables/baseline/06_baseline_fold_metrics.csv,All 160 validation-fold results
+Development OOF predictions,results/predictions/baseline/06_development_oof_predictions.csv,All 257184 Development OOF predictions
+Pooled OOF metrics,results/tables/baseline/06_baseline_oof_metrics.csv,Primary 32-combination baseline table
+Compound-balanced metrics,results/tables/baseline/06_baseline_compound_balanced_metrics.csv,Equal-compound robustness diagnostics
+Baseline ranking,results/tables/baseline/06_baseline_model_ranking.csv,32 combinations ranked by pooled Development OOF RMSE
+Best feature set per algorithm,results/tables/baseline/06_best_feature_set_by_model.csv,Descriptive baseline-best A/B/C/D set for each algorithm
+Feature-set ablation,results/tables/baseline/06_feature_set_ablation.csv,A→B→C→D baseline changes
+Runtime summary,results/tables/baseline/06_runtime_summary.csv,Baseline computational-cost comparison
+Fixed baseline configurations,results/tables/baseline/06_baseline_model_configs.csv,Untuned starting configurations used in Notebook 06
+Notebook-07 tuning handoff,audit/modeling/06_notebook07_tuning_handoff.csv,Baseline reference + planned tuning dimensions

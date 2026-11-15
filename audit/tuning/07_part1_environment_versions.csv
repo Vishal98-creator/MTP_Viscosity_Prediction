@@ -1,0 +1,7 @@
+Package,Available,Version,Required_For_Part1,Required_For_Tuning
+python,True,3.13.9,True,True
+numpy,True,2.5.4,True,True
+pandas,True,3.1.1,True,True
+scikit-learn,True,1.9.1,True,True
+xgboost,True,3.4.1,False,True
+lightgbm,True,4.7.0,False,True

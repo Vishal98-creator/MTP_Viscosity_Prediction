@@ -1,0 +1,5 @@
+Feature_Set,Raw_Predictors,Numeric,Categorical,Expected_Raw,Expected_Numeric,Expected_Categorical,Pass
+A,219,219,0,219,219,0,True
+B,220,219,1,220,219,1,True
+C,226,225,1,226,225,1,True
+D,227,226,1,227,226,1,True

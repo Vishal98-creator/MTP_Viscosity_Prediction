@@ -1,0 +1,5 @@
+Feature_Set,Development_Rows,Final_Test_Rows,Development_Compounds,Final_Test_Compounds,Pass
+A,8037,2165,1020,256,True
+B,8037,2165,1020,256,True
+C,8037,2165,1020,256,True
+D,8037,2165,1020,256,True

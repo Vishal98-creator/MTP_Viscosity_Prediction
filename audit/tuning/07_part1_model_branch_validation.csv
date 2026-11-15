@@ -1,0 +1,9 @@
+Model,Expected_Branch,Observed_Branch,Pass
+Ridge,SCALED,SCALED,True
+LASSO,SCALED,SCALED,True
+PLSRegression,SCALED,SCALED,True
+SVR-RBF,SCALED,SCALED,True
+Random Forest,UNSCALED,UNSCALED,True
+Gradient Boosting,UNSCALED,UNSCALED,True
+XGBoost,UNSCALED,UNSCALED,True
+LightGBM,UNSCALED,UNSCALED,True

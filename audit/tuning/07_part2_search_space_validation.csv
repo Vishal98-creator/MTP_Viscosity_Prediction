@@ -1,0 +1,7 @@
+Check,Observed,Expected,Pass
+All 8 algorithms have a tuning configuration,8,8,True
+Grid-search algorithms,LASSO | PLSRegression | Ridge,LASSO | PLSRegression | Ridge,True
+Randomized-search algorithms,Gradient Boosting | LightGBM | Random Forest | SVR-RBF | XGBoost,Gradient Boosting | LightGBM | Random Forest | SVR-RBF | XGBoost,True
+Randomized-search budgets are valid,True,True,True
+PLS component search is positive and bounded,2–30,positive values; maximum <= 30,True
+LightGBM subsample activation,1,1,True

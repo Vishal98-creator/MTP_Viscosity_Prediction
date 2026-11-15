@@ -1,0 +1,12 @@
+Check,Observed,Expected,Pass
+Total compounds,1276,1276,True
+Development compounds,1020,1020,True
+Final-Test compounds,256,256,True
+Development rows,8037,8037,True
+Final-Test rows,2165,2165,True
+Development/Test compound overlap,0,0,True
+Split union equals all compounds,1276,1276,True
+CV IDs equal Development IDs,1020,1020,True
+Final-Test compounds in CV,0,0,True
+Frozen CV fold labels,1 | 2 | 3 | 4 | 5,1 | 2 | 3 | 4 | 5,True
+Validation compounds per fold,204 | 204 | 204 | 204 | 204,204 | 204 | 204 | 204 | 204,True

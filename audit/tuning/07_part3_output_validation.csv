@@ -1,0 +1,8 @@
+Check,Observed,Expected,Pass
+Part-3 candidate-result rows,236,236,True
+Part-3 best-result rows,16,16,True
+All Model × Feature-Set pairs completed,16,16,True
+Finite selected CV metrics,True,True,True
+Execution audit searches completed,16,16,True
+Best tuned feature-set rows,4,4,True
+Final Test used,NO,NO,True

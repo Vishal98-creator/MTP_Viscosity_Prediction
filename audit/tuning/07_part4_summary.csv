@@ -1,0 +1,12 @@
+Metric,Value
+Algorithms tuned in Part 4,4
+Feature Sets tuned per algorithm,4
+Completed Model × Feature-Set searches,16
+Candidate-result rows,480
+Search execution rows,16
+Best Part-4 tuned model,XGBoost
+Best Part-4 tuned Feature Set,D
+Best Part-4 tuned CV RMSE,0.23823145285881636
+Final-Test predictions,NO
+Final-Test metrics,NO
+Final-Test status,LOCKED / UNTOUCHED

@@ -1,0 +1,10 @@
+Rule,Policy
+Baseline hyperparameters,Fixed before observing Notebook-06 CV performance
+Hyperparameter tuning,NO — Notebook 07
+Preprocessing fitting,Inside each CV training fold only
+CV folds,Reuse frozen Notebook-05 assignments for all 32 combinations
+Final Test,"No fit, prediction, metric, ranking or tuning"
+Target,Direct log10_Viscosity
+Three separate class models,NO — Notebook 08
+A/B coefficient prediction,NO — later physics-informed experiment
+PLS scaling,"Shared StandardScaler + PLSRegression(scale=False), avoiding double scaling"

@@ -1,0 +1,33 @@
+Model,Feature_Set,Prediction_Rows,Unique_Record_Ids,Duplicate_Record_Ids,CV_Folds_Represented,Expected_Rows,Pass
+Ridge,A,8037,8037,0,5,8037,True
+Ridge,B,8037,8037,0,5,8037,True
+Ridge,C,8037,8037,0,5,8037,True
+Ridge,D,8037,8037,0,5,8037,True
+LASSO,A,8037,8037,0,5,8037,True
+LASSO,B,8037,8037,0,5,8037,True
+LASSO,C,8037,8037,0,5,8037,True
+LASSO,D,8037,8037,0,5,8037,True
+PLSRegression,A,8037,8037,0,5,8037,True
+PLSRegression,B,8037,8037,0,5,8037,True
+PLSRegression,C,8037,8037,0,5,8037,True
+PLSRegression,D,8037,8037,0,5,8037,True
+SVR-RBF,A,8037,8037,0,5,8037,True
+SVR-RBF,B,8037,8037,0,5,8037,True
+SVR-RBF,C,8037,8037,0,5,8037,True
+SVR-RBF,D,8037,8037,0,5,8037,True
+Random Forest,A,8037,8037,0,5,8037,True
+Random Forest,B,8037,8037,0,5,8037,True
+Random Forest,C,8037,8037,0,5,8037,True
+Random Forest,D,8037,8037,0,5,8037,True
+Gradient Boosting,A,8037,8037,0,5,8037,True
+Gradient Boosting,B,8037,8037,0,5,8037,True
+Gradient Boosting,C,8037,8037,0,5,8037,True
+Gradient Boosting,D,8037,8037,0,5,8037,True
+XGBoost,A,8037,8037,0,5,8037,True
+XGBoost,B,8037,8037,0,5,8037,True
+XGBoost,C,8037,8037,0,5,8037,True
+XGBoost,D,8037,8037,0,5,8037,True
+LightGBM,A,8037,8037,0,5,8037,True
+LightGBM,B,8037,8037,0,5,8037,True
+LightGBM,C,8037,8037,0,5,8037,True
+LightGBM,D,8037,8037,0,5,8037,True

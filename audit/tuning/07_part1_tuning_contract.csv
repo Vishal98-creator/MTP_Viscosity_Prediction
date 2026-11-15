@@ -1,0 +1,17 @@
+Item,Policy
+Tuning scope,All 8 global QSPR algorithms
+Feature Sets retained,"A, B, C and D for every algorithm"
+Prediction target,Direct log10_Viscosity
+Primary tuning objective,Lowest frozen-Development 5-fold CV RMSE
+Secondary metrics,MAE and R2 for reporting/support only
+CV folds,Reuse Notebook-05 frozen compound-wise folds exactly
+Preprocessing,Complete preprocessing pipeline fitted inside each CV training fold
+Scaled branch,Ridge | LASSO | PLSRegression | SVR-RBF
+Unscaled branch,Random Forest | Gradient Boosting | XGBoost | LightGBM
+PLS scaling,Shared StandardScaler; PLS internal scale=False
+Separate chemical-class models,NO — Notebook 08
+A/B coefficient prediction,NO — later physics-informed experiment
+Final Test,"LOCKED: no preprocessing fit, search, prediction, metric, feature-set choice or model ranking"
+Tuned Development CV interpretation,"Model-selection estimate, not final unbiased generalization estimate"
+Nested CV,Not used; independent 256-compound Final Test is reserved for later unbiased evaluation
+Hyperparameter search spaces,NOT DEFINED in Part 1; frozen in Part 2 before tuning results are observed

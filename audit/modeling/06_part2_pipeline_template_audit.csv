@@ -1,0 +1,33 @@
+Model,Feature_Set,Branch,Expected_Scaler,Observed_Scaler,Model_Step,Cloneable,Step_Order,Pass
+Ridge,A,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+Ridge,B,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+Ridge,C,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+Ridge,D,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+LASSO,A,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+LASSO,B,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+LASSO,C,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+LASSO,D,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+PLSRegression,A,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+PLSRegression,B,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+PLSRegression,C,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+PLSRegression,D,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+SVR-RBF,A,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+SVR-RBF,B,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+SVR-RBF,C,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+SVR-RBF,D,SCALED,True,True,True,True,preprocessor -> feature_filter -> scaler -> model,True
+Random Forest,A,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Random Forest,B,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Random Forest,C,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Random Forest,D,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Gradient Boosting,A,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Gradient Boosting,B,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Gradient Boosting,C,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+Gradient Boosting,D,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+XGBoost,A,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+XGBoost,B,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+XGBoost,C,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+XGBoost,D,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+LightGBM,A,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+LightGBM,B,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+LightGBM,C,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True
+LightGBM,D,UNSCALED,False,False,True,True,preprocessor -> feature_filter -> model,True

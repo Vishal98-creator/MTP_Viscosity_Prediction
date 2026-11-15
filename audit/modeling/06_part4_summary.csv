@@ -1,0 +1,11 @@
+Metric,Value
+Model-feature-set combinations ranked,32
+Algorithms compared,8
+Best baseline combination,LightGBM-D
+Best baseline OOF RMSE,0.2579379172726495
+Best baseline OOF MAE,0.13015597357637929
+Best baseline OOF R2,0.814509021930131
+Best baseline algorithm,LightGBM
+Final-Test metrics used,NO
+Hyperparameter tuning,NOT DONE
+Result status,BASELINE ONLY — NOT FINAL MODEL SELECTION

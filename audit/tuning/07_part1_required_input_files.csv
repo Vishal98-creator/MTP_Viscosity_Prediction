@@ -1,0 +1,13 @@
+Input,Path,Exists
+Feature Set A,D:\MTech Project\MTP-Viscosity-Prediction\data\features\04_feature_set_A_raw.csv,True
+Feature Set B,D:\MTech Project\MTP-Viscosity-Prediction\data\features\04_feature_set_B_raw.csv,True
+Feature Set C,D:\MTech Project\MTP-Viscosity-Prediction\data\features\04_feature_set_C_raw.csv,True
+Feature Set D,D:\MTech Project\MTP-Viscosity-Prediction\data\features\04_feature_set_D_raw.csv,True
+Frozen outer split,D:\MTech Project\MTP-Viscosity-Prediction\data\modeling\05_compound_split_assignments.csv,True
+Frozen Development CV,D:\MTech Project\MTP-Viscosity-Prediction\data\modeling\05_cv_fold_assignments.csv,True
+Baseline ranking,D:\MTech Project\MTP-Viscosity-Prediction\results\tables\baseline\06_baseline_model_ranking.csv,True
+Best feature set by model,D:\MTech Project\MTP-Viscosity-Prediction\results\tables\baseline\06_best_feature_set_by_model.csv,True
+Baseline model configs,D:\MTech Project\MTP-Viscosity-Prediction\results\tables\baseline\06_baseline_model_configs.csv,True
+Notebook-07 tuning handoff,D:\MTech Project\MTP-Viscosity-Prediction\audit\modeling\06_notebook07_tuning_handoff.csv,True
+Notebook-06 final validation,D:\MTech Project\MTP-Viscosity-Prediction\audit\modeling\06_final_validation_checks.csv,True
+Notebook-06 final summary,D:\MTech Project\MTP-Viscosity-Prediction\audit\modeling\06_notebook06_final_summary.csv,True

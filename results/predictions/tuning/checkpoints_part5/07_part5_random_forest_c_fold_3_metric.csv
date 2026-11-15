@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+Random Forest,C,3,816,204,6402,1635,0,0.21127741258244404,0.11464172532413247,0.8347695291855646,25.84201529994607,0.1399694001302123

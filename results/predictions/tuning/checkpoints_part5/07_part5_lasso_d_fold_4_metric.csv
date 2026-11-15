@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+LASSO,D,4,816,204,6459,1578,0,0.4066222198059077,0.23609044758850398,0.6125725649812523,16.937280599959195,0.027274199994280934

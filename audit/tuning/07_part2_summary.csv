@@ -1,0 +1,14 @@
+Metric,Value
+Algorithms with frozen search strategy,8
+Feature Sets retained per algorithm,4
+Grid-search algorithms,3
+Randomized-search algorithms,5
+Frozen grid candidates,29
+Frozen randomized candidate draws,150
+Planned CV fits across A/B/C/D,3580
+Planned SearchCV refits,32
+Approx total fits including refit,3612
+Search parameter-name validation,True
+Search-space rule validation,True
+Hyperparameter search executed in Part 2,NO
+Final-Test status,LOCKED / UNTOUCHED

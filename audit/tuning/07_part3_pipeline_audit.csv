@@ -1,0 +1,17 @@
+Model,Feature_Set,Predictors,Preprocessing_Branch,Search_Type,Candidates,Pipeline_Steps,Search_Object,Pass
+Ridge,A,219,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+Ridge,B,220,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+Ridge,C,226,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+Ridge,D,227,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+LASSO,A,219,SCALED,GRID,11,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+LASSO,B,220,SCALED,GRID,11,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+LASSO,C,226,SCALED,GRID,11,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+LASSO,D,227,SCALED,GRID,11,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+PLSRegression,A,219,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+PLSRegression,B,220,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+PLSRegression,C,226,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+PLSRegression,D,227,SCALED,GRID,9,preprocessor -> feature_filter -> scaler -> model,GridSearchCV,True
+SVR-RBF,A,219,SCALED,RANDOMIZED,30,preprocessor -> feature_filter -> scaler -> model,RandomizedSearchCV,True
+SVR-RBF,B,220,SCALED,RANDOMIZED,30,preprocessor -> feature_filter -> scaler -> model,RandomizedSearchCV,True
+SVR-RBF,C,226,SCALED,RANDOMIZED,30,preprocessor -> feature_filter -> scaler -> model,RandomizedSearchCV,True
+SVR-RBF,D,227,SCALED,RANDOMIZED,30,preprocessor -> feature_filter -> scaler -> model,RandomizedSearchCV,True

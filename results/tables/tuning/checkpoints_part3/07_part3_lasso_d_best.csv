@@ -1,0 +1,2 @@
+Model,Feature_Set,Search_Type,Candidates_Evaluated,CV_Folds,Best_Mean_CV_RMSE,Best_SD_CV_RMSE,Best_Mean_CV_MAE,Best_SD_CV_MAE,Best_Mean_CV_R2,Best_SD_CV_R2,Best_Params_JSON,Best_SearchCV_Score_Neg_RMSE,SearchCV_Refit_Time_Seconds,Selection_Metric,Refit_Data,Final_Test_Used
+LASSO,D,GRID,11,5,0.3336335185084726,0.05839808069119187,0.193508680037686,0.025419133311174343,0.6861952639414903,0.060616605170256015,"{""model__alpha"": 0.0001}",-0.3336335185084726,18.235246419906616,RMSE,Full Development only,NO

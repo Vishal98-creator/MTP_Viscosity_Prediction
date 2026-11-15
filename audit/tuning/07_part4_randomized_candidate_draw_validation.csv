@@ -1,0 +1,17 @@
+Model,Feature_Set,Expected_Candidates,Observed_Candidates,Exact_Frozen_Draw_Match,Pass
+Random Forest,A,24,24,True,True
+Random Forest,B,24,24,True,True
+Random Forest,C,24,24,True,True
+Random Forest,D,24,24,True,True
+Gradient Boosting,A,24,24,True,True
+Gradient Boosting,B,24,24,True,True
+Gradient Boosting,C,24,24,True,True
+Gradient Boosting,D,24,24,True,True
+XGBoost,A,36,36,True,True
+XGBoost,B,36,36,True,True
+XGBoost,C,36,36,True,True
+XGBoost,D,36,36,True,True
+LightGBM,A,36,36,True,True
+LightGBM,B,36,36,True,True
+LightGBM,C,36,36,True,True
+LightGBM,D,36,36,True,True

@@ -1,0 +1,9 @@
+Check,Observed,Expected,Pass
+Pooled OOF combinations,32,32,True
+Fold summary combinations,32,32,True
+Compound-level metric rows,32640,32640,True
+Compound-balanced combinations,32,32,True
+Baseline ranking combinations,32,32,True
+Best-feature-set algorithm rows,8,8,True
+A/B/C/D ablation algorithm rows,8,8,True
+Finite pooled OOF metrics,96,96,True

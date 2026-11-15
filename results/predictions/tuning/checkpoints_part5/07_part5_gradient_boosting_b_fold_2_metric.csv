@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+Gradient Boosting,B,2,816,204,6320,1717,0,0.2518421129756573,0.14179133254537107,0.8539743078718932,33.312313799979165,0.04532209993340075

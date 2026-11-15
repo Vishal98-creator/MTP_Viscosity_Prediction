@@ -1,0 +1,2 @@
+Model,Feature_Set,CV_Fold,Training_Compounds,Validation_Compounds,Training_Rows,Validation_Rows,Compound_Overlap,RMSE,MAE,R2,Fit_Seconds,Predict_Seconds
+Ridge,D,1,816,204,6590,1447,0,0.3557649387535585,0.19078089059198108,0.6416586668334279,1.3029791000299156,0.02795660006813705

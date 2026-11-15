@@ -1,0 +1,2 @@
+Model,Feature_Set,Search_Type,Candidates_Evaluated,CV_Folds,Best_Mean_CV_RMSE,Best_SD_CV_RMSE,Best_Mean_CV_MAE,Best_SD_CV_MAE,Best_Mean_CV_R2,Best_SD_CV_R2,Best_Params_JSON,Best_SearchCV_Score_Neg_RMSE,SearchCV_Refit_Time_Seconds,Selection_Metric,Refit_Data,Final_Test_Used
+PLSRegression,A,GRID,9,5,0.3453865771000857,0.056625639866816,0.2101854923024883,0.02623591638961158,0.6640221211853142,0.055343551820087926,"{""model__n_components"": 30}",-0.3453865771000857,1.070260763168335,RMSE,Full Development only,NO

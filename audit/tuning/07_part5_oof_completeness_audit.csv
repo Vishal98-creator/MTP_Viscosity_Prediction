@@ -1,0 +1,9 @@
+Model,Selected_Feature_Set,OOF_Rows,Expected_OOF_Rows,Unique_Compounds,Expected_Compounds,CV_Folds,Expected_CV_Folds,Duplicate_Record_Predictions,Final_Test_Compound_Overlap,Pass
+Ridge,D,8037,8037,1020,1020,5,5,0,0,True
+LASSO,D,8037,8037,1020,1020,5,5,0,0,True
+PLSRegression,D,8037,8037,1020,1020,5,5,0,0,True
+SVR-RBF,D,8037,8037,1020,1020,5,5,0,0,True
+Random Forest,C,8037,8037,1020,1020,5,5,0,0,True
+Gradient Boosting,B,8037,8037,1020,1020,5,5,0,0,True
+XGBoost,D,8037,8037,1020,1020,5,5,0,0,True
+LightGBM,D,8037,8037,1020,1020,5,5,0,0,True

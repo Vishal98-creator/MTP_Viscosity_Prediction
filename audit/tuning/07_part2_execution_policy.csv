@@ -1,0 +1,11 @@
+Item,Policy
+SearchCV outer parallelism,n_jobs=-1
+Estimator inner parallelism,n_jobs=1 where supported
+Reason for parallelism policy,Avoid nested CPU oversubscription during SearchCV
+Randomized-search seed,random_state=42
+Candidate reuse across Feature Sets,"Same model search space, same n_iter and same random_state for A/B/C/D"
+SearchCV refit,refit='RMSE' on Development only after CV candidate ranking
+SearchCV error policy,error_score='raise' so invalid configurations are not silently ignored
+Return training scores,False during primary tuning to reduce storage/computation
+Early stopping,NOT USED in primary Notebook-07 tuning; n_estimators is tuned directly
+Final Test,"No SearchCV fit, transformation, prediction, scoring or selection"

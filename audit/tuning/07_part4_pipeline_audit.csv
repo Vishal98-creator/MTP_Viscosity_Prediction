@@ -1,0 +1,17 @@
+Model,Feature_Set,Predictors,Preprocessing_Branch,Search_Type,Candidates,Pipeline_Steps,Search_Object,Pass
+Random Forest,A,219,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Random Forest,B,220,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Random Forest,C,226,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Random Forest,D,227,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Gradient Boosting,A,219,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Gradient Boosting,B,220,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Gradient Boosting,C,226,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+Gradient Boosting,D,227,UNSCALED,RANDOMIZED,24,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+XGBoost,A,219,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+XGBoost,B,220,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+XGBoost,C,226,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+XGBoost,D,227,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+LightGBM,A,219,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+LightGBM,B,220,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+LightGBM,C,226,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True
+LightGBM,D,227,UNSCALED,RANDOMIZED,36,preprocessor -> feature_filter -> model,RandomizedSearchCV,True

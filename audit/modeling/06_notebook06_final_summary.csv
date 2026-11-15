@@ -1,0 +1,15 @@
+Metric,Value
+Baseline algorithms,8
+Feature Sets,4
+Model-feature-set combinations,32
+Completed CV fits,160
+Development OOF prediction rows,257184
+Best baseline combination,LightGBM-D
+Best baseline OOF RMSE,0.2579379172726495
+Best baseline OOF MAE,0.13015597357637929
+Best baseline OOF R2,0.814509021930131
+Best baseline algorithm,LightGBM
+Hyperparameter tuning performed,NO
+Final-Test predictions,NO
+Final-Test metrics,NO
+Notebook-07 handoff ready,YES

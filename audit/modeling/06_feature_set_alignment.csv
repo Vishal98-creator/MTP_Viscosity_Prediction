@@ -1,0 +1,5 @@
+Feature_Set,Duplicate_Record_Ids,Same_Record_Ids,Same_Compound_ID,Same_Target,Pass
+A,0,True,True,True,True
+B,0,True,True,True,True
+C,0,True,True,True,True
+D,0,True,True,True,True

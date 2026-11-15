@@ -1,0 +1,9 @@
+Model,Preprocessing_Branch,Search_Type,Total_Possible_Combinations,Candidates_Per_Feature_Set,Feature_Sets,CV_Folds,CV_Fits_Per_Model,SearchCV_Refits_Per_Model,Approx_Total_Fits_Including_Refit,Random_State,Primary_Selection_Metric,Rationale
+Ridge,SCALED,GRID,9,9,4,5,180,4,184,,RMSE,One main regularization parameter; exhaustive logarithmic grid is small and transparent.
+LASSO,SCALED,GRID,11,11,4,5,220,4,224,,RMSE,L1 regularization is highly scale-sensitive; a logarithmic grid tests weak to strong shrinkage.
+PLSRegression,SCALED,GRID,9,9,4,5,180,4,184,,RMSE,"The key PLS complexity control is the number of latent components, so a compact exhaustive grid is appropriate."
+SVR-RBF,SCALED,RANDOMIZED,486,30,4,5,600,4,604,42.0,RMSE,"C, gamma and epsilon interact strongly; randomized search gives broad coverage without a large Cartesian grid."
+Random Forest,UNSCALED,RANDOMIZED,2400,24,4,5,480,4,484,42.0,RMSE,"Tree count, depth and node-size controls create a large interaction space; randomized search limits computational cost."
+Gradient Boosting,UNSCALED,RANDOMIZED,1200,24,4,5,480,4,484,42.0,RMSE,"Learning rate, number of boosting stages and tree complexity interact, so randomized search is more efficient than a full grid."
+XGBoost,UNSCALED,RANDOMIZED,108000,36,4,5,720,4,724,42.0,RMSE,"Boosting, sampling and regularization parameters form a very large search space; a fixed randomized budget is reproducible and practical."
+LightGBM,UNSCALED,RANDOMIZED,450000,36,4,5,720,4,724,42.0,RMSE,"Leaf complexity, boosting rate, sampling and regularization interact strongly; randomized search provides broad coverage at controlled cost."

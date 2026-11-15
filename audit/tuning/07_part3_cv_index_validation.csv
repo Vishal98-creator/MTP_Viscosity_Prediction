@@ -1,0 +1,6 @@
+CV_Fold,Training_Rows,Validation_Rows,Training_Compounds,Validation_Compounds,Compound_Overlap,Validation_Fold_Labels,Pass
+1,6590,1447,816,204,0,1,True
+2,6320,1717,816,204,0,2,True
+3,6402,1635,816,204,0,3,True
+4,6459,1578,816,204,0,4,True
+5,6377,1660,816,204,0,5,True

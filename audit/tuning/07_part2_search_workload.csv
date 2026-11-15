@@ -1,0 +1,9 @@
+Model,Search_Type,Candidates_Per_Feature_Set,Feature_Sets,CV_Folds,CV_Fits_Per_Model,SearchCV_Refits_Per_Model,Approx_Total_Fits_Including_Refit
+Ridge,GRID,9,4,5,180,4,184
+LASSO,GRID,11,4,5,220,4,224
+PLSRegression,GRID,9,4,5,180,4,184
+SVR-RBF,RANDOMIZED,30,4,5,600,4,604
+Random Forest,RANDOMIZED,24,4,5,480,4,484
+Gradient Boosting,RANDOMIZED,24,4,5,480,4,484
+XGBoost,RANDOMIZED,36,4,5,720,4,724
+LightGBM,RANDOMIZED,36,4,5,720,4,724
